@@ -29,16 +29,6 @@
   "namn": "Mobil Obegränsad",
   "kundtyp": "privat"
  },
- "telia|Mobil Obegränsad (24 mån bindning)|privat": {
-  "pris": 499,
-  "kampanjpris": 249.5,
-  "kampanjManader": 6,
-  "startavgift": null,
-  "kalla": "https://www.telia.se/mobilabonnemang/mobil-obegraensad",
-  "operator": "telia",
-  "namn": "Mobil Obegränsad (24 mån bindning)",
-  "kundtyp": "privat"
- },
  "telia|Mobil Obegränsad Plus|privat": {
   "pris": 569,
   "kampanjpris": null,
@@ -51,8 +41,8 @@
  },
  "telia|Mobil Obegränsad Plus (24 mån bindning)|privat": {
   "pris": 569,
-  "kampanjpris": 284.5,
-  "kampanjManader": 6,
+  "kampanjpris": 469,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -61,8 +51,8 @@
  },
  "telia|Obegränsad Plus Netflix (24 mån bindning)|privat": {
   "pris": 629,
-  "kampanjpris": 314.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -71,8 +61,8 @@
  },
  "telia|Obegränsad Plus HBO Max (24 mån bindning)|privat": {
   "pris": 609,
-  "kampanjpris": 304.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -81,8 +71,8 @@
  },
  "telia|Obegränsad Plus Disney+ (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 299.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -91,8 +81,8 @@
  },
  "telia|Obegränsad Plus Amazon Prime (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 299.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -101,8 +91,8 @@
  },
  "telia|Obegränsad Plus TV4 Play (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 299.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -111,8 +101,8 @@
  },
  "telia|Obegränsad Plus Viaplay (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 299.5,
-  "kampanjManader": 6,
+  "kampanjpris": 499,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -121,8 +111,8 @@
  },
  "telia|Obegränsad Plus Netflix, HBO Max, Disney+ (24 mån bindning)|privat": {
   "pris": 699,
-  "kampanjpris": 349.5,
-  "kampanjManader": 6,
+  "kampanjpris": 599,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
   "operator": "telia",
@@ -271,8 +261,8 @@
  },
  "tre|Obegränsad surf|privat": {
   "pris": 429,
-  "kampanjpris": 299,
-  "kampanjManader": 24,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.tre.se/handla/mobilabonnemang/abonnemang?pricePlanId=lChDpBc7ENJhFVOKirOr6A==",
   "operator": "tre",
@@ -281,8 +271,8 @@
  },
  "tre|25 GB|privat": {
   "pris": 329,
-  "kampanjpris": 249,
-  "kampanjManader": 24,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.tre.se/handla/mobilabonnemang/abonnemang?pricePlanId=lChDpBc7ENJhFVOKirOr6A==",
   "operator": "tre",
@@ -291,8 +281,8 @@
  },
  "tre|6 GB|privat": {
   "pris": 229,
-  "kampanjpris": 199,
-  "kampanjManader": 24,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.tre.se/handla/mobilabonnemang/abonnemang?pricePlanId=lChDpBc7ENJhFVOKirOr6A==",
   "operator": "tre",
@@ -751,7 +741,7 @@
  },
  "fello|5 GB|privat": {
   "pris": 120,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -761,7 +751,7 @@
  },
  "fello|10 GB|privat": {
   "pris": 180,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -771,7 +761,7 @@
  },
  "fello|20 GB|privat": {
   "pris": 230,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -781,7 +771,7 @@
  },
  "fello|40 GB|privat": {
   "pris": 290,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -791,7 +781,7 @@
  },
  "fello|100 GB|privat": {
   "pris": 370,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -801,7 +791,7 @@
  },
  "fello|Student 10 GB|privat": {
   "pris": 120,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -811,7 +801,7 @@
  },
  "fello|Student 20 GB|privat": {
   "pris": 160,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -821,7 +811,7 @@
  },
  "fello|Student 30 GB|privat": {
   "pris": 200,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -831,7 +821,7 @@
  },
  "fello|Student 50 GB|privat": {
   "pris": 250,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -841,7 +831,7 @@
  },
  "fello|Student 100 GB|privat": {
   "pris": 320,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -851,7 +841,7 @@
  },
  "fello|55+ 4 GB|privat": {
   "pris": 110,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -861,7 +851,7 @@
  },
  "fello|55+ 10 GB|privat": {
   "pris": 150,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -871,7 +861,7 @@
  },
  "fello|55+ 20 GB|privat": {
   "pris": 200,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -881,7 +871,7 @@
  },
  "fello|55+ 30 GB|privat": {
   "pris": 240,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -891,7 +881,7 @@
  },
  "fello|55+ 50 GB|privat": {
   "pris": 280,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -901,7 +891,7 @@
  },
  "fello|Under 18 4 GB|privat": {
   "pris": 110,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -911,7 +901,7 @@
  },
  "fello|Under 18 10 GB|privat": {
   "pris": 140,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -921,7 +911,7 @@
  },
  "fello|Under 18 20 GB|privat": {
   "pris": 190,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -931,7 +921,7 @@
  },
  "fello|Under 18 30 GB|privat": {
   "pris": 230,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",
@@ -941,7 +931,7 @@
  },
  "fello|Under 18 50 GB|privat": {
   "pris": 280,
-  "kampanjpris": 30,
+  "kampanjpris": 20,
   "kampanjManader": 3,
   "startavgift": null,
   "kalla": "https://api.fello.se/fello-product-service/v5/products",

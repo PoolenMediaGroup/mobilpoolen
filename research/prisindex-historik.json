@@ -175,7 +175,7 @@
         "min": 76,
         "med": 159.5,
         "max": 324,
-        "kampanjAndel": 58.3
+        "kampanjAndel": 54.2
       },
       {
         "niva": "10 GB",
@@ -184,7 +184,7 @@
         "min": 99,
         "med": 212,
         "max": 399,
-        "kampanjAndel": 55.2
+        "kampanjAndel": 51.7
       },
       {
         "niva": "20 GB",
@@ -193,14 +193,14 @@
         "min": 149,
         "med": 238,
         "max": 399,
-        "kampanjAndel": 47.8
+        "kampanjAndel": 43.5
       },
       {
         "niva": "50 GB",
         "regel": "50–150 GB",
         "antal": 11,
         "min": 219,
-        "med": 285,
+        "med": 283,
         "max": 399,
         "kampanjAndel": 63.6
       },
@@ -209,27 +209,27 @@
         "regel": "100–300 GB",
         "antal": 9,
         "min": 253,
-        "med": 285,
+        "med": 283,
         "max": 398,
         "kampanjAndel": 66.7
       },
       {
         "niva": "Obegränsad",
         "regel": "Obegränsad surf",
-        "antal": 29,
+        "antal": 28,
         "min": 174,
-        "med": 449,
+        "med": 454,
         "max": 629,
-        "kampanjAndel": 65.5
+        "kampanjAndel": 60.7
       }
     ],
     "nyckeltal": {
-      "antal": 90,
+      "antal": 89,
       "operatorer": 15,
-      "kampanjAndel": 58.9,
-      "snittHojning": 4.4,
-      "medianHojningKr": 150,
-      "utanBindningAndel": 64.4,
+      "kampanjAndel": 55.1,
+      "snittHojning": 4.9,
+      "medianHojningKr": 110,
+      "utanBindningAndel": 65.2,
       "medianPerGb": 14
     }
   }
