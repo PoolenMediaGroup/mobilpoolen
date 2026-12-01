@@ -53,8 +53,8 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1 000 Mbit/s",
     pris: 529,
-    kampanjpris: 264.5,
-    kampanjManader: 12,
+    kampanjpris: 349,
+    kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
     startavgift: null,
@@ -62,7 +62,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.telia.se/bredband/mobilt-bredband/mobilt-bredband-obegraensad",
     notis:
-      "Black Week: 264,50 kr/mån (Telia visar 265 kr) i 12 mån med 24 mån bindning, därefter 529 kr/mån, enligt telia.se (kontrollerad 2026-11-27). Routern ingår vid 24 mån bindning. Fungerar endast i Sverige.",
+      "Julerbjudande: 349 kr/mån i 24 mån med 24 mån bindning, därefter 529 kr/mån, enligt telia.se (kontrollerad 2026-12-01). Routern ingår vid 24 mån bindning. Fungerar endast i Sverige.",
   },
   {
     id: "telia-bb-mobilt-bredband-70-gb",
@@ -204,7 +204,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. Black Weeks-pris 209 kr/mån i 24 mån (11 nov 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 209 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-1000-utan-bindning",
@@ -245,7 +245,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. Black Weeks-pris 189 kr/mån i 24 mån (11 nov 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. 189 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-100-utan-bindning",
@@ -504,16 +504,16 @@ export const BREDBAND_DATA: Bredband[] = [
     notis: "Oanvänd surf sparas. Surfen spärras när den är slut.",
   },
   {
-    id: "fello-bb-fello-mobilt-bredband-125-gb",
+    id: "fello-bb-fello-mobilt-bredband-175-gb",
     operator: "fello",
-    namn: "Fello Mobilt Bredband 125 GB",
+    namn: "Fello Mobilt Bredband 175 GB",
     typ: "surfsim",
     kategori: "jamfor",
-    gb: 125,
+    gb: 175,
     hastighet: "upp till 300 Mbit/s",
-    pris: 250,
-    kampanjpris: 125,
-    kampanjManader: 2,
+    pris: 290,
+    kampanjpris: 145,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
@@ -521,7 +521,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.fello.se/mobilt-bredband/",
     notis:
-      "Halva priset i 2 månader vid nybeställning plus trippel surf (375 GB) i 24 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-11-21). Spara upp till 100 GB. Ingen bindningstid.",
+      "Halva priset i 4 månader vid nybeställning plus 100 GB extra surf giltig i 12 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-12-01), därefter 290 kr/mån. Spara upp till 100 GB. Ingen bindningstid.",
   },
   {
     id: "fello-bb-fello-mobilt-bredband-25-gb",
@@ -533,7 +533,7 @@ export const BREDBAND_DATA: Bredband[] = [
     hastighet: "upp till 300 Mbit/s",
     pris: 150,
     kampanjpris: 75,
-    kampanjManader: 2,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
@@ -541,7 +541,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.fello.se/mobilt-bredband/",
     notis:
-      "Halva priset i 2 månader vid nybeställning plus dubbel surf (50 GB) i 24 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-11-21).",
+      "Halva priset i 4 månader vid nybeställning plus 100 GB extra surf giltig i 12 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-12-01), därefter 150 kr/mån. Spara upp till 100 GB. Ingen bindningstid.",
   },
   {
     id: "fello-bb-fello-mobilt-bredband-5-gb",
@@ -553,7 +553,7 @@ export const BREDBAND_DATA: Bredband[] = [
     hastighet: "upp till 300 Mbit/s",
     pris: 90,
     kampanjpris: 45,
-    kampanjManader: 2,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
@@ -561,7 +561,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.fello.se/mobilt-bredband/",
     notis:
-      "Halva priset i 2 månader vid nybeställning plus dubbel surf (10 GB) i 24 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-11-21).",
+      "Halva priset i 4 månader vid nybeställning plus 100 GB extra surf giltig i 12 mån enligt fello.se/mobilt-bredband (kontrollerad 2026-12-01), därefter 90 kr/mån. Spara upp till 100 GB. Ingen bindningstid.",
   },
   {
     id: "chilimobil-bb-fri-surf-bredband-full-fart",

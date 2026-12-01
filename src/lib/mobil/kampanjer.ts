@@ -7,20 +7,7 @@ import { arVillkorat, snittForstaAret, totalKostnad } from "./berakna";
  * operatörens sida, kontrollerat 21 november 2026. Efter datumet visas
  * kampanjen som "kontrollera hos operatören" tills datan är uppdaterad.
  */
-export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
-  telia: {
-    datum: "2026-11-30",
-    text: "Telia skriver att Black Week pågår 16 till 30 november 2026. Det gäller halva priset i sex månader på Obegränsad och Obegränsad Plus med 24 månaders bindningstid.",
-  },
-  tre: {
-    datum: "2026-11-30",
-    text: "Tre skriver att Black Week-priserna med 24 månaders bindning och dubbel surf på 25 GB, totalt 50 GB i 24 månader, gäller till och med 30 november 2026.",
-  },
-  fello: {
-    datum: "2026-11-30",
-    text: "Fello skriver att Black Week har sista dagen 30 november 2026. Det gäller 30 kr i månaden i tre månader vid nybeställning och dubbel eller trippel surf i 24 månader.",
-  },
-};
+export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {};
 
 export type Kampanj = {
   a: Abonnemang;
