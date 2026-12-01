@@ -48,9 +48,9 @@
           "gb": null,
           "obegransad": true,
           "pris": 629,
-          "kampanjpris": 469,
+          "kampanjpris": 529,
           "kampanjMan": 24,
-          "kampanjText": "Erbjudande med bindningsrabatt: 469 kr/mån i 24 månader, därefter 629 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 13 nov 2026).",
+          "kampanjText": "Erbjudande med bindningsrabatt: 529 kr/mån i 24 månader, därefter 629 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
           "bindning": 24,
           "euGb": 100,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
@@ -76,9 +76,9 @@
           "gb": null,
           "obegransad": true,
           "pris": 499,
-          "kampanjpris": 349,
+          "kampanjpris": 449,
           "kampanjMan": 24,
-          "kampanjText": "Erbjudande med bindningsrabatt: 349 kr/mån i 24 månader, därefter 499 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 13 nov 2026).",
+          "kampanjText": "Erbjudande med bindningsrabatt: 449 kr/mån i 24 månader, därefter 499 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
           "bindning": 24,
           "euGb": 100,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
@@ -104,9 +104,9 @@
           "gb": 25,
           "obegransad": false,
           "pris": 399,
-          "kampanjpris": 329,
+          "kampanjpris": 349,
           "kampanjMan": 24,
-          "kampanjText": "Erbjudande med bindningsrabatt: 329 kr/mån i 24 månader, därefter 399 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 13 nov 2026).",
+          "kampanjText": "Erbjudande med bindningsrabatt: 349 kr/mån i 24 månader, därefter 399 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
           "bindning": 24,
           "euGb": 25,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
@@ -124,8 +124,22 @@
           "bindning": 0,
           "euGb": 10,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
-          "ovrigt": "Ingen bindningsrabatt visas för 10 GB på telenor.se (29 okt 2026). Surfmängden gäller även i EU/EES och 16 andra länder.",
+          "ovrigt": "Surfmängden gäller även i EU/EES och 16 andra länder. Pris utan bindningstid enligt prislistan (giltig fr.o.m. 9 okt 2026).",
           "kalla": "https://mediearkivet.telenor.se/Data/mw/Pdf/TY32141.pdf"
+        },
+        {
+          "namn": "Telenor 10 GB, 24 mån bindning",
+          "gb": 10,
+          "obegransad": false,
+          "pris": 249,
+          "kampanjpris": 229,
+          "kampanjMan": 24,
+          "kampanjText": "Erbjudande med bindningsrabatt: 229 kr/mån i 24 månader, därefter 249 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
+          "bindning": 24,
+          "euGb": 10,
+          "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
+          "ovrigt": "Surfmängden gäller även i EU/EES och 16 andra länder. Utan bindningstid kostar 10 GB 299 kr/mån.",
+          "kalla": "https://www.telenor.se/handla/mobilabonnemang/"
         }
       ],
       "kallor": [
@@ -135,7 +149,7 @@
         "https://www.telenor.se/support/mobiltelefoni/abonnemang/bindningstid-uppsagningstid/",
         "https://www.telenor.se/handla/mobilabonnemang/obegransad-surf/"
       ],
-      "kontrollerad": "2026-11-30",
+      "kontrollerad": "2026-12-01",
       "osakert": [
         "Kampanjpriserna (bindningsrabatt) lästes från telenor.se renderad i webbläsare med bindning påslagen. Brytaren för obundet pris gick inte att växla automatiskt; priset utan bindning är taget ur prislistan (månadsavgift) och sidans 'Tidigare'-pris, som är samma.",
         "Att abonnemangen går att teckna helt utan bindning bygger på supportsidan ('kan välja att binda') och prislistan, inte på en visad kassa.",
@@ -474,7 +488,7 @@
         "https://vimla.se/kontakt-vimlare/",
         "https://vimla.se/kontantkort/"
       ],
-      "kontrollerad": "2026-11-30",
+      "kontrollerad": "2026-12-01",
       "osakert": [
         "Kampanjens slutdatum anges inte på vimla.se.",
         "Kampanjen gäller 'nya Vimlare'; om den gäller vid nummerflytt såväl som nytt nummer framgår inte.",

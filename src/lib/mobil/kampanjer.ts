@@ -12,10 +12,6 @@ export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
     datum: "2026-11-30",
     text: "Telia skriver att Black Week pågår 16 till 30 november 2026. Det gäller halva priset i sex månader på Obegränsad och Obegränsad Plus med 24 månaders bindningstid.",
   },
-  tele2: {
-    datum: "2026-11-30",
-    text: "Tele2 skriver att erbjudandena under Black Cheap Weeks gäller till och med 30 november 2026.",
-  },
   tre: {
     datum: "2026-11-30",
     text: "Tre skriver att Black Week-priserna med 24 månaders bindning och dubbel surf på 25 GB, totalt 50 GB i 24 månader, gäller till och med 30 november 2026.",

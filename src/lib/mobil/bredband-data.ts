@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-11-30.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-01.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-11-30";
+export const BREDBAND_KONTROLLERAD = "2026-12-01";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -112,7 +112,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 499,
-    kampanjpris: 189,
+    kampanjpris: 289,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -122,7 +122,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. Black Cheap Weeks: 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-11-27), därefter 499 kr/mån. Tele2 skriver att Black Cheap Weeks gäller t.o.m. 30 november 2026.",
+      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 289 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 499 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-max-utan-bindning",
@@ -153,7 +153,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 100 Mbit/s",
     pris: 399,
-    kampanjpris: 189,
+    kampanjpris: 239,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -163,7 +163,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 100 Mbit/s. Black Weeks-pris 189 kr/mån i 24 mån (11 nov 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, upp till 100 Mbit/s. 239 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 399 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-bas-utan-bindning",

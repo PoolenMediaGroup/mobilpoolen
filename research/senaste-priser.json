@@ -131,7 +131,7 @@
  },
  "tele2|Mobil 15 GB|privat": {
   "pris": 329,
-  "kampanjpris": 199,
+  "kampanjpris": 249,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang",
@@ -141,7 +141,7 @@
  },
  "tele2|Mobil Obegränsad|privat": {
   "pris": 479,
-  "kampanjpris": 299,
+  "kampanjpris": 379,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang",
@@ -151,7 +151,7 @@
  },
  "tele2|Mobil Obegränsad Max|privat": {
   "pris": 519,
-  "kampanjpris": 349,
+  "kampanjpris": 429,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang",
@@ -161,7 +161,7 @@
  },
  "tele2|Seniorabonnemang 5 GB (65+)|privat": {
   "pris": 249,
-  "kampanjpris": 189,
+  "kampanjpris": 169,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang/senior",
@@ -171,7 +171,7 @@
  },
  "tele2|Seniorabonnemang 15 GB (65+)|privat": {
   "pris": 279,
-  "kampanjpris": 199,
+  "kampanjpris": 249,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang/senior",
@@ -181,7 +181,7 @@
  },
  "tele2|Seniorabonnemang Obegränsad (65+)|privat": {
   "pris": 429,
-  "kampanjpris": 299,
+  "kampanjpris": 379,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/mobilabonnemang/senior",
@@ -201,7 +201,7 @@
  },
  "telenor|Obegränsat Plus, 24 mån bindning|privat": {
   "pris": 629,
-  "kampanjpris": 469,
+  "kampanjpris": 529,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
@@ -221,7 +221,7 @@
  },
  "telenor|Obegränsat, 24 mån bindning|privat": {
   "pris": 499,
-  "kampanjpris": 349,
+  "kampanjpris": 449,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
@@ -241,7 +241,7 @@
  },
  "telenor|25 GB, 24 mån bindning|privat": {
   "pris": 399,
-  "kampanjpris": 329,
+  "kampanjpris": 349,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
@@ -257,6 +257,16 @@
   "kalla": "https://mediearkivet.telenor.se/Data/mw/Pdf/TY32141.pdf",
   "operator": "telenor",
   "namn": "10 GB",
+  "kundtyp": "privat"
+ },
+ "telenor|10 GB, 24 mån bindning|privat": {
+  "pris": 249,
+  "kampanjpris": 229,
+  "kampanjManader": 24,
+  "startavgift": null,
+  "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
+  "operator": "telenor",
+  "namn": "10 GB, 24 mån bindning",
   "kundtyp": "privat"
  },
  "tre|Obegränsad surf|privat": {
@@ -321,7 +331,7 @@
  },
  "comviq|5 GB|privat": {
   "pris": 129,
-  "kampanjpris": 29,
+  "kampanjpris": 59,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/",
@@ -331,7 +341,7 @@
  },
  "comviq|5 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 129,
-  "kampanjpris": 29,
+  "kampanjpris": 59,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -341,7 +351,7 @@
  },
  "comviq|20 GB|privat": {
   "pris": 229,
-  "kampanjpris": 49,
+  "kampanjpris": 109,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/",
@@ -351,7 +361,7 @@
  },
  "comviq|20 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 229,
-  "kampanjpris": 49,
+  "kampanjpris": 109,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -361,7 +371,7 @@
  },
  "comviq|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": 89,
+  "kampanjpris": 179,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/",
@@ -371,7 +381,7 @@
  },
  "comviq|100 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 359,
-  "kampanjpris": 89,
+  "kampanjpris": 179,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -381,7 +391,7 @@
  },
  "comviq|Student 14 GB|privat": {
   "pris": 129,
-  "kampanjpris": 29,
+  "kampanjpris": 59,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",
@@ -391,7 +401,7 @@
  },
  "comviq|Student 40 GB|privat": {
   "pris": 209,
-  "kampanjpris": 49,
+  "kampanjpris": 99,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",
@@ -401,7 +411,7 @@
  },
  "comviq|Student 100 GB|privat": {
   "pris": 309,
-  "kampanjpris": 69,
+  "kampanjpris": 149,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",
@@ -1471,8 +1481,8 @@
  },
  "tele2|Företag 60 GB|foretag": {
   "pris": 399,
-  "kampanjpris": 269,
-  "kampanjManader": 24,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.tele2.se/foretag/mobilabonnemang",
   "operator": "tele2",
@@ -1481,8 +1491,8 @@
  },
  "tele2|Företag Obegränsad|foretag": {
   "pris": 499,
-  "kampanjpris": 289,
-  "kampanjManader": 24,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.tele2.se/foretag/mobilabonnemang",
   "operator": "tele2",
@@ -1491,7 +1501,7 @@
  },
  "tele2|Företag Obegränsad Max|foretag": {
   "pris": 599,
-  "kampanjpris": 299,
+  "kampanjpris": 499,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tele2.se/foretag/mobilabonnemang",
