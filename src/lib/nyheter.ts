@@ -87,6 +87,82 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "mobilpriserna-november-2026",
+    titel: "Mobilpriserna i november 2026: obegränsad surf 32 kr billigare i median",
+    seoTitel: "Mobilpriserna i november 2026",
+    ingress:
+      "Medianpriset för obegränsad surf sjönk från 459 till 427 kr/mån första året i november. 58 procent av abonnemangen hade kampanjpris, mot 52 i oktober.",
+    avsandare: "Mobilpoolen",
+    kategori: "Priser och villkor",
+    typ: "fast",
+    bild: "vag-mynt",
+    nyckeltal: {
+      varde: "427 kr",
+      text: "median per månad första året för obegränsad surf i november",
+    },
+    handelseIso: "2026-11-30",
+    publiceradIso: "2026-12-01",
+    uppdateradIso: "2026-12-01",
+    innehall: [
+      {
+        typ: "p",
+        text: "Black Week drog ned priserna på obegränsad surf och små surfmängder i november. Mobilpoolens [prisindex](/prisindex) räknar snittpriset per månad första året, med kampanjpris och startavgift, för 89 abonnemang från 15 operatörer som alla privatpersoner kan teckna. Novembers siffror är kontrollerade 30 november, oktobers 29 oktober.",
+      },
+      { typ: "h2", text: "Det här ändrades i november" },
+      {
+        typ: "ul",
+        punkter: [
+          "Obegränsad surf: 427 kr/mån i median, 32 kr lägre än i oktober (459 kr).",
+          "5 till 15 GB: 147 kr/mån, 16 kr lägre (163 kr). 1 till 3 GB: 109,50 kr, 6 kr lägre.",
+          "20 till 60 GB: 238 kr/mån, 3,50 kr lägre. 10 till 30 GB: 199 kr, i stort sett oförändrat.",
+          "50 till 150 GB och 100 till 300 GB: 285 kr/mån, 3 kr högre än i oktober (282 kr).",
+          "Andelen abonnemang med kampanjpris steg från 51,8 till 58,4 procent. När kampanjen tar slut höjs priset med 180 kr/mån i median, mot 130 kr i oktober.",
+        ],
+      },
+      { typ: "h2", text: "Prisändringar i november" },
+      {
+        typ: "ul",
+        punkter: [
+          "Inga ordinarie priser för privatpersoner ändrades. Vår logg visar i stället 96 ändrade kampanjpriser på privatabonnemang hos tio operatörer.",
+          "Nytt: Tre utan bindningstid (6 GB 249 kr, 25 GB 349 kr och obegränsad surf 449 kr/mån, 2 november) och Tellus 100 GB för 18 till 54 år (349 kr/mån, 4 november).",
+          "Telia Mobil Obegränsad med 24 månaders bindningstid lades till 8 november (449 kr/mån i 12 månader, sedan 499 kr) och togs bort igen 1 december. Telia Mobil 10 GB med 24 månaders bindningstid togs bort 17 november.",
+          "Företag: ordinarie pris för Telia Företag 10 GB höjdes från 349 till 399 kr/mån exkl. moms (10 november). 349 kr gäller nu som kampanjpris i 24 månader med bindningstid.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Novembers siffror är tagna sista dagen av Black Week hos flera operatörer. Dagen efter, 1 december, var medianen för obegränsad surf 454 kr/mån och för 5 till 15 GB 159,50 kr. Har du tecknat ett kampanjpris: se efter när det tar slut och vad du betalar sedan. Jämför snittpriset första året i [jämförelsen](/) och se [kampanjerna just nu](/kampanjer).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Mobilpoolen",
+        titel: "Prisindex för mobilabonnemang",
+        url: "https://mobilpoolen.se/prisindex",
+        datum: "kontrollerad 30 november och 1 december 2026",
+      },
+      {
+        utgivare: "Tre",
+        titel: "Mobilabonnemang",
+        url: "https://www.tre.se/handla/mobilabonnemang/abonnemang",
+        datum: "kontrollerad 2 november 2026",
+      },
+      {
+        utgivare: "Tellus",
+        titel: "Handla",
+        url: "https://tellusmobil.se/handla/",
+        datum: "kontrollerad 4 november 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/prisindex", label: "Prisindex för mobilabonnemang" },
+      { href: "/kampanjer", label: "Kampanjer just nu" },
+      { href: "/obegransad-surf", label: "Obegränsad surf" },
+      { href: "/guider/kampanjpris-efter-kampanjen", label: "När kampanjpriset tar slut" },
+    ],
+  },
+  {
     slug: "telia-koper-telavox-foretagskunder",
     titel: "Telia köper Telavox företagskunder i Norden",
     seoTitel: "Telia köper Telavox företagskunder",
@@ -158,7 +234,7 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     titel: "Black Week 2026: så mycket betalar du när kampanjmånaderna är slut",
     seoTitel: "Black Week 2026: mobilabonnemang",
     ingress:
-      "Telia, Tele2, Tre, Comviq och Fello avslutar Black Week 30 november, Hallon 2 december. Hallon 5 GB kostar 9 kr/mån i fyra månader, sedan 109 kr.",
+      "Black Week är slut hos Telia, Tele2, Tre, Comviq och Fello, och flera har nya kampanjer. Hallon 5 GB kostar 9 kr/mån i fyra månader, sedan 109 kr.",
     avsandare: "Mobilpoolen",
     kategori: "Tips och råd",
     typ: "tips",
@@ -166,7 +242,7 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     nyckeltal: { varde: "109 kr", text: "per månad efter fyra månader för 9 kr (Hallon 5 GB)" },
     handelseIso: "2026-11-10",
     publiceradIso: "2026-11-10",
-    uppdateradIso: "2026-11-24",
+    uppdateradIso: "2026-12-01",
     innehall: [
       {
         typ: "p",
@@ -232,10 +308,23 @@ const NYHETER_OSORTERADE: Nyhet[] = [
           "Tre anger minsta totalkostnad 7 176 kr för Obegränsat, alltså 299 kr i 24 månader. Vad priset blir efter 24 månader framgår inte.",
         ],
       },
+      { typ: "h2", text: "Nytt 1 december: Black Week är slut" },
+      {
+        typ: "ul",
+        punkter: [
+          "Telia har bytt till ett julerbjudande. Obegränsad Plus kostar 469 kr/mån i 12 månader och sedan 569 kr/mån, med 24 månaders bindningstid. Obegränsad med bindningstid finns inte längre.",
+          "Tele2 har bytt till Cheap Christmas med samma pris i 24 månader och 24 månaders bindningstid. 15 GB kostar 249 kr/mån med dubbel surf (30 GB), Obegränsad 379 kr/mån och Obegränsad Max 429 kr/mån.",
+          "Tre har inga kampanjpriser. Med 24 månaders bindningstid kostar Obegränsat 429 kr/mån, 25 GB 329 kr och 6 GB 229 kr.",
+          "Telenor kräver fortfarande 24 månaders bindningstid men har höjt kampanjpriserna. Obegränsat kostar 449 kr/mån i 24 månader (var 349 kr), Obegränsat Plus 529 kr (var 469 kr) och 25 GB 349 kr (var 329 kr). Nytt är 10 GB för 229 kr/mån i 24 månader, sedan 249 kr.",
+          "Comviq har halva priset i sex månader: 5 GB 59 kr/mån och sedan 129 kr, 100 GB 179 kr/mån och sedan 359 kr. Med 12 månaders bindningstid får du också dubbel surf för alltid. Slutdatum framgår inte.",
+          "Fello kostar 20 kr/mån i tre månader och ger 100 GB extra surf i 12 månader. Slutdatum framgår inte.",
+          "Hallons Black Weeks och Vimlas kampanj syntes fortfarande 1 december.",
+        ],
+      },
       { typ: "h2", text: "Vad det betyder för dig" },
       {
         typ: "p",
-        text: "Räkna på hela året, inte på första fakturan. Efter fyra månader stiger Hallons pris med mellan 100 och 310 kr i månaden, beroende på surfmängd. För 100 GB blir snittet första året 256 kr i månaden. Hallon har ingen bindningstid, så du kan byta igen när kampanjen är slut. Comviqs 5 GB utan bindningstid ger 79 kr i månaden i snitt första året, mot 76 kr för Hallons 5 GB, 87 kr för Vimlas och 98 kr för Fellos. Hos Tele2, Tre och Telenor är du i stället bunden i 24 månader. Med obegränsad surf skiljer det 50 kr i månaden under bindningstiden: 299 kr hos Tele2 och Tre och 349 kr hos Telenor. Hos Telia gäller halva priset bara de första sex av 24 bundna månader, så snittet under bindningstiden blir 437 kr i månaden för Obegränsad.",
+        text: "Räkna på hela året, inte på första fakturan. Efter fyra månader stiger Hallons pris med mellan 100 och 310 kr i månaden, beroende på surfmängd. För 100 GB blir snittet första året 256 kr i månaden. Hallon har ingen bindningstid, så du kan byta igen när kampanjen är slut. Den 1 december ger Hallons 5 GB 76 kr i månaden i snitt första året, mot 87 kr för Vimlas, 94 kr för Comviqs utan bindningstid och 95 kr för Fellos. Hos Tele2, Tre och Telenor är du i stället bunden i 24 månader. Med obegränsad surf kostar det under bindningstiden 379 kr i månaden hos Tele2, 429 kr hos Tre och 449 kr hos Telenor. Hos Telia gäller julpriset de första 12 av 24 bundna månader, så Obegränsad Plus kostar 519 kr i månaden i snitt under bindningstiden.",
       },
       {
         typ: "p",
@@ -308,6 +397,42 @@ const NYHETER_OSORTERADE: Nyhet[] = [
         titel: "Black Friday 2026",
         url: "https://www.tele2.se/erbjudanden/black-friday",
         datum: "kontrollerad 16 november 2026",
+      },
+      {
+        utgivare: "Telia",
+        titel: "Mobilabonnemang: julerbjudande",
+        url: "https://www.telia.se/mobilabonnemang",
+        datum: "kontrollerad 1 december 2026",
+      },
+      {
+        utgivare: "Tele2",
+        titel: "Mobilabonnemang: Cheap Christmas",
+        url: "https://www.tele2.se/mobilabonnemang",
+        datum: "kontrollerad 1 december 2026",
+      },
+      {
+        utgivare: "Tre",
+        titel: "Mobilabonnemang",
+        url: "https://www.tre.se/handla/mobilabonnemang",
+        datum: "kontrollerad 1 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Mobilabonnemang",
+        url: "https://www.telenor.se/handla/mobilabonnemang/",
+        datum: "kontrollerad 1 december 2026",
+      },
+      {
+        utgivare: "Comviq",
+        titel: "Mobilabonnemang",
+        url: "https://www.comviq.se/mobilabonnemang",
+        datum: "kontrollerad 1 december 2026",
+      },
+      {
+        utgivare: "Fello",
+        titel: "Mobilabonnemang",
+        url: "https://www.fello.se/",
+        datum: "kontrollerad 1 december 2026",
       },
       {
         utgivare: "Tele2",

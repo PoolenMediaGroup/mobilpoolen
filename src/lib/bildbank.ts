@@ -363,6 +363,13 @@ export const BILDER = {
     fotograf: "VeConsultaHoy",
     kalla: "Pixabay 3255267",
   },
+  "vag-mynt": {
+    alt: "Gammal balansvåg i mässing med mynt i den ena vågskålen",
+    kategori: "ovrigt",
+    taggar: ["priser", "jämförelse", "prisindex", "mynt"],
+    fotograf: "MamaClown",
+    kalla: "Pixabay 2862708",
+  },
 } satisfies Record<string, Post>;
 
 export type Bildnyckel = keyof typeof BILDER;
