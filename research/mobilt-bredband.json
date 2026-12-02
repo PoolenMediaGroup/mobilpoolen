@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-12-01",
+  "kontrollerad": "2026-12-02",
   "erbjudanden": [
     {
       "operator": "telia",
@@ -57,21 +57,39 @@
     },
     {
       "operator": "telia",
+      "namn": "Mobilt bredband 125 GB",
+      "typ": "surfsim",
+      "gb": 125,
+      "hastighet": null,
+      "pris": 329,
+      "kampanjpris": null,
+      "kampanjManader": null,
+      "bindning": 0,
+      "uppsagning": null,
+      "startavgift": null,
+      "routerkostnad": null,
+      "femg": true,
+      "krav": false,
+      "kalla": "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-125-gb",
+      "notis": "329 kr/mån utan bindningstid enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-02). 50 kr/mån rabatt med fast bredband från Telia. Varianten visas igen efter att ha saknats 21 november. Hastighet anges inte på produktsidan."
+    },
+    {
+      "operator": "telia",
       "namn": "Mobilt bredband 70 GB",
       "typ": "surfsim",
       "gb": 70,
       "hastighet": "upp till 600 Mbit/s i tätorter med 5G",
       "pris": 289,
-      "kampanjpris": null,
-      "kampanjManader": null,
-      "bindning": 0,
+      "kampanjpris": 269,
+      "kampanjManader": 24,
+      "bindning": 24,
       "uppsagning": null,
       "startavgift": null,
       "routerkostnad": "ingår vid 24 mån bindning",
       "femg": true,
       "krav": false,
       "kalla": "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-70-gb",
-      "notis": "Ingen kampanj i Telias produktdata (kontrollerad 2026-11-21), 289 kr/mån utan bindning. Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut."
+      "notis": "269 kr/mån i 24 mån med 24 mån bindning, därefter 289 kr/mån, enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-02; produktsidan skriver 'Abonnemang, 24 mån bindningstid'). Priset utan bindning framgår inte [KONTROLLERA]. Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut."
     },
     {
       "operator": "telia",
@@ -89,7 +107,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-40-gb",
-      "notis": "Ingen bindningstid. Extra surf kan köpas när surfen tar slut. 125 GB-varianten finns inte längre (sidan leder om)."
+      "notis": "Ingen bindningstid. Extra surf kan köpas när surfen tar slut."
     },
     {
       "operator": "tele2",
@@ -98,7 +116,7 @@
       "gb": null,
       "hastighet": "upp till 1000 Mbit/s",
       "pris": 499,
-      "kampanjpris": 289,
+      "kampanjpris": 219,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
@@ -107,7 +125,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.tele2.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 289 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 499 kr/mån. Slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 219 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 289 kr 1 dec), därefter 499 kr/mån. Slutdatum framgår inte."
     },
     {
       "operator": "tele2",
@@ -134,7 +152,7 @@
       "gb": null,
       "hastighet": "upp till 100 Mbit/s",
       "pris": 399,
-      "kampanjpris": 239,
+      "kampanjpris": 189,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
@@ -143,7 +161,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.tele2.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, upp till 100 Mbit/s. 239 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 399 kr/mån. Slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, upp till 100 Mbit/s. 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 239 kr 1 dec), därefter 399 kr/mån. Slutdatum framgår inte."
     },
     {
       "operator": "tele2",
@@ -530,7 +548,7 @@
       "gb": null,
       "hastighet": "full hastighet (Full Fart)",
       "pris": 449,
-      "kampanjpris": 249,
+      "kampanjpris": 349,
       "kampanjManader": 2,
       "bindning": 0,
       "uppsagning": 1,
@@ -539,7 +557,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://chilimobil.se/wp-content/uploads/2026/02/Prislista-privat-hastighet-med-5G-260101.pdf",
-      "notis": "Fri surf i Sverige, men efter 50 GB per dygn sänks hastigheten till 1 Mbit/s (5 GB åt gången kan beställas gratis). Kampanjen 200 kr rabatt i 2 mån (249 kr, därefter 449) enligt chilimobil.se/bredband, kontrollerad 2026-11-21. Finns även med Viaplay (524 kr) och som årsabonnemang."
+      "notis": "Fri surf i Sverige, men efter 50 GB per dygn sänks hastigheten till 1 Mbit/s (5 GB åt gången kan beställas gratis). Kampanjen 349 kr/mån i 2 mån, därefter 449 kr, enligt chilimobil.se och chilimobil.se/bredband, kontrollerad 2026-12-02 (var 249 kr). Finns även med Viaplay (524 kr) och som årsabonnemang."
     },
     {
       "operator": "chilimobil",
