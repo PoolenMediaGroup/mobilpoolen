@@ -87,6 +87,69 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "se-alert-test-7-december-2026",
+    titel: "SE-Alert testas 7 december: mobilen larmar även i tyst läge",
+    seoTitel: "SE-Alert testas i mobilen 7 december",
+    ingress:
+      "Måndag 7 december klockan 15.00 testas SE-Alert i hela Sverige. Alla uppdaterade smarta mobiler får en notis med skarp signal, även i tyst läge.",
+    avsandare: "PTS",
+    kategori: "Nät och täckning",
+    typ: "nyhet",
+    bild: "varningssiren-mast",
+    nyckeltal: {
+      varde: "15.00",
+      text: "måndag 7 december larmar uppdaterade mobiler i hela Sverige",
+    },
+    handelseIso: "2026-12-01",
+    publiceradIso: "2026-12-02",
+    uppdateradIso: "2026-12-02",
+    innehall: [
+      {
+        typ: "p",
+        text: "Måndagen den 7 december klockan 15.00 testas varningssystemet SE-Alert för första gången i hela Sverige, meddelade PTS den 1 december 2026. Testet sker samtidigt som kvartalstestet av Hesa Fredrik. Klockan 15.05 kommer ett meddelande om att faran är över.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "SE-Alert skickar Viktigt meddelande till allmänheten direkt till mobilen via mobilmasterna, med tekniken cell broadcast. Ingen app eller registrering behövs. Systemet är i drift sedan 1 juli 2026.",
+          "Alla i Sverige med en uppdaterad smart mobil som är påslagen och ansluten till mobilnätet får testet, även barn och turister.",
+          "Mobilen visar en textnotis med skarp ljudsignal och vibration, även i tyst läge. Texten är på svenska följt av engelska.",
+          "De fyra nätägande operatörerna Telia, Telenor, Tele2 och Tre deltar, tillsammans med Myndigheten för civilt försvar, SOS Alarm och PTS.",
+          "iPhone behöver vara iPhone 11 eller senare med iOS 26.5 eller senare och uppdaterade operatörsinställningar. För bäst funktion behövs iOS 27.2, eftersom tidigare versioner kan visa fel rubriker eller översättningar. Android behöver version 12 eller senare (Android Go 13) med Google Play-systemuppdatering från juni 2026 eller senare.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Uppdatera mobilen före måndag. På iPhone kan du behöva godkänna nya operatörsinställningar, som du hittar under Inställningar, Allmänt, Om. Du behöver inte göra något när testet kommer. Vill du slippa signalen kan du enligt Myndigheten för civilt försvar stänga av mobilen eller sätta den i flygplansläge mellan ungefär 14.50 och 15.10. Har du hörapparat eller hörlurar rekommenderar myndigheten flygplansläge under testet, eller att du tar ut dem. Berätta gärna om testet för barn och äldre i förväg.",
+      },
+      {
+        typ: "p",
+        text: "SE-Alert fungerar oavsett vilken operatör eller vilket abonnemang du har, enligt Myndigheten för civilt försvar. De fyra nätägarna har byggt in tekniken i sina nät, och operatörer utan eget nät går i något av dem. Här ser du [vilket nät din operatör använder](/guider/vilket-nat-anvander-operatoren). Läs mer om [mobilnäten i Sverige](/nat).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "PTS",
+        titel: "SE-Alert testas i hela landet",
+        url: "https://via.tt.se/pressmeddelande/4664547/se-alert-testas-i-hela-landet?publisherId=3236104&lang=sv",
+        datum: "1 december 2026",
+      },
+      {
+        utgivare: "Myndigheten för civilt försvar",
+        titel: "SE-Alert: viktigt meddelande direkt i mobilen",
+        url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/viktigt-meddelande-till-allmanheten-vma-och-andra-varningar/se-alert/",
+        datum: "granskad 1 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/nat", label: "Mobilnäten i Sverige" },
+      { href: "/guider/vilket-nat-anvander-operatoren", label: "Vilket nät använder operatören?" },
+      { href: "/guider/2g-3g-nedslackning", label: "2G och 3G släcks ned" },
+    ],
+  },
+  {
     slug: "mobilpriserna-november-2026",
     titel: "Mobilpriserna i november 2026: obegränsad surf 32 kr billigare i median",
     seoTitel: "Mobilpriserna i november 2026",
