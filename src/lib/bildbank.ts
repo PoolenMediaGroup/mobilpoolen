@@ -370,6 +370,13 @@ export const BILDER = {
     fotograf: "MamaClown",
     kalla: "Pixabay 2862708",
   },
+  "varningssiren-mast": {
+    alt: "Varningssiren med tre högtalare på en hög mast bland kala träd mot blå himmel",
+    kategori: "ovrigt",
+    taggar: ["varning", "siren", "vma", "beredskap", "larm"],
+    fotograf: "Adadriaans",
+    kalla: "Pixabay 5006181",
+  },
 } satisfies Record<string, Post>;
 
 export type Bildnyckel = keyof typeof BILDER;
