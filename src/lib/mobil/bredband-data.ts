@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-01.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-02.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-01";
+export const BREDBAND_KONTROLLERAD = "2026-12-02";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -65,6 +65,26 @@ export const BREDBAND_DATA: Bredband[] = [
       "Julerbjudande: 349 kr/mån i 24 mån med 24 mån bindning, därefter 529 kr/mån, enligt telia.se (kontrollerad 2026-12-01). Routern ingår vid 24 mån bindning. Fungerar endast i Sverige.",
   },
   {
+    id: "telia-bb-mobilt-bredband-125-gb",
+    operator: "telia",
+    namn: "Mobilt bredband 125 GB",
+    typ: "surfsim",
+    kategori: "jamfor",
+    gb: 125,
+    hastighet: null,
+    pris: 329,
+    kampanjpris: null,
+    kampanjManader: null,
+    bindning: 0,
+    uppsagning: null,
+    startavgift: null,
+    router: null,
+    femg: true,
+    kalla: "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-125-gb",
+    notis:
+      "329 kr/mån utan bindningstid enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-02). 50 kr/mån rabatt med fast bredband från Telia. Varianten visas igen efter att ha saknats 21 november. Hastighet anges inte på produktsidan.",
+  },
+  {
     id: "telia-bb-mobilt-bredband-70-gb",
     operator: "telia",
     namn: "Mobilt bredband 70 GB",
@@ -73,16 +93,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 70,
     hastighet: "upp till 600 Mbit/s i tätorter med 5G",
     pris: 289,
-    kampanjpris: null,
-    kampanjManader: null,
-    bindning: 0,
+    kampanjpris: 269,
+    kampanjManader: 24,
+    bindning: 24,
     uppsagning: null,
     startavgift: null,
     router: "ingår vid 24 mån bindning",
     femg: true,
     kalla: "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-70-gb",
     notis:
-      "Ingen kampanj i Telias produktdata (kontrollerad 2026-11-21), 289 kr/mån utan bindning. Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut.",
+      "269 kr/mån i 24 mån med 24 mån bindning, därefter 289 kr/mån, enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-02; produktsidan skriver 'Abonnemang, 24 mån bindningstid'). Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut.",
   },
   {
     id: "telia-bb-mobilt-bredband-40-gb",
@@ -112,7 +132,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 499,
-    kampanjpris: 289,
+    kampanjpris: 219,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -122,7 +142,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 289 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 499 kr/mån. Slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 219 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 289 kr 1 dec), därefter 499 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-max-utan-bindning",
@@ -153,7 +173,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 100 Mbit/s",
     pris: 399,
-    kampanjpris: 239,
+    kampanjpris: 189,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -163,7 +183,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 100 Mbit/s. 239 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-01), därefter 399 kr/mån. Slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, upp till 100 Mbit/s. 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 239 kr 1 dec), därefter 399 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-bas-utan-bindning",
@@ -572,7 +592,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "full hastighet (Full Fart)",
     pris: 449,
-    kampanjpris: 249,
+    kampanjpris: 349,
     kampanjManader: 2,
     bindning: 0,
     uppsagning: 1,
@@ -582,7 +602,7 @@ export const BREDBAND_DATA: Bredband[] = [
     kalla:
       "https://chilimobil.se/wp-content/uploads/2026/02/Prislista-privat-hastighet-med-5G-260101.pdf",
     notis:
-      "Fri surf i Sverige, men efter 50 GB per dygn sänks hastigheten till 1 Mbit/s (5 GB åt gången kan beställas gratis). Kampanjen 200 kr rabatt i 2 mån (249 kr, därefter 449) enligt chilimobil.se/bredband, kontrollerad 2026-11-21. Finns även med Viaplay (524 kr) och som årsabonnemang.",
+      "Fri surf i Sverige, men efter 50 GB per dygn sänks hastigheten till 1 Mbit/s (5 GB åt gången kan beställas gratis). Kampanjen 349 kr/mån i 2 mån, därefter 449 kr, enligt chilimobil.se och chilimobil.se/bredband, kontrollerad 2026-12-02 (var 249 kr). Finns även med Viaplay (524 kr) och som årsabonnemang.",
   },
   {
     id: "chilimobil-bb-fri-surf-bredband-100-mbit-s",
