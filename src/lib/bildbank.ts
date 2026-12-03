@@ -377,6 +377,13 @@ export const BILDER = {
     fotograf: "Adadriaans",
     kalla: "Pixabay 5006181",
   },
+  "mobil-varldskarta": {
+    alt: "Hand som håller en mobil framför en prickig världskarta på blå bakgrund",
+    kategori: "ovrigt",
+    taggar: ["utland", "samtal", "mobil", "världen", "bedrägeri"],
+    fotograf: "geralt",
+    kalla: "Pixabay 695164",
+  },
 } satisfies Record<string, Post>;
 
 export type Bildnyckel = keyof typeof BILDER;
