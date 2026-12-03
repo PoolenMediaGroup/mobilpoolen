@@ -87,6 +87,63 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "telia-utlandssparr-inkommande-samtal",
+    titel: "Telia låter mobilkunder spärra alla samtal från utländska nummer",
+    seoTitel: "Telia: spärr mot utländska nummer",
+    ingress:
+      "Telias privatkunder kan nu själva spärra inkommande samtal från utländska nummer. Telia har i år stoppat 17,2 miljoner bluffsamtal från utländska nummer.",
+    avsandare: "Telia",
+    kategori: "Operatörer",
+    typ: "nyhet",
+    bild: "mobil-varldskarta",
+    nyckeltal: {
+      varde: "17,2 milj.",
+      text: "bluffsamtal från utländska nummer har Telia stoppat i år",
+    },
+    handelseIso: "2026-12-02",
+    publiceradIso: "2026-12-03",
+    uppdateradIso: "2026-12-03",
+    innehall: [
+      {
+        typ: "p",
+        text: "Den 2 december 2026 lanserade Telia Utlandsspärr inkommande. Med spärren kan du som är privatkund hos Telia med mobilabonnemang stoppa alla samtal från utländska mobil- och fastnätsnummer. Enligt Telia är nära vart tredje inkommande samtal från utländska nummer bedrägligt när trycket är som högst.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Spärren stoppar inkommande samtal från alla utländska mobil- och fastnätsnummer.",
+          "Svenska nummer kan fortfarande ringa dig, även när de ringer från utlandet. Sms påverkas inte.",
+          "Du slår på och stänger av spärren själv i Mitt Telia. En ändring kan ta upp till 30 minuter.",
+          "Tjänsten ingår för Telias privatkunder med mobilabonnemang. Telia kallar sig först i Sverige med den.",
+          "Telia har i år stoppat 28,4 miljoner bluffsamtal, varav 17,2 miljoner kom från utländska nummer. Pressmeddelandet anger perioden både som årets tre första kvartal och som 1 januari till 31 oktober 2026.",
+          "Sedan tidigare kan Telias kunder spärra utgående samtal till utländska nummer.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Spärren passar dig som sällan eller aldrig får samtal från utländska nummer. Har du släkt, vänner eller jobb utomlands stoppas även deras samtal så länge spärren är på, så stäng av den när du väntar ett sådant samtal. Bedragare kan också ringa från svenska nummer, och dem stoppar spärren inte. Lägg på om någon ber om koder, BankID eller pengar. Fler råd står i guiden om [bedrägerier, SIM-swap och bluffsamtal](/guider/bedrageri-sim-swap-och-bluffsamtal). Telia har sedan oktober också [ett filter mot kända bedrägerisajter](/nyheter/telia-internetfilter-bedragerisajter). Priser och villkor hos Telia finns på [Telias operatörssida](/operatorer/telia).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Telia",
+        titel: "Var tredje utlandssamtal kan vara bluff - Telia först i Sverige med ny spärr",
+        url: "https://press.telia.se/pressreleases/var-tredje-utlandssamtal-kan-vara-bluff-telia-foerst-i-sverige-med-ny-spaerr-3485272",
+        datum: "2 december 2026",
+      },
+    ],
+    relaterat: [
+      {
+        href: "/guider/bedrageri-sim-swap-och-bluffsamtal",
+        label: "Bedrägerier, SIM-swap och bluffsamtal",
+      },
+      { href: "/operatorer/telia", label: "Telia: priser och villkor" },
+      { href: "/guider/ringa-utomlands-billigt", label: "Ringa utomlands billigt" },
+    ],
+  },
+  {
     slug: "se-alert-test-7-december-2026",
     titel: "SE-Alert testas 7 december: mobilen larmar även i tyst läge",
     seoTitel: "SE-Alert testas i mobilen 7 december",
