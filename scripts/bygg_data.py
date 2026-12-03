@@ -113,8 +113,8 @@ F=[
  ('tele2','Företag 60 GB',60,399,299,24,24,None,'exkl','Merry Cheap Christmas: 299 kr/mån i 24 månader med 24 månaders bindningstid, därefter 399 kr/mån (tele2.se, 2 dec 2026; 1 dec visades 399 kr utan kampanj). Priserna är exkl. moms enligt sidans prisdata (inkl. moms 374 kr i 24 mån, därefter 499 kr). Slutdatum framgår inte. 100 Mbit/s.','https://www.tele2.se/foretag/mobilabonnemang'),
  ('tele2','Företag Obegränsad',None,499,349,24,24,60,'exkl','Merry Cheap Christmas: 349 kr/mån i 24 månader med 24 månaders bindningstid, därefter 499 kr/mån (tele2.se, 2 dec 2026; 1 dec visades 499 kr utan kampanj). Priserna är exkl. moms enligt sidans prisdata (inkl. moms 436 kr i 24 mån, därefter 624 kr). Slutdatum framgår inte. 300 Mbit/s.','https://www.tele2.se/foretag/mobilabonnemang'),
  ('tele2','Företag Obegränsad Max',None,599,379,24,24,None,'exkl','Merry Cheap Christmas: 379 kr/mån i 24 månader med 24 månaders bindningstid, därefter 599 kr/mån (tele2.se, 2 dec 2026; var 499 kr 1 dec). Priserna är exkl. moms enligt sidans prisdata (inkl. moms 474 kr i 24 mån, därefter 749 kr). Slutdatum framgår inte. 1 500 Mbit/s. Upp till nio kollegor kan få 50 kr/mån lägre pris.','https://www.tele2.se/foretag/mobilabonnemang'),
- ('tre','3Företag Obegränsad',None,249,None,None,None,None,'exkl','Upp till 300 Mbit/s.','https://www.tre.se/foretag/mobilabonnemang'),
- ('tre','3Företag Obegränsad Max',None,449,299,24,24,None,'exkl','Introduktionspris i 24 månader. Ett datakort med delad surf ingår. Upp till 1 000 Mbit/s.','https://www.tre.se/foretag/mobilabonnemang'),
+ ('tre','3Företag Obegränsad',None,349,299,24,24,None,'exkl','299 kr/mån i 24 månader med 24 månaders bindningstid (50 kr/mån bindningsrabatt), månadsavgift enligt villkoren 349 kr/mån (tre.se, 3 dec 2026; tidigare kampanjpris 249 kr). Priserna anges exkl. moms. Pris utan bindningstid framgår inte. Upp till 300 Mbit/s.','https://www.tre.se/foretag/mobilabonnemang'),
+ ('tre','3Företag Obegränsad Max',None,449,399,24,24,None,'exkl','399 kr/mån i 24 månader med 24 månaders bindningstid (50 kr/mån bindningsrabatt), månadsavgift enligt villkoren 449 kr/mån (tre.se, 3 dec 2026; introduktionspriset 299 kr visas inte längre). Priserna anges exkl. moms. Ett datakort med delad surf ingår. Upp till 1 000 Mbit/s.','https://www.tre.se/foretag/mobilabonnemang'),
  ('hallon','Företag 10 GB',10,129,9,4,0,None,'okand','Black Weeks-deal: 9 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid. Upp till 150 Mbit/s.','https://www.hallon.se/foretag'),
  ('hallon','Företag 30 GB',30,179,19,4,0,None,'okand','Black Weeks-deal: 19 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid.','https://www.hallon.se/foretag'),
  ('hallon','Företag 150 GB',150,269,29,4,0,None,'okand','Black Weeks-deal: 29 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid.','https://www.hallon.se/foretag'),
@@ -161,7 +161,7 @@ opl=[opts(s,d[s]) for s in ops]
 # Telavox som företagsoperatör
 opl.append(dict(slug='telavox',namn='Telavox',agare='Telavox AB',grupp='mvno',nat='telia',natNotis='Telavox anger inte på sina prissidor vilket nät abonnemangen använder.',femg=True,esim=None,wifiSamtal=None,kontantkort=False,harForetag=True,webb='https://telavox.com/sv/',kundtjanst=None,
   om='Telavox säljer mobilabonnemang till företag tillsammans med en molnbaserad växel. Priserna anges exkl. moms, och de dyrare nivåerna har växel, app för mobil och dator och integrationer med andra system.',
-  starkor=['Växel ingår från Premium-nivån','Priser anges exkl. moms'],svagheter=['Inga abonnemang för privatpersoner','Vilket nät som används framgår inte av prissidan'],villkor={},kallor=['https://telavox.se/priser'],kontrollerad='2026-12-02',osakert=['Vilket mobilnät Telavox använder','Bindningstid'],partner=False,aktiv=True,status=None,skiPrivat=None,skiForetag=None,prisKontrollerade=False))
+  starkor=['Växel ingår från Premium-nivån','Priser anges exkl. moms'],svagheter=['Inga abonnemang för privatpersoner','Vilket nät som används framgår inte av prissidan'],villkor={},kallor=['https://telavox.se/priser'],kontrollerad='2026-12-03',osakert=['Vilket mobilnät Telavox använder','Bindningstid'],partner=False,aktiv=True,status=None,skiPrivat=None,skiForetag=None,prisKontrollerade=False))
 
 # Visningstexter: underlaget innehåller citat och arbetsanteckningar. Det som visas
 # på sajten skrivs här i ren form. Underlaget i research/ ändras inte.
@@ -239,7 +239,7 @@ open(p_logg,'w').write('// GENERERAD av scripts/bygg_data.py ur research/prisand
   'export const PRISANDRINGAR: Prisandring[] = '+json.dumps(logg,ensure_ascii=False,indent=2)+';\n')
 subprocess.run(['npx','prettier','--write',p_logg],cwd=ROT,stdout=subprocess.DEVNULL)
 
-out=['// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-02.\n// Ändra priser här eller i underlaget och kör skriptet igen. Varje rad har en källa (kalla).\n\nimport type { Abonnemang, Operator } from "./typer";\n\n']
+out=['// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-03.\n// Ändra priser här eller i underlaget och kör skriptet igen. Varje rad har en källa (kalla).\n\nimport type { Abonnemang, Operator } from "./typer";\n\n']
 out.append('export const OPERATORER_DATA: Operator[] = '+json.dumps(opl,ensure_ascii=False,indent=2)+';\n\n')
 out.append('export const ABONNEMANG_DATA: Abonnemang[] = '+json.dumps(alla,ensure_ascii=False,indent=2)+';\n')
 open(os.path.join(ROT,'src/lib/mobil/operatorer-data.ts'),'w').write(''.join(out))

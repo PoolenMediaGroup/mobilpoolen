@@ -1500,9 +1500,9 @@
   "kundtyp": "foretag"
  },
  "tre|3Företag Obegränsad|foretag": {
-  "pris": 249,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "pris": 349,
+  "kampanjpris": 299,
+  "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
   "operator": "tre",
@@ -1511,7 +1511,7 @@
  },
  "tre|3Företag Obegränsad Max|foretag": {
   "pris": 449,
-  "kampanjpris": 299,
+  "kampanjpris": 399,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",

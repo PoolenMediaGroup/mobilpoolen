@@ -1,5 +1,49 @@
 [
  {
+  "datum": "2026-12-03",
+  "operator": "tre",
+  "namn": "3Företag Obegränsad Max",
+  "kundtyp": "foretag",
+  "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 299,
+  "till": 399
+ },
+ {
+  "datum": "2026-12-03",
+  "operator": "tre",
+  "namn": "3Företag Obegränsad",
+  "kundtyp": "foretag",
+  "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
+  "typ": "andrat",
+  "falt": "pris",
+  "fran": 249,
+  "till": 349
+ },
+ {
+  "datum": "2026-12-03",
+  "operator": "tre",
+  "namn": "3Företag Obegränsad",
+  "kundtyp": "foretag",
+  "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": null,
+  "till": 299
+ },
+ {
+  "datum": "2026-12-03",
+  "operator": "tre",
+  "namn": "3Företag Obegränsad",
+  "kundtyp": "foretag",
+  "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": null,
+  "till": 24
+ },
+ {
   "datum": "2026-12-02",
   "operator": "vimla",
   "namn": "Under 18 40 GB",
