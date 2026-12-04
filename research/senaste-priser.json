@@ -249,16 +249,6 @@
   "namn": "10 GB",
   "kundtyp": "privat"
  },
- "telenor|10 GB, 24 mån bindning|privat": {
-  "pris": 249,
-  "kampanjpris": 229,
-  "kampanjManader": 24,
-  "startavgift": null,
-  "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
-  "operator": "telenor",
-  "namn": "10 GB, 24 mån bindning",
-  "kundtyp": "privat"
- },
  "tre|Obegränsad surf|privat": {
   "pris": 429,
   "kampanjpris": null,
@@ -641,7 +631,7 @@
  },
  "hallon|50 GB|privat": {
   "pris": 309,
-  "kampanjpris": 39,
+  "kampanjpris": 49,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang",
@@ -651,7 +641,7 @@
  },
  "hallon|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": 49,
+  "kampanjpris": 59,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang",
@@ -691,7 +681,7 @@
  },
  "hallon|Student 100 GB|privat": {
   "pris": 309,
-  "kampanjpris": 39,
+  "kampanjpris": 49,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
@@ -701,7 +691,7 @@
  },
  "hallon|Student 200 GB|privat": {
   "pris": 359,
-  "kampanjpris": 49,
+  "kampanjpris": 59,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
@@ -1511,7 +1501,7 @@
  },
  "tre|3Företag Obegränsad Max|foretag": {
   "pris": 449,
-  "kampanjpris": 399,
+  "kampanjpris": 349,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
@@ -1521,8 +1511,8 @@
  },
  "hallon|Företag 10 GB|foretag": {
   "pris": 129,
-  "kampanjpris": 9,
-  "kampanjManader": 4,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.hallon.se/foretag",
   "operator": "hallon",
@@ -1531,8 +1521,8 @@
  },
  "hallon|Företag 30 GB|foretag": {
   "pris": 179,
-  "kampanjpris": 19,
-  "kampanjManader": 4,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.hallon.se/foretag",
   "operator": "hallon",
@@ -1541,8 +1531,8 @@
  },
  "hallon|Företag 150 GB|foretag": {
   "pris": 269,
-  "kampanjpris": 29,
-  "kampanjManader": 4,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.hallon.se/foretag",
   "operator": "hallon",

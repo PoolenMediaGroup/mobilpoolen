@@ -1,4 +1,4 @@
-// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-03.
+// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-04.
 // Ändra priser här eller i underlaget och kör skriptet igen. Varje rad har en källa (kalla).
 
 import type { Abonnemang, Operator } from "./typer";
@@ -48,7 +48,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.telia.se/privat/telefoni/wifi-samtal",
       "https://www.telia.se/mobilabonnemang/mobil-10-gb",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Bindningstid för abonnemang utan telefon framgår inte. Troligen 0 mån, men det är inte verifierat [KONTROLLERA]",
       "EU-surf: webbsidans tabell anger 100 GB för obegränsade abonnemang, prislistan (2026-01-07) 'som mest 50 GB/månad'",
@@ -112,7 +112,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.tele2.se/support/mobilt/wifi-samtal",
       "https://www.tele2.se/support/information/prislistor",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Pris för familjemedlem: 169 kr/mån (familjesidan) eller 149 kr/mån (erbjudandesidan)",
       "Startavgift och avgift för nytt SIM har inte verifierats. Den officiella prislistan (PDF på ctfassets.net) kunde inte hämtas",
@@ -146,7 +146,7 @@ export const OPERATORER_DATA: Operator[] = [
       "Eget nät med 5G som enligt Telenor täcker 99,9 % av befolkningen",
       "Surf i EU/EES och 16 länder till (bl.a. USA, Storbritannien, Schweiz, Turkiet, Thailand), max 100 GB/mån på obegränsat",
       "Säkerhetstjänster ingår: Nummerkoll, filter mot bluff-sms, kostnadskontroll och skydd mot skadliga sidor",
-      "Upp till 7 extra användare per abonnemang (249 kr/mån, just nu 169 kr/mån i 24 mån med bindning)",
+      "Upp till 7 extra användare per abonnemang (249 kr/mån, just nu 229 kr/mån i 24 mån med bindning för nya extra användare)",
       "Upp till 100 kr/mån rabatt med tv och bredband från Telenor",
     ],
     svagheter: [
@@ -169,7 +169,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://mediearkivet.telenor.se/Data/mw/Pdf/TY32141.pdf",
       "https://www.telenor.se/support/mobiltelefoni/abonnemang/bindningstid-uppsagningstid/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "HELA abonnemangslistan saknas: telenor.se renderas med JavaScript och WebFetch fick bara metadata. Kontrollera manuellt i webbläsare eller via prislistan Tn32141.pdf (rubriken nämner 'Obegränsat Plus Familj' och 'Obegränsat Familj')",
       "eSIM, wifi-samtal, startavgift, uppsägningstid och kundtjänstnummer har inte verifierats",
@@ -182,7 +182,7 @@ export const OPERATORER_DATA: Operator[] = [
       "Prislistan har även 'Barnabonnemang' 119 kr/mån men surfmängden står inte; därför inte med. Barnklocka med 0,5 GB för 149 kr/mån (med bindning) finns på sidan men är inte med som abonnemang.",
       "Sidan om obegränsad surf nämner 'Obegränsat Bas' (5G upp till 100 Mbit/s), som inte finns i aktuell prislista eller jämförelsen; inte med.",
       "Telenor säljer också kontantkort (egen prislista), kontantkort lämnat null enligt uppdraget.",
-      "Erbjudandet med bindningsrabatt (529/449/349/229 kr i 24 mån, 1 dec 2026) saknar slutdatum; telenor.se rubricerar sidan Julerbjudanden men kopplar inte priserna till ett slutdatum.",
+      "Erbjudandet med bindningsrabatt (529/449/349 kr i 24 mån, 1 dec 2026) saknar slutdatum. 10 GB har ingen bindningsrabatt längre (299 kr/mån även med bindning, telenor.se 4 dec 2026); telenor.se rubricerar sidan Julerbjudanden men kopplar inte priserna till ett slutdatum.",
     ],
     partner: false,
     aktiv: true,
@@ -231,7 +231,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://assets.tre.se/dokument/privat/abonnemangsprislistor/prislista_master_konsument.pdf",
       "https://www.tre.se/om-tre/kontakt",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Webbpriserna (229/329/429 kr, 24 mån) stämmer inte med prislistan från 2025-07-16 (3Flexibel 249/349/449, 3Surfa 169/249/349). Prislistan kan vara inaktuell",
       "Om det finns priser utan bindning (eller 12 mån) för huvudabonnemangen framgår inte av webbsidan",
@@ -348,7 +348,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.comviq.se/hjalp/kontakta-oss",
       "https://www.comviq.se/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Startavgift och avgift för SIM/eSIM är inte verifierade",
       "Slutdatum för kampanjen med halva priset i 6 mån framgår inte",
@@ -421,7 +421,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://vimla.se/esim/",
       "https://vimla.se/kontakt-vimlare/",
     ],
-    kontrollerad: "2026-12-02",
+    kontrollerad: "2026-12-04",
     osakert: [
       "HELA abonnemangslistan saknas: vimla.se kunde inte hämtas. Kontrollera manuellt",
       "Ägare (Telenor) och nät (Telenor) är inte verifierade på Vimlas egen sida",
@@ -457,7 +457,7 @@ export const OPERATORER_DATA: Operator[] = [
     om: "Hallon ingår i Hi3G Access (samma bolag som Tre) och använder Tre:s nät. Alla abonnemang är utan bindningstid, oanvänd surf sparas och 5G ingår. Hallon kör ofta kampanjer med dubbel surf och låga priser de första 4 månaderna. Det finns även student- och 55+-varianter.",
     starkor: [
       "Ingen bindningstid, avtalet förnyas en månad i taget",
-      "Kampanj: 9–49 kr/mån i 4 mån och extra surfpott för nya abonnemang (Black Weeks)",
+      "Kampanj: 9–59 kr/mån i 4 mån och 100 GB extra surfpott för nya abonnemang (Jul-deal)",
       "Oanvänd surf sparas till nästa månad",
       "Hela surfmängden gäller i EU/EES och Storbritannien",
       "Billiga 55+-abonnemang (99–179 kr/mån ordinarie)",
@@ -484,7 +484,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.hallon.se/cms/media/t1ulcvyp/hallon_prislistavoice_wtags_20250628.pdf",
       "https://www.hallon.se/cms/media/qqqdg1ej/hallon_allmanna_villkor_konsument.pdf",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Startsidan visade bara 5/10/25 GB med kampanjen, medan /mobilabonnemang visade 5–100 GB. 25 GB-priset (259 kr) stämmer i båda",
       "EU-surf: 'surfmängden i ditt abonnemang gäller', men ett eventuellt fair use-tak är inte kontrollerat",
@@ -546,7 +546,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://api.fello.se/fello-product-service/v5/products",
       "https://www.fello.se/utland/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Aktuella GB-nivåer och ordinarie priser saknas. fello.se/prislista renderas dynamiskt och kunde inte läsas. Kontrollera manuellt i webbläsare.",
       "Det finns supportartiklar om eSIM, men eSIM-villkoren (kostnad m.m.) är inte lästa",
@@ -611,7 +611,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://chilimobil.se/wp-content/uploads/2026/02/Prislista-privat-hastighet-med-5G-260101.pdf",
       "https://chilimobil.se/fetch-nya.php (getPackages, Chilimobils eget orderflöde)",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Månadspris för 3 och 10 Mbit/s samt Student finns bara i bilden prislista-privat-260101.png [KONTROLLERA]",
       "Om 249 kr för 100 Mbit/s är kampanj eller ordinarie pris",
@@ -672,7 +672,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.lycamobile.se/sv/bundle/lyca-fast-pris-30gb-longterm/",
       "https://www.lycamobile.se/sv/bundle/surf-xl/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Nät (Telenor) är inte bekräftat på lycamobile.se",
       "Pris för 120 GB-paketet: 340 eller 99 kr",
@@ -724,7 +724,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://mybeat.se/om-oss/",
       "https://mybeat.se/erbjudanden/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Ingen datering på prissidan",
       "eSIM, uppsägningstid och startavgift ej verifierade",
@@ -778,7 +778,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://tellusmobil.se/handla/",
       "https://tellusmobil.se/allmannavillkor/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Prislistan är daterad 2025-03-24, men kampanjer kan ha tillkommit",
       "Startsidan säger 'från 49 kr/mån', prislistan börjar på 69 kr",
@@ -824,7 +824,7 @@ export const OPERATORER_DATA: Operator[] = [
       ovrigt: "Surfpotten förnyas den 1:a varje månad. Fria samtal, sms och mms i EU/EES.",
     },
     kallor: ["https://www.fibio.se/mobilabonnemang/"],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Brödtexten nämner 6/20/40 GB och obegränsat, prisfältet 2/5/20 GB och obegränsat",
       "Bindningstid, EU-surf, 5G och eSIM ej verifierade",
@@ -870,7 +870,7 @@ export const OPERATORER_DATA: Operator[] = [
         "Vinterskydd-rabatt anges i kr/år per abonnemang (t.ex. 240 kr/år för 5 GB, 600 kr/år för obegränsat).",
     },
     kallor: ["https://www.katshing.com/", "https://www.katshing.com/priser"],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Bolag och ägare",
       "eSIM, startavgift, uppsägningstid och EU-surf i GB",
@@ -929,7 +929,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://lingon.se/support-faktura/",
       "https://lingon.se/om-oss/",
     ],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: [
       "Abonnemang och priser kunde inte läsas (laddas i popup). Hela abonnemangslistan måste kontrolleras manuellt.",
       "5G och eSIM ej bekräftade",
@@ -974,7 +974,7 @@ export const OPERATORER_DATA: Operator[] = [
     ],
     villkor: {},
     kallor: ["https://telavox.se/priser"],
-    kontrollerad: "2026-12-03",
+    kontrollerad: "2026-12-04",
     osakert: ["Vilket mobilnät Telavox använder", "Bindningstid"],
     partner: false,
     aktiv: true,
@@ -1475,26 +1475,6 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     notis:
       "Surfmängden gäller även i EU/EES och 16 andra länder. Pris utan bindningstid enligt prislistan (giltig fr.o.m. 9 okt 2026).",
     kalla: "https://mediearkivet.telenor.se/Data/mw/Pdf/TY32141.pdf",
-  },
-  {
-    id: "telenor-telenor-10-gb-24-man-bindning",
-    operator: "telenor",
-    namn: "10 GB, 24 mån bindning",
-    kundtyp: "privat",
-    gb: 10,
-    pris: 249,
-    kampanjpris: 229,
-    kampanjManader: 24,
-    kampanjText:
-      "Erbjudande med bindningsrabatt: 229 kr/mån i 24 månader, därefter 249 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
-    bindning: 24,
-    euGb: 10,
-    friaSamtal: true,
-    femg: true,
-    hastighet: "5G, 10–1000 Mbit/s (prislistan)",
-    notis:
-      "Surfmängden gäller även i EU/EES och 16 andra länder. Utan bindningstid kostar 10 GB 299 kr/mån.",
-    kalla: "https://www.telenor.se/handla/mobilabonnemang/",
   },
   {
     id: "tre-obegransad-surf",
@@ -2225,7 +2205,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 9,
     kampanjManader: 4,
     kampanjText:
-      "9 kr/mån i 4 mån, därefter 109 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "9 kr/mån i 4 mån, därefter 109 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 5,
     friaSamtal: true,
@@ -2244,7 +2224,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 19,
     kampanjManader: 4,
     kampanjText:
-      "19 kr/mån i 4 mån, därefter 159 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "19 kr/mån i 4 mån, därefter 159 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 10,
     friaSamtal: true,
@@ -2263,7 +2243,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 29,
     kampanjManader: 4,
     kampanjText:
-      "29 kr/mån i 4 mån, därefter 259 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "29 kr/mån i 4 mån, därefter 259 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 25,
     friaSamtal: true,
@@ -2279,10 +2259,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 50,
     pris: 309,
-    kampanjpris: 39,
+    kampanjpris: 49,
     kampanjManader: 4,
     kampanjText:
-      "39 kr/mån i 4 mån, därefter 309 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "49 kr/mån i 4 mån, därefter 309 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 50,
     friaSamtal: true,
@@ -2298,10 +2278,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 100,
     pris: 359,
-    kampanjpris: 49,
+    kampanjpris: 59,
     kampanjManader: 4,
     kampanjText:
-      "49 kr/mån i 4 mån, därefter 359 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "59 kr/mån i 4 mån, därefter 359 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 100,
     friaSamtal: true,
@@ -2321,7 +2301,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 9,
     kampanjManader: 4,
     kampanjText:
-      "9 kr/mån i 4 mån, därefter 109 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "9 kr/mån i 4 mån, därefter 109 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 10,
     friaSamtal: true,
@@ -2341,7 +2321,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 19,
     kampanjManader: 4,
     kampanjText:
-      "19 kr/mån i 4 mån, därefter 159 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "19 kr/mån i 4 mån, därefter 159 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 20,
     friaSamtal: true,
@@ -2361,7 +2341,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 29,
     kampanjManader: 4,
     kampanjText:
-      "29 kr/mån i 4 mån, därefter 259 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "29 kr/mån i 4 mån, därefter 259 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 50,
     friaSamtal: true,
@@ -2378,10 +2358,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 100,
     pris: 309,
-    kampanjpris: 39,
+    kampanjpris: 49,
     kampanjManader: 4,
     kampanjText:
-      "39 kr/mån i 4 mån, därefter 309 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "49 kr/mån i 4 mån, därefter 309 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: 100,
     friaSamtal: true,
@@ -2398,10 +2378,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 200,
     pris: 359,
-    kampanjpris: 49,
+    kampanjpris: 59,
     kampanjManader: 4,
     kampanjText:
-      "49 kr/mån i 4 mån, därefter 359 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "59 kr/mån i 4 mån, därefter 359 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: null,
     friaSamtal: true,
@@ -2421,7 +2401,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 9,
     kampanjManader: 4,
     kampanjText:
-      "9 kr/mån i 4 mån, därefter 99 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "9 kr/mån i 4 mån, därefter 99 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: null,
     friaSamtal: true,
@@ -2441,7 +2421,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 19,
     kampanjManader: 4,
     kampanjText:
-      "19 kr/mån i 4 mån, därefter 129 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "19 kr/mån i 4 mån, därefter 129 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: null,
     friaSamtal: true,
@@ -2461,7 +2441,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kampanjpris: 29,
     kampanjManader: 4,
     kampanjText:
-      "29 kr/mån i 4 mån, därefter 179 kr (Black Weeks-deal). 200 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte",
+      "29 kr/mån i 4 mån, därefter 179 kr (Jul-deal). 100 GB extra surfpott. Gäller nytt abonnemang. Slutdatum framgår inte (hallon.se, 4 dec 2026; ersätter Black Weeks-dealen)",
     bindning: 0,
     euGb: null,
     friaSamtal: true,
@@ -3982,7 +3962,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "foretag",
     gb: null,
     pris: 449,
-    kampanjpris: 399,
+    kampanjpris: 349,
     kampanjManader: 24,
     kampanjText: null,
     bindning: 24,
@@ -3991,7 +3971,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     femg: true,
     hastighet: null,
     notis:
-      "399 kr/mån i 24 månader med 24 månaders bindningstid (50 kr/mån bindningsrabatt), månadsavgift enligt villkoren 449 kr/mån (tre.se, 3 dec 2026; introduktionspriset 299 kr visas inte längre). Priserna anges exkl. moms. Ett datakort med delad surf ingår. Upp till 1 000 Mbit/s.",
+      "349 kr/mån i 24 månader med 24 månaders bindningstid (50 kr/mån bindningsrabatt och 50 kr/mån abonnemangsrabatt), därefter månadsavgiften 449 kr/mån enligt villkoren (tre.se, 4 dec 2026; tidigare pris 399 kr). Slutdatum för abonnemangsrabatten framgår inte. Priserna anges exkl. moms. Ett datakort med delad surf ingår. Upp till 1 000 Mbit/s.",
     kalla: "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
     moms: "exkl",
   },
@@ -4002,8 +3982,8 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "foretag",
     gb: 10,
     pris: 129,
-    kampanjpris: 9,
-    kampanjManader: 4,
+    kampanjpris: null,
+    kampanjManader: null,
     kampanjText: null,
     bindning: 0,
     euGb: null,
@@ -4011,7 +3991,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     femg: true,
     hastighet: null,
     notis:
-      "Black Weeks-deal: 9 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid. Upp till 150 Mbit/s.",
+      "Ingen kampanj (hallon.se, 4 dec 2026; Black Weeks-dealen är slut). Ingen bindningstid. Upp till 150 Mbit/s.",
     kalla: "https://www.hallon.se/foretag",
     moms: "okand",
   },
@@ -4022,16 +4002,15 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "foretag",
     gb: 30,
     pris: 179,
-    kampanjpris: 19,
-    kampanjManader: 4,
+    kampanjpris: null,
+    kampanjManader: null,
     kampanjText: null,
     bindning: 0,
     euGb: null,
     friaSamtal: true,
     femg: true,
     hastighet: null,
-    notis:
-      "Black Weeks-deal: 19 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid.",
+    notis: "Ingen kampanj (hallon.se, 4 dec 2026; Black Weeks-dealen är slut). Ingen bindningstid.",
     kalla: "https://www.hallon.se/foretag",
     moms: "okand",
   },
@@ -4042,16 +4021,15 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "foretag",
     gb: 150,
     pris: 269,
-    kampanjpris: 29,
-    kampanjManader: 4,
+    kampanjpris: null,
+    kampanjManader: null,
     kampanjText: null,
     bindning: 0,
     euGb: null,
     friaSamtal: true,
     femg: true,
     hastighet: null,
-    notis:
-      "Black Weeks-deal: 29 kr/mån i 4 mån och 200 GB extra surfpott, slutdatum framgår inte. Ingen bindningstid.",
+    notis: "Ingen kampanj (hallon.se, 4 dec 2026; Black Weeks-dealen är slut). Ingen bindningstid.",
     kalla: "https://www.hallon.se/foretag",
     moms: "okand",
   },

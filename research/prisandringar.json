@@ -1,5 +1,137 @@
 [
  {
+  "datum": "2026-12-04",
+  "operator": "tre",
+  "namn": "3Företag Obegränsad Max",
+  "kundtyp": "foretag",
+  "kalla": "https://www.tre.se/treforetag/handla/foretagsabonnemang/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 399,
+  "till": 349
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "telenor",
+  "namn": "10 GB, 24 mån bindning",
+  "kundtyp": "privat",
+  "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
+  "typ": "borttaget",
+  "falt": null,
+  "fran": 249,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Student 200 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 49,
+  "till": 59
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Student 100 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 39,
+  "till": 49
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 30 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 19,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 30 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": 4,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 150 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 29,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 150 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": 4,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 10 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 9,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "Företag 10 GB",
+  "kundtyp": "foretag",
+  "kalla": "https://www.hallon.se/foretag",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": 4,
+  "till": null
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "50 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.hallon.se/mobilabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 39,
+  "till": 49
+ },
+ {
+  "datum": "2026-12-04",
+  "operator": "hallon",
+  "namn": "100 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.hallon.se/mobilabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 49,
+  "till": 59
+ },
+ {
   "datum": "2026-12-03",
   "operator": "tre",
   "namn": "3Företag Obegränsad Max",

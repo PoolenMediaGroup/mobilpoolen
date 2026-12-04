@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-03.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-04.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-03";
+export const BREDBAND_KONTROLLERAD = "2026-12-04";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -436,15 +436,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 150 Mbit/s",
     pris: 399,
-    kampanjpris: 59,
-    kampanjManader: 3,
+    kampanjpris: 149,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
     router: null,
     femg: true,
     kalla: "https://www.hallon.se/bredband",
-    notis: "Gäller nyteckning. Router ingår inte. Endast Sverige, Tres nät.",
+    notis:
+      "Jul-deal: 149 kr/mån i 4 mån, därefter 399 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Gäller nyteckning. Router ingår inte. Endast Sverige, Tres nät.",
   },
   {
     id: "hallon-bb-mobilt-bredband-200-gb",
@@ -455,8 +456,8 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 200,
     hastighet: "upp till 150 Mbit/s",
     pris: 299,
-    kampanjpris: 49,
-    kampanjManader: 3,
+    kampanjpris: 119,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
@@ -464,7 +465,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.hallon.se/bredband",
     notis:
-      "Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas.",
+      "Jul-deal: 119 kr/mån i 4 mån, därefter 299 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas.",
   },
   {
     id: "hallon-bb-mobilt-bredband-100-gb",
@@ -475,15 +476,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 100,
     hastighet: "upp till 150 Mbit/s",
     pris: 249,
-    kampanjpris: 39,
-    kampanjManader: 3,
+    kampanjpris: 99,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
     router: null,
     femg: true,
     kalla: "https://www.hallon.se/bredband",
-    notis: "Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut.",
+    notis:
+      "Jul-deal: 99 kr/mån i 4 mån, därefter 249 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut.",
   },
   {
     id: "hallon-bb-mobilt-bredband-20-gb",
@@ -494,15 +496,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 20,
     hastighet: "upp till 150 Mbit/s",
     pris: 149,
-    kampanjpris: 29,
-    kampanjManader: 3,
+    kampanjpris: 59,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
     router: null,
     femg: true,
     kalla: "https://www.hallon.se/bredband",
-    notis: "Oanvänd surf sparas. Surfen spärras när den är slut.",
+    notis:
+      "Jul-deal: 59 kr/mån i 4 mån, därefter 149 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut.",
   },
   {
     id: "hallon-bb-mobilt-bredband-5-gb",
@@ -513,15 +516,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 5,
     hastighet: "upp till 150 Mbit/s",
     pris: 89,
-    kampanjpris: 19,
-    kampanjManader: 3,
+    kampanjpris: 39,
+    kampanjManader: 4,
     bindning: 0,
     uppsagning: null,
     startavgift: null,
     router: null,
     femg: true,
     kalla: "https://www.hallon.se/bredband",
-    notis: "Oanvänd surf sparas. Surfen spärras när den är slut.",
+    notis:
+      "Jul-deal: 39 kr/mån i 4 mån, därefter 89 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut.",
   },
   {
     id: "fello-bb-fello-mobilt-bredband-175-gb",
