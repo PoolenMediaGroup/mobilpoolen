@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-12-03",
+  "kontrollerad": "2026-12-04",
   "erbjudanden": [
     {
       "operator": "telia",
@@ -404,8 +404,8 @@
       "gb": null,
       "hastighet": "upp till 150 Mbit/s",
       "pris": 399,
-      "kampanjpris": 59,
-      "kampanjManader": 3,
+      "kampanjpris": 149,
+      "kampanjManader": 4,
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
@@ -413,7 +413,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Gäller nyteckning. Router ingår inte. Sidan säger ingen uppsägningstid, sidans strukturerade data säger 30 dagar [KONTROLLERA]. Endast Sverige, Tres nät."
+      "notis": "Jul-deal: 149 kr/mån i 4 mån, därefter 399 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Gäller nyteckning. Router ingår inte. Sidan säger ingen uppsägningstid, sidans strukturerade data säger 30 dagar [KONTROLLERA]. Endast Sverige, Tres nät."
     },
     {
       "operator": "hallon",
@@ -422,8 +422,8 @@
       "gb": 200,
       "hastighet": "upp till 150 Mbit/s",
       "pris": 299,
-      "kampanjpris": 49,
-      "kampanjManader": 3,
+      "kampanjpris": 119,
+      "kampanjManader": 4,
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
@@ -431,7 +431,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas."
+      "notis": "Jul-deal: 119 kr/mån i 4 mån, därefter 299 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas."
     },
     {
       "operator": "hallon",
@@ -440,8 +440,8 @@
       "gb": 100,
       "hastighet": "upp till 150 Mbit/s",
       "pris": 249,
-      "kampanjpris": 39,
-      "kampanjManader": 3,
+      "kampanjpris": 99,
+      "kampanjManader": 4,
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
@@ -449,7 +449,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut."
+      "notis": "Jul-deal: 99 kr/mån i 4 mån, därefter 249 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut."
     },
     {
       "operator": "hallon",
@@ -458,8 +458,8 @@
       "gb": 20,
       "hastighet": "upp till 150 Mbit/s",
       "pris": 149,
-      "kampanjpris": 29,
-      "kampanjManader": 3,
+      "kampanjpris": 59,
+      "kampanjManader": 4,
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
@@ -467,7 +467,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Oanvänd surf sparas. Surfen spärras när den är slut."
+      "notis": "Jul-deal: 59 kr/mån i 4 mån, därefter 149 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
     },
     {
       "operator": "hallon",
@@ -476,8 +476,8 @@
       "gb": 5,
       "hastighet": "upp till 150 Mbit/s",
       "pris": 89,
-      "kampanjpris": 19,
-      "kampanjManader": 3,
+      "kampanjpris": 39,
+      "kampanjManader": 4,
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
@@ -485,7 +485,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Oanvänd surf sparas. Surfen spärras när den är slut."
+      "notis": "Jul-deal: 39 kr/mån i 4 mån, därefter 89 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
     },
     {
       "operator": "fello",
