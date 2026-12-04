@@ -354,7 +354,7 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     titel: "Black Week 2026: så mycket betalar du när kampanjmånaderna är slut",
     seoTitel: "Black Week 2026: mobilabonnemang",
     ingress:
-      "Black Week är slut hos Telia, Tele2, Tre, Comviq och Fello, och flera har nya kampanjer. Hallon 5 GB kostar 9 kr/mån i fyra månader, sedan 109 kr.",
+      "Black Week är slut och flera operatörer har julkampanjer. Hallons Jul-deal: 5 GB kostar 9 kr/mån i fyra månader, sedan 109 kr.",
     avsandare: "Mobilpoolen",
     kategori: "Tips och råd",
     typ: "tips",
@@ -362,13 +362,13 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     nyckeltal: { varde: "109 kr", text: "per månad efter fyra månader för 9 kr (Hallon 5 GB)" },
     handelseIso: "2026-11-10",
     publiceradIso: "2026-11-10",
-    uppdateradIso: "2026-12-01",
+    uppdateradIso: "2026-12-04",
     innehall: [
       {
         typ: "p",
-        text: "Black Friday infaller den 27 november 2026, men Hallons kampanj på mobilabonnemang pågår i flera veckor. Hallon startade sina Black Weeks den 3 november och skriver att de pågår till och med 2 december. Kampanjpriset gäller i fyra månader och bara när du tecknar ett nytt abonnemang.",
+        text: "Black Friday infaller den 27 november 2026, men Hallons kampanj på mobilabonnemang pågick i flera veckor. Hallon startade sina Black Weeks den 3 november och skrev att de pågick till och med 2 december. Kampanjpriset gäller i fyra månader och bara när du tecknar ett nytt abonnemang.",
       },
-      { typ: "h2", text: "Det här gäller just nu" },
+      { typ: "h2", text: "Hallons Black Weeks" },
       {
         typ: "ul",
         punkter: [
@@ -441,10 +441,19 @@ const NYHETER_OSORTERADE: Nyhet[] = [
           "Hallons Black Weeks och Vimlas kampanj syntes fortfarande 1 december.",
         ],
       },
+      { typ: "h2", text: "Nytt 4 december: Hallon har bytt till en Jul-deal" },
+      {
+        typ: "ul",
+        punkter: [
+          "Hallons Black Weeks är slut. Jul-dealen ger 9 till 59 kr/mån i fyra månader och 100 GB extra surfpott (var 200 GB). Den gäller bara nytt abonnemang, och slutdatum framgår inte.",
+          "5 GB kostar som förut 9 kr/mån i fyra månader och sedan 109 kr. 100 GB kostar 59 kr/mån i fyra månader (var 49 kr) och sedan 359 kr.",
+          "Vimla har sedan 2 december 10 till 50 kr/mån i tre månader beroende på surfnivå (var 20 kr i fyra månader) och dubbel surf i 24 månader. 5 GB kostar 10 kr/mån i tre månader och sedan 120 kr.",
+        ],
+      },
       { typ: "h2", text: "Vad det betyder för dig" },
       {
         typ: "p",
-        text: "Räkna på hela året, inte på första fakturan. Efter fyra månader stiger Hallons pris med mellan 100 och 310 kr i månaden, beroende på surfmängd. För 100 GB blir snittet första året 256 kr i månaden. Hallon har ingen bindningstid, så du kan byta igen när kampanjen är slut. Den 1 december ger Hallons 5 GB 76 kr i månaden i snitt första året, mot 87 kr för Vimlas, 94 kr för Comviqs utan bindningstid och 95 kr för Fellos. Hos Tele2, Tre och Telenor är du i stället bunden i 24 månader. Med obegränsad surf kostar det under bindningstiden 379 kr i månaden hos Tele2, 429 kr hos Tre och 449 kr hos Telenor. Hos Telia gäller julpriset de första 12 av 24 bundna månader, så Obegränsad Plus kostar 519 kr i månaden i snitt under bindningstiden.",
+        text: "Räkna på hela året, inte på första fakturan. Efter fyra månader stiger Hallons pris med mellan 100 och 300 kr i månaden, beroende på surfmängd. För 100 GB blir snittet första året 259 kr i månaden. Hallon har ingen bindningstid, så du kan byta igen när kampanjen är slut. Den 4 december ger Hallons 5 GB 76 kr i månaden i snitt första året, mot 93 kr för Vimlas, 94 kr för Comviqs utan bindningstid och 95 kr för Fellos. Hos Tele2, Tre och Telenor är du i stället bunden i 24 månader. Med obegränsad surf kostar det under bindningstiden 379 kr i månaden hos Tele2, 429 kr hos Tre och 449 kr hos Telenor. Hos Telia gäller julpriset de första 12 av 24 bundna månader, så Obegränsad Plus kostar 519 kr i månaden i snitt under bindningstiden.",
       },
       {
         typ: "p",
@@ -456,7 +465,7 @@ const NYHETER_OSORTERADE: Nyhet[] = [
         utgivare: "Hallon",
         titel: "Mobilabonnemang",
         url: "https://www.hallon.se/mobilabonnemang",
-        datum: "kontrollerad 12 november 2026",
+        datum: "kontrollerad 4 december 2026",
       },
       {
         utgivare: "Hallon",
@@ -493,6 +502,12 @@ const NYHETER_OSORTERADE: Nyhet[] = [
         titel: "Black Week hos Vimla",
         url: "https://vimla.se/",
         datum: "kontrollerad 23 november 2026",
+      },
+      {
+        utgivare: "Vimla",
+        titel: "Mobilabonnemang",
+        url: "https://vimla.se/",
+        datum: "kontrollerad 4 december 2026",
       },
       {
         utgivare: "Telia",
