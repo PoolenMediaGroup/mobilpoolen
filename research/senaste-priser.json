@@ -1144,7 +1144,7 @@
   "kampanjpris": null,
   "kampanjManader": null,
   "startavgift": null,
-  "kalla": "https://mybeat.se/mobilabonnemang-2/",
+  "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
   "namn": "5 GB",
   "kundtyp": "privat"
@@ -1154,7 +1154,7 @@
   "kampanjpris": null,
   "kampanjManader": null,
   "startavgift": null,
-  "kalla": "https://mybeat.se/mobilabonnemang-2/",
+  "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
   "namn": "15 GB",
   "kundtyp": "privat"
@@ -1164,7 +1164,7 @@
   "kampanjpris": null,
   "kampanjManader": null,
   "startavgift": null,
-  "kalla": "https://mybeat.se/mobilabonnemang-2/",
+  "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
   "namn": "35 GB",
   "kundtyp": "privat"
@@ -1174,7 +1174,7 @@
   "kampanjpris": null,
   "kampanjManader": null,
   "startavgift": null,
-  "kalla": "https://mybeat.se/mobilabonnemang-2/",
+  "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
   "namn": "Fri Surf",
   "kundtyp": "privat"
