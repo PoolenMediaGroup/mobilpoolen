@@ -145,27 +145,37 @@ const NYHETER_OSORTERADE: Nyhet[] = [
   },
   {
     slug: "se-alert-test-7-december-2026",
-    titel: "SE-Alert testas 7 december: mobilen larmar även i tyst läge",
-    seoTitel: "SE-Alert testas i mobilen 7 december",
+    titel: "SE-Alert testades 7 december och nådde 99 procent av mobilcellerna",
+    seoTitel: "SE-Alert testades i mobilen 7 december",
     ingress:
-      "Måndag 7 december klockan 15.00 testas SE-Alert i hela Sverige. Alla uppdaterade smarta mobiler får en notis med skarp signal, även i tyst läge.",
+      "Testet av SE-Alert 7 december nådde 99 procent av mobilcellerna i Sverige. Fick du inget larm: uppdatera mobilen och se över inställningarna.",
     avsandare: "PTS",
     kategori: "Nät och täckning",
     typ: "nyhet",
     bild: "varningssiren-mast",
     nyckeltal: {
-      varde: "15.00",
-      text: "måndag 7 december larmar uppdaterade mobiler i hela Sverige",
+      varde: "99 %",
+      text: "av mobilcellerna i Sverige nåddes av testet 7 december",
     },
     handelseIso: "2026-12-01",
     publiceradIso: "2026-12-02",
-    uppdateradIso: "2026-12-02",
+    uppdateradIso: "2026-12-08",
     innehall: [
       {
         typ: "p",
-        text: "Måndagen den 7 december klockan 15.00 testas varningssystemet SE-Alert för första gången i hela Sverige, meddelade PTS den 1 december 2026. Testet sker samtidigt som kvartalstestet av Hesa Fredrik. Klockan 15.05 kommer ett meddelande om att faran är över.",
+        text: "Måndagen den 7 december klockan 15.00 testades varningssystemet SE-Alert för första gången i hela Sverige. Testet nådde 99 procent av alla mobilceller i landet, skrev Myndigheten för civilt försvar samma dag. Testet skedde samtidigt som kvartalstestet av Hesa Fredrik.",
       },
-      { typ: "h2", text: "Det här är klart" },
+      { typ: "h2", text: "Nytt efter testet 7 december: så gick det" },
+      {
+        typ: "ul",
+        punkter: [
+          "Testet genomfördes enligt plan och bedöms som lyckat, skriver Myndigheten för civilt försvar. Det nådde 99 procent av alla mobilceller i Sverige.",
+          "Meddelandet kom drygt en minut sent, vilket enligt myndigheten var inom felmarginalen.",
+          "Myndigheten för civilt försvar, PTS, SOS Alarm och mobilnätsoperatörerna analyserar nu data och synpunkter. Utvärderingen ligger till grund för beslutet om när SE-Alert ska börja användas för Viktigt meddelande till allmänheten.",
+          "Fick du inget meddelande ska du i första hand kontrollera programvaran, uppdatera mobilen och se över inställningarna, enligt myndigheten. Mobilen kan också ha varit avstängd, i flygplansläge eller utan kontakt med mobilnätet.",
+        ],
+      },
+      { typ: "h2", text: "Det här gällde testet" },
       {
         typ: "ul",
         punkter: [
@@ -179,7 +189,7 @@ const NYHETER_OSORTERADE: Nyhet[] = [
       { typ: "h2", text: "Vad det betyder för dig" },
       {
         typ: "p",
-        text: "Uppdatera mobilen före måndag. På iPhone kan du behöva godkänna nya operatörsinställningar, som du hittar under Inställningar, Allmänt, Om. Du behöver inte göra något när testet kommer. Vill du slippa signalen kan du enligt Myndigheten för civilt försvar stänga av mobilen eller sätta den i flygplansläge mellan ungefär 14.50 och 15.10. Har du hörapparat eller hörlurar rekommenderar myndigheten flygplansläge under testet, eller att du tar ut dem. Berätta gärna om testet för barn och äldre i förväg.",
+        text: "Fick du inget larm den 7 december, och mobilen var påslagen och hade täckning: uppdatera den nu, så att den kan ta emot nästa varning. På iPhone kan du behöva godkänna nya operatörsinställningar, som du hittar under Inställningar, Allmänt, Om. Se också över inställningarna, som Myndigheten för civilt försvar råder. Du behöver inte anmäla dig eller ladda ner någon app.",
       },
       {
         typ: "p",
@@ -198,6 +208,12 @@ const NYHETER_OSORTERADE: Nyhet[] = [
         titel: "SE-Alert: viktigt meddelande direkt i mobilen",
         url: "https://www.mcf.se/sv/rad-till-privatpersoner/skyddsrum-utrymning-och-varningssystem/viktigt-meddelande-till-allmanheten-vma-och-andra-varningar/se-alert/",
         datum: "granskad 1 december 2026",
+      },
+      {
+        utgivare: "Myndigheten för civilt försvar",
+        titel: "Test av SE-Alert genomfört enligt plan",
+        url: "https://www.mynewsdesk.com/se/mcf/pressreleases/test-av-se-alert-genomfoert-enligt-plan-3486276",
+        datum: "7 december 2026",
       },
     ],
     relaterat: [
