@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-08.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-09.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-08";
+export const BREDBAND_KONTROLLERAD = "2026-12-09";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -53,8 +53,8 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1 000 Mbit/s",
     pris: 529,
-    kampanjpris: 349,
-    kampanjManader: 24,
+    kampanjpris: null,
+    kampanjManader: null,
     bindning: 24,
     uppsagning: null,
     startavgift: null,
@@ -62,7 +62,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.telia.se/bredband/mobilt-bredband/mobilt-bredband-obegraensad",
     notis:
-      "Julerbjudande: 349 kr/mån i 24 mån med 24 mån bindning, därefter 529 kr/mån, enligt telia.se (kontrollerad 2026-12-01). Routern ingår vid 24 mån bindning. Fungerar endast i Sverige.",
+      "529 kr/mån med 24 mån bindning enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-09; produktsidan skriver 'Abonnemang, 24 mån bindningstid'). Julerbjudandet 349 kr/mån i 24 mån (1 dec 2026) visas inte längre. Routern ingår vid 24 mån bindning. Fungerar endast i Sverige.",
   },
   {
     id: "telia-bb-mobilt-bredband-125-gb",
@@ -93,8 +93,8 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: 70,
     hastighet: "upp till 600 Mbit/s i tätorter med 5G",
     pris: 289,
-    kampanjpris: 269,
-    kampanjManader: 24,
+    kampanjpris: null,
+    kampanjManader: null,
     bindning: 24,
     uppsagning: null,
     startavgift: null,
@@ -102,7 +102,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.telia.se/bredband/mobilt-bredband/telia-mobilt-bredband-70-gb",
     notis:
-      "269 kr/mån i 24 mån med 24 mån bindning, därefter 289 kr/mån, enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-02; produktsidan skriver 'Abonnemang, 24 mån bindningstid'). Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut.",
+      "289 kr/mån med 24 mån bindning enligt telia.se (listsidan och produktsidan, kontrollerad 2026-12-09; produktsidan skriver 'Abonnemang, 24 mån bindningstid'). Kampanjpriset 269 kr/mån i 24 mån (2 dec 2026) visas inte längre. Routern ingår vid 24 mån bindning. Extra surf kan köpas när surfen tar slut.",
   },
   {
     id: "telia-bb-mobilt-bredband-40-gb",
