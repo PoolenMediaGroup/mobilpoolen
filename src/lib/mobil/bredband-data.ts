@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-10.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-11.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-10";
+export const BREDBAND_KONTROLLERAD = "2026-12-11";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -132,7 +132,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 499,
-    kampanjpris: 219,
+    kampanjpris: 189,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -142,7 +142,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 219 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 289 kr 1 dec), därefter 499 kr/mån. Slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-11, var 219 kr 10 dec), därefter 499 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-max-utan-bindning",
