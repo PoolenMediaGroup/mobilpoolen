@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-12-10",
+  "kontrollerad": "2026-12-11",
   "erbjudanden": [
     {
       "operator": "telia",
@@ -116,7 +116,7 @@
       "gb": null,
       "hastighet": "upp till 1000 Mbit/s",
       "pris": 499,
-      "kampanjpris": 219,
+      "kampanjpris": 189,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
@@ -125,7 +125,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.tele2.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 219 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-02, var 289 kr 1 dec), därefter 499 kr/mån. Slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-11, var 219 kr 10 dec), därefter 499 kr/mån. Slutdatum framgår inte."
     },
     {
       "operator": "tele2",
