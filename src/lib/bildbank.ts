@@ -384,6 +384,13 @@ export const BILDER = {
     fotograf: "geralt",
     kalla: "Pixabay 695164",
   },
+  "flygplan-solnedgang": {
+    alt: "Ett passagerarflygplan i siluett som lyfter mot en gul solnedgång",
+    kategori: "ovrigt",
+    taggar: ["resa", "flyg", "utland", "semester", "roaming"],
+    fotograf: "garten-gg",
+    kalla: "Pixabay 1362586",
+  },
 } satisfies Record<string, Post>;
 
 export type Bildnyckel = keyof typeof BILDER;
