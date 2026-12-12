@@ -161,7 +161,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
   },
   {
     manad: "2026-12",
-    kontrollerad: "2026-12-11",
+    kontrollerad: "2026-12-12",
     perNiva: [
       {
         niva: "1 GB",
@@ -178,8 +178,8 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
         antal: 23,
         min: 76,
         med: 165,
-        max: 324,
-        kampanjAndel: 52.2,
+        max: 299,
+        kampanjAndel: 60.9,
       },
       {
         niva: "10 GB",
@@ -188,7 +188,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
         min: 99,
         med: 202,
         max: 399,
-        kampanjAndel: 50,
+        kampanjAndel: 53.6,
       },
       {
         niva: "20 GB",
@@ -197,7 +197,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
         min: 149,
         med: 238,
         max: 399,
-        kampanjAndel: 43.5,
+        kampanjAndel: 47.8,
       },
       {
         niva: "50 GB",
@@ -222,17 +222,17 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
         regel: "Obegränsad surf",
         antal: 28,
         min: 174,
-        med: 454,
+        med: 449,
         max: 629,
-        kampanjAndel: 60.7,
+        kampanjAndel: 64.3,
       },
     ],
     nyckeltal: {
       antal: 88,
       operatorer: 15,
-      kampanjAndel: 54.5,
-      snittHojning: 4.6,
-      medianHojningKr: 115,
+      kampanjAndel: 59.1,
+      snittHojning: 7.5,
+      medianHojningKr: 120,
       utanBindningAndel: 65.9,
       medianPerGb: 14,
     },

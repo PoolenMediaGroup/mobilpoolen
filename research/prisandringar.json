@@ -1,5 +1,93 @@
 [
  {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "Fri Surf",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": null,
+  "till": 8
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "Fri Surf",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": null,
+  "till": 2
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "5 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": null,
+  "till": 8
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "5 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": null,
+  "till": 2
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "35 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": null,
+  "till": 8
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "35 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": null,
+  "till": 2
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "15 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": null,
+  "till": 8
+ },
+ {
+  "datum": "2026-12-12",
+  "operator": "mybeat",
+  "namn": "15 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": null,
+  "till": 2
+ },
+ {
   "datum": "2026-12-04",
   "operator": "tre",
   "namn": "3Företag Obegränsad Max",

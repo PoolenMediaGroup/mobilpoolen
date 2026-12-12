@@ -1141,8 +1141,8 @@
  },
  "mybeat|5 GB|privat": {
   "pris": 225,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 8,
+  "kampanjManader": 2,
   "startavgift": null,
   "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
@@ -1151,8 +1151,8 @@
  },
  "mybeat|15 GB|privat": {
   "pris": 324,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 8,
+  "kampanjManader": 2,
   "startavgift": null,
   "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
@@ -1161,8 +1161,8 @@
  },
  "mybeat|35 GB|privat": {
   "pris": 354,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 8,
+  "kampanjManader": 2,
   "startavgift": null,
   "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
@@ -1171,8 +1171,8 @@
  },
  "mybeat|Fri Surf|privat": {
   "pris": 459,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 8,
+  "kampanjManader": 2,
   "startavgift": null,
   "kalla": "https://mybeat.se/abonnemang",
   "operator": "mybeat",
