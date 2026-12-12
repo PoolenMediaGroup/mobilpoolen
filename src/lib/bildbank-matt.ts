@@ -9,6 +9,7 @@
  */
 
 const MATT: Record<string, readonly [number, number, number, number]> = {
+  "flygplan-solnedgang": [1280, 807, 800, 504],
   "mobil-varldskarta": [1280, 640, 800, 400],
   "vag-mynt": [1280, 914, 800, 571],
   "varningssiren-mast": [1280, 853, 800, 533],

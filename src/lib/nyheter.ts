@@ -87,6 +87,92 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "julresa-surf-thailand-usa-2026",
+    titel: "Julresa till Thailand eller USA: hos Tre och Telenor ingår surfen",
+    seoTitel: "Surf i Thailand och USA över jul",
+    ingress:
+      "Ska du till Thailand eller USA i jul? Hos Tre och Telenor surfar du där som hemma. Hos Telia kostar 5 GB 199 kr, och Tele2 tar 31 kr/MB utan surfpaket.",
+    avsandare: "Mobilpoolen",
+    kategori: "Tips och råd",
+    typ: "tips",
+    bild: "flygplan-solnedgang",
+    nyckeltal: { varde: "31 kr/MB", text: "för surf i Thailand och USA hos Tele2 utan surfpaket" },
+    handelseIso: "2026-12-12",
+    publiceradIso: "2026-12-12",
+    uppdateradIso: "2026-12-12",
+    innehall: [
+      {
+        typ: "p",
+        text: "Thailand och USA ligger utanför EU och EES, så där gäller inte EU:s regel om surf som hemma. Varje operatör sätter sitt eget pris, och skillnaden mellan de fyra nätoperatörerna är stor. Vi gick igenom deras utlandspriser den 12 december 2026.",
+      },
+      { typ: "h2", text: "Så här gäller det i jul" },
+      {
+        typ: "ul",
+        punkter: [
+          "Tre: tjänsten 3Världen ingår utan extra kostnad när du tecknar mobilabonnemang hos Tre. Du surfar, ringer och sms:ar som hemma i över 100 länder, bland annat Thailand, USA, Schweiz, England och Turkiet, i upp till 30 dagar. Sedan gäller ordinarie utlandspriser tills du har använt abonnemanget i Sverige igen. Med obegränsad surf kan du använda högst 60 GB med 3Världen. Har du ett äldre abonnemang ser du i Mitt3 om 3Världen ingår.",
+          "Telenor: med Telenors mobilabonnemang surfar du som hemma på över 50 resmål, bland annat Thailand, USA, Schweiz, Storbritannien och Turkiet. I Thailand kan du med obegränsad surf använda högst 100 GB i månaden. Samtal i Thailand kostar 19 kr/min.",
+          "Telia: surfpaket för Thailand och USA kostar 199 kr för 5 GB, 299 kr för 10 GB och 399 kr för 25 GB, giltiga i 14 dagar. Semestervecka ger fria samtal och sms och 1 GB surf i 7 dagar för 299 kr. Utan paket kostar surf i Thailand och USA 4 kr per MB, högst 129 kr per dygn för 0,5 GB.",
+          "Tele2: utan surfpaket kostar surf i Thailand och USA 31 kr per MB. För USA, Kanada och Mexiko finns ett paket med 50 GB i 7 dagar för 349 kr. I Tele2:s Obegränsad Max ingår surf i många länder utanför EU, med 60 GB i månaden i de vanligaste resmålen enligt Tele2. Mängden varierar mellan länderna, så se i Tele2:s landlista vad som gäller för ditt resmål.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Kontrollera före resan vad som gäller för just ditt abonnemang och resmål, eftersom varumärken på samma nät kan ha andra villkor. Hos Telia och Tele2 kan du köpa surfpaket upp till 30 dagar innan du åker. Telias paket och Tele2:s paket för USA, Kanada och Mexiko börjar gälla när du är framme. Tele2 har en kostnadsspärr för surf utomlands påslagen från start. Mer om resepaket, rese-eSIM och lokala SIM-kort står i guiden om att [surfa utanför EU](/guider/surfa-utanfor-eu). Reser du ofta utanför EU kan det löna sig att välja ett abonnemang där utlandssurfen ingår. Jämför priserna i [jämförelsen](/).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Tre",
+        titel: "3Världen",
+        url: "https://www.tre.se/handla/tjanster/3varlden",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Roaming: surfa som hemma utomlands",
+        url: "https://www.telenor.se/roaming/",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Roaming: priser i och till Thailand",
+        url: "https://www.telenor.se/roaming/thailand/",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Telia",
+        titel: "Roaming i Thailand",
+        url: "https://www.telia.se/roaming/thailand",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Telia",
+        titel: "Roaming i USA",
+        url: "https://www.telia.se/roaming/usa",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Tele2",
+        titel: "Utlandspriser: Thailand",
+        url: "https://www.tele2.se/utland/thailand",
+        datum: "hämtad 12 december 2026",
+      },
+      {
+        utgivare: "Tele2",
+        titel: "Utlandspriser: USA",
+        url: "https://www.tele2.se/utland/usa",
+        datum: "hämtad 12 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/guider/surfa-utanfor-eu", label: "Surfa utanför EU" },
+      { href: "/guider/surfa-i-eu", label: "Surfa i EU" },
+      { href: "/operatorer/tre", label: "Tre: priser och villkor" },
+      { href: "/operatorer/telenor", label: "Telenor: priser och villkor" },
+    ],
+  },
+  {
     slug: "telia-utlandssparr-inkommande-samtal",
     titel: "Telia låter mobilkunder spärra alla samtal från utländska nummer",
     seoTitel: "Telia: spärr mot utländska nummer",
