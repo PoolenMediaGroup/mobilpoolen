@@ -87,6 +87,71 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "minsta-totalkostnad-bindningstid-2027",
+    titel: "Från 1 februari 2027 ska alla abonnemang med bindningstid visa minsta totalkostnad",
+    seoTitel: "Minsta totalkostnad vid bindningstid 2027",
+    ingress:
+      "Från 1 februari 2027 gäller Konsumentverkets regler om minsta totalkostnad alla produkter med bindningstid. I dag gäller de bara mobiler med abonnemang.",
+    avsandare: "Konsumentverket",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "avtal-penna-miniraknare",
+    nyckeltal: {
+      varde: "1 feb 2027",
+      text: "gäller kravet på minsta totalkostnad alla produkter med bindningstid",
+    },
+    handelseIso: "2026-11-23",
+    publiceradIso: "2026-12-14",
+    uppdateradIso: "2026-12-14",
+    innehall: [
+      {
+        typ: "p",
+        text: "Konsumentverket beslutade den 23 november 2026 om uppdaterade föreskrifter om prisinformation, KOVFS 2026:2. De börjar gälla den 1 februari 2027. En av ändringarna är att reglerna om minsta totalkostnad ska gälla alla produkter med bindningstid. Hittills har de bara gällt mobiltelefoner som säljs med abonnemang. Ändringen gäller alltså även mobilabonnemang med bindningstid som säljs utan telefon.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Den uppdaterade föreskriften börjar gälla den 1 februari 2027.",
+          "Reglerna om minsta totalkostnad gäller då alla produkter med bindningstid. Tidigare gällde de bara mobiltelefoner med abonnemang.",
+          "Syftet är bland annat att samma krav på prisinformation ska gälla i en fysisk butik och i en digital försäljningskanal.",
+          "Föreskriften förtydligar också hur det tidigare lägsta priset ska anges vid prissänkningar.",
+        ],
+      },
+      { typ: "h2", text: "Så ser det ut i vår jämförelse" },
+      {
+        typ: "p",
+        text: "Den 14 december 2026 har 23 av de 142 privata abonnemangen i jämförelsen bindningstid, 20 med 24 månader och 3 med 12 månader. De finns hos Telia, Tele2, Telenor, Tre och Comviq. På Mobilpoolen står totalkostnaden över 24 månader redan i detaljerna för varje abonnemang.",
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Enligt Konsumentverkets föreskrifter behöver i dag bara mobiler som säljs med abonnemang visa minsta totalkostnad, även om en del operatörer redan anger den. Räkna därför själv på ett abonnemang med bindningstid: månadspriset gånger antalet månader, plus eventuell startavgift. Gäller ett kampanjpris bara en del av bindningstiden betalar du ordinarie pris resten av tiden. Vad bindningstid och uppsägningstid innebär står i [guiden om bindningstid](/guider/bindningstid-uppsagningstid). Vill du slippa binda dig finns [abonnemang utan bindningstid](/utan-bindningstid), och i [jämförelsen](/) ser du alla abonnemang sida vid sida.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Konsumentverket",
+        titel:
+          "Prisinformation, regler för företag (avsnittet Uppdaterad föreskrift från 1 februari 2027)",
+        url: "https://www.konsumentverket.se/marknadsratt-foretag/prisinformation-regler-for-foretag/",
+        datum: "läst 14 december 2026",
+      },
+      {
+        utgivare: "Konsumentverket",
+        titel: "KOVFS 2026:2 Konsumentverkets föreskrifter om prisinformation",
+        url: "https://publikationer.konsumentverket.se/produkter-och-tjanster/gemensamt-for-alla-produkter-och-tjanster/kovfs-20262-konsumentverkets-foreskrifter-om-prisinformation",
+        datum: "beslutad 23 november 2026, gäller från 1 februari 2027",
+      },
+    ],
+    relaterat: [
+      { href: "/guider/bindningstid-uppsagningstid", label: "Bindningstid och uppsägningstid" },
+      { href: "/utan-bindningstid", label: "Abonnemang utan bindningstid" },
+      { href: "/guider/kampanjpris-efter-kampanjen", label: "När kampanjpriset tar slut" },
+      { href: "/guider/byta-operator-med-bindningstid", label: "Byta operatör med bindningstid" },
+    ],
+  },
+  {
     slug: "julresa-surf-thailand-usa-2026",
     titel: "Julresa till Thailand eller USA: hos Tre och Telenor ingår surfen",
     seoTitel: "Surf i Thailand och USA över jul",

@@ -314,6 +314,13 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "avtal-penna-miniraknare": {
+    alt: "Reservoarpenna på ett undertecknat avtal bredvid en miniräknare",
+    kategori: "ovrigt",
+    taggar: ["avtal", "bindningstid", "totalkostnad", "prisinformation"],
+    fotograf: "jarmoluk",
+    kalla: "Pixabay 428338",
+  },
   "esim-simkort-verktyg": {
     alt: "SIM-kort och SIM-nål bredvid en mobil med utdragen SIM-hållare",
     kategori: "utrustning",
