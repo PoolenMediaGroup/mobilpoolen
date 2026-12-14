@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-11-07",
+  "kontrollerad": "2026-12-14",
   "operatorer": [
     {
       "slug": "fello",
@@ -304,7 +304,7 @@
         "Åldersgränser för Student, 55+ och Under 18 (krav/verifiering) framgick inte."
       ],
       "noteringar": "Black Week (kontrollerad 21 nov 2026 på fello.se och i api.fello.se): 30 kr/mån i 3 mån vid nybeställning (ej abonnemangsbyte) + dubbel surf på det minsta abonnemanget i varje grupp och trippel surf på övriga, giltig i 24 mån. Sista dagen 30 november 2026. Ersätter 20 kr i 3 mån + 100 GB extra surf i 12 mån.",
-      "kontrollerad": "2026-12-13"
+      "kontrollerad": "2026-12-14"
     },
     {
       "slug": "chilimobil",
@@ -617,7 +617,7 @@
         "Prislistan anger 'Priserna gäller från den 1 april 2024', senast ändrad 2026-01-01."
       ],
       "noteringar": "Ordinarie priser bekräftade mot PDF-prislistan: 3 Mbit 179, 10 Mbit 299, 100 Mbit 349, Full Fart 399, med Viaplay 424/474. Årspriset för 10 Mbit motsvarar 249,17 kr/mån och 100 Mbit 290,83 kr/mån. Student: 159/279/329/379 (halva priset 2 mån). Full Fart 199 kr i 2 mån från 17 nov 2026 (var 299). Senior: 159/279/329/379 (rabatt bara på 100 Mbit -50 och Full Fart -100 i 2 mån).",
-      "kontrollerad": "2026-12-13"
+      "kontrollerad": "2026-12-14"
     },
     {
       "slug": "comviq",
@@ -627,23 +627,23 @@
           "gb": 5,
           "obegransad": false,
           "pris": 129,
-          "kampanjpris": 59,
+          "kampanjpris": 29,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 59 kr/mån utan bindningstid, därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 29 kr/mån utan bindningstid, därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 0,
           "euGb": 5,
           "hastighet": null,
           "ovrigt": "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-          "kalla": "https://www.comviq.se/"
+          "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning"
         },
         {
           "namn": "Comviq Mobilabonnemang 5 GB (12 mån bindning, dubbel surf)",
           "gb": 5,
           "obegransad": false,
           "pris": 129,
-          "kampanjpris": 59,
+          "kampanjpris": 29,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 59 kr/mån + dubbel surf (10 GB) för alltid med 12 mån bindningstid. Därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 29 kr/mån + dubbel surf (10 GB) i 12 mån med 12 mån bindningstid. Därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 12,
           "euGb": 5,
           "hastighet": null,
@@ -655,23 +655,23 @@
           "gb": 20,
           "obegransad": false,
           "pris": 229,
-          "kampanjpris": 109,
-          "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 109 kr/mån utan bindningstid, därefter 229 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjpris": null,
+          "kampanjMan": null,
+          "kampanjText": "Ingen kampanj utan bindningstid: 229 kr/mån (comviq.se/mobilabonnemang/utan-bindning, 14 dec 2026). Kampanjen 49 kr i 6 mån gäller bara med 12 mån bindningstid.",
           "bindning": 0,
           "euGb": 20,
           "hastighet": null,
           "ovrigt": "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-          "kalla": "https://www.comviq.se/"
+          "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning"
         },
         {
           "namn": "Comviq Mobilabonnemang 20 GB (12 mån bindning, dubbel surf)",
           "gb": 20,
           "obegransad": false,
           "pris": 229,
-          "kampanjpris": 109,
+          "kampanjpris": 49,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 109 kr/mån + dubbel surf (40 GB) för alltid med 12 mån bindningstid. Därefter 229 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 49 kr/mån + dubbel surf (40 GB) i 12 mån med 12 mån bindningstid. Därefter 229 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 12,
           "euGb": 20,
           "hastighet": null,
@@ -683,23 +683,23 @@
           "gb": 100,
           "obegransad": false,
           "pris": 359,
-          "kampanjpris": 179,
+          "kampanjpris": 89,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 179 kr/mån utan bindningstid, därefter 359 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 89 kr/mån utan bindningstid, därefter 359 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 0,
           "euGb": 45,
           "hastighet": null,
           "ovrigt": "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-          "kalla": "https://www.comviq.se/"
+          "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning"
         },
         {
           "namn": "Comviq Mobilabonnemang 100 GB (12 mån bindning, dubbel surf)",
           "gb": 100,
           "obegransad": false,
           "pris": 359,
-          "kampanjpris": 179,
+          "kampanjpris": 89,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 179 kr/mån + dubbel surf (200 GB) för alltid med 12 mån bindningstid. Därefter 359 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 89 kr/mån + dubbel surf (200 GB) i 12 mån med 12 mån bindningstid. Därefter 359 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 12,
           "euGb": 45,
           "hastighet": null,
@@ -711,9 +711,9 @@
           "gb": 14,
           "obegransad": false,
           "pris": 129,
-          "kampanjpris": 59,
+          "kampanjpris": 29,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 59 kr/mån utan bindningstid, därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 29 kr/mån utan bindningstid, därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 0,
           "euGb": 14,
           "hastighet": null,
@@ -725,9 +725,9 @@
           "gb": 40,
           "obegransad": false,
           "pris": 209,
-          "kampanjpris": 99,
+          "kampanjpris": 49,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 99 kr/mån utan bindningstid, därefter 209 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 49 kr/mån utan bindningstid, därefter 209 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 0,
           "euGb": 27,
           "hastighet": null,
@@ -739,9 +739,9 @@
           "gb": 100,
           "obegransad": false,
           "pris": 309,
-          "kampanjpris": 149,
+          "kampanjpris": 69,
           "kampanjMan": 6,
-          "kampanjText": "Halva priset i 6 mån: 149 kr/mån utan bindningstid, därefter 309 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+          "kampanjText": "75 % rabatt i 6 mån: 69 kr/mån utan bindningstid, därefter 309 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
           "bindning": 0,
           "euGb": 40,
           "hastighet": null,
@@ -752,23 +752,23 @@
       "villkor": {
         "kampanj45": "Från 11 nov 2026 (Black Weeks): 75 % rabatt i 6 mån, 29/49/89 kr/mån för 5/20/100 GB, både utan bindningstid (startsidan) och med 12 mån bindningstid (/mobilabonnemang, då med dubbel surf i 12 mån). Ersätter 45 kr i 3 mån. Nya kunder samt byte från kontantkort.",
         "efterKampanj": "Ordinarie pris 129/229/359 kr/mån efter 6 mån. Dubbel surf gäller 12 mån.",
-        "slutdatum": "Slutdatum för Black Weeks-kampanjen framgår inte (kontrollerat 11 nov 2026). Dubbel surf-erbjudandet som gällde t.o.m. 10 november har ersatts.",
-        "student": "Black Weeks: 75 % rabatt i 6 mån även på studentabonnemangen utan bindningstid: 14 GB 29 (ord. 129), 40 GB 49 (ord. 209), 100 GB 69 (ord. 309) kr/mån",
+        "slutdatum": "Kampanjen (75 % rabatt i 6 mån, med 12 mån bindningstid även dubbel surf i 12 mån) gäller t.o.m. 22 december 2026 enligt comviq.se (kontrollerat 14 dec 2026).",
+        "student": "75 % rabatt i 6 mån på studentabonnemangen utan bindningstid: 14 GB 29 (ord. 129), 40 GB 49 (ord. 209), 100 GB 69 (ord. 309) kr/mån, t.o.m. 22 december 2026. Med bindningstid även dubbel surf.",
         "euSurf": "5 GB→5, 20 GB→20, 100 GB→46 GB i EU/EES; student 14→14, 40→20, 100→40 GB",
         "bindningAllmant": "'Skaffar du mobilabonnemang utan att köpa till en mobil är bindningstiden valfri'"
       },
       "kallor": [
         "https://www.comviq.se/",
         "https://www.comviq.se/mobilabonnemang",
-        "https://www.comviq.se/mobilabonnemang/student"
+        "https://www.comviq.se/mobilabonnemang/student",
+        "https://www.comviq.se/mobilabonnemang/utan-bindning"
       ],
       "osakert": [
         "Student 40 GB anges med 20 GB surf i EU/EES i produktdatan – kan vara fel hos Comviq.",
-        "Comviq Senior ej kontrollerad.",
-        "Slutdatum för kampanjen med halva priset i 6 mån framgår inte (1 dec 2026)."
+        "Comviq Senior ej kontrollerad."
       ],
-      "noteringar": "11 nov 2026: 45 kr i 3 mån och dubbel surf t.o.m. 10 nov har ersatts av Black Weeks: 75 % rabatt i 6 mån (29/49/89 kr, student 29/49/69 kr) med eller utan bindning; med 12 mån bindning även dubbel surf i 12 mån. Ordinarie priser 129/229/359 (student 129/209/309) oförändrade.",
-      "kontrollerad": "2026-12-13"
+      "noteringar": "11 nov 2026: 45 kr i 3 mån och dubbel surf t.o.m. 10 nov har ersatts av Black Weeks: 75 % rabatt i 6 mån (29/49/89 kr, student 29/49/69 kr) med eller utan bindning; med 12 mån bindning även dubbel surf i 12 mån. Ordinarie priser 129/229/359 (student 129/209/309) oförändrade. 14 dec 2026: halva priset i 6 mån och dubbel surf för alltid (från 1 dec) har ersatts av 75 % rabatt i 6 mån t.o.m. 22 december: 29/49/89 kr med 12 mån bindningstid och dubbel surf i 12 mån; utan bindningstid 29 kr (5 GB) och 89 kr (100 GB), 20 GB utan kampanj (229 kr); student 29/49/69 kr. Kontrollerat på comviq.se/mobilabonnemang, /utan-bindning och /student samt i sidornas produktdata.",
+      "kontrollerad": "2026-12-14"
     },
     {
       "slug": "telia",
@@ -963,7 +963,7 @@
         "Produktsidan för Obegränsad skriver fortfarande \"50 kronor rabatt/mån i 12 månader\" och 10 GB-sidan \"rabatt i 12 månader vid nyteckning med bindningstid\", men produktdatan och prisrutan visar Black Week-priset respektive bara pris utan bindning."
       ],
       "noteringar": "17 nov 2026: Black Week (16–30 nov) ersätter 449/469-rabatterna i 12 mån. Halva priset i 6 mån med 24 mån bindning på Obegränsad, Obegränsad Plus och streamingvarianterna. 10 GB med 24 mån bindning (249 kr) finns inte längre i produktdatan och är borttagen.",
-      "kontrollerad": "2026-12-13"
+      "kontrollerad": "2026-12-14"
     }
   ]
 }
