@@ -4,10 +4,15 @@ import { arVillkorat, snittForstaAret, totalKostnad } from "./berakna";
 
 /**
  * Slutdatum som operatören själv anger. Bara kampanjer där datumet står på
- * operatörens sida, kontrollerat 21 november 2026. Efter datumet visas
+ * operatörens sida, kontrollerat 14 december 2026. Efter datumet visas
  * kampanjen som "kontrollera hos operatören" tills datan är uppdaterad.
  */
-export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {};
+export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
+  comviq: {
+    datum: "2026-12-22",
+    text: "Comviqs kampanj med 75 % rabatt i 6 månader (med 12 månaders bindning även dubbel surf i 12 månader) gäller till och med 22 december 2026.",
+  },
+};
 
 export type Kampanj = {
   a: Abonnemang;

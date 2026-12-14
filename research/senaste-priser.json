@@ -311,17 +311,17 @@
  },
  "comviq|5 GB|privat": {
   "pris": 129,
-  "kampanjpris": 59,
+  "kampanjpris": 29,
   "kampanjManader": 6,
   "startavgift": null,
-  "kalla": "https://www.comviq.se/",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
   "namn": "5 GB",
   "kundtyp": "privat"
  },
  "comviq|5 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 129,
-  "kampanjpris": 59,
+  "kampanjpris": 29,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -331,17 +331,17 @@
  },
  "comviq|20 GB|privat": {
   "pris": 229,
-  "kampanjpris": 109,
-  "kampanjManader": 6,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
-  "kalla": "https://www.comviq.se/",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
   "namn": "20 GB",
   "kundtyp": "privat"
  },
  "comviq|20 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 229,
-  "kampanjpris": 109,
+  "kampanjpris": 49,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -351,17 +351,17 @@
  },
  "comviq|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": 179,
+  "kampanjpris": 89,
   "kampanjManader": 6,
   "startavgift": null,
-  "kalla": "https://www.comviq.se/",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
   "namn": "100 GB",
   "kundtyp": "privat"
  },
  "comviq|100 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 359,
-  "kampanjpris": 179,
+  "kampanjpris": 89,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
@@ -371,7 +371,7 @@
  },
  "comviq|Student 14 GB|privat": {
   "pris": 129,
-  "kampanjpris": 59,
+  "kampanjpris": 29,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",
@@ -381,7 +381,7 @@
  },
  "comviq|Student 40 GB|privat": {
   "pris": 209,
-  "kampanjpris": 99,
+  "kampanjpris": 49,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",
@@ -391,7 +391,7 @@
  },
  "comviq|Student 100 GB|privat": {
   "pris": 309,
-  "kampanjpris": 149,
+  "kampanjpris": 69,
   "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/student",

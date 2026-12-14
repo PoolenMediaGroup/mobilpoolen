@@ -1,5 +1,115 @@
 [
  {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "Student 40 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/student",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 99,
+  "till": 49
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "Student 14 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/student",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 59,
+  "till": 29
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "Student 100 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/student",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 149,
+  "till": 69
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "5 GB (12 mån bindning, dubbel surf)",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 59,
+  "till": 29
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "5 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 59,
+  "till": 29
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "20 GB (12 mån bindning, dubbel surf)",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 109,
+  "till": 49
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "20 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 109,
+  "till": null
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "20 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
+  "typ": "andrat",
+  "falt": "kampanjManader",
+  "fran": 6,
+  "till": null
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "100 GB (12 mån bindning, dubbel surf)",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 179,
+  "till": 89
+ },
+ {
+  "datum": "2026-12-14",
+  "operator": "comviq",
+  "namn": "100 GB",
+  "kundtyp": "privat",
+  "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
+  "typ": "andrat",
+  "falt": "kampanjpris",
+  "fran": 179,
+  "till": 89
+ },
+ {
   "datum": "2026-12-12",
   "operator": "mybeat",
   "namn": "Fri Surf",

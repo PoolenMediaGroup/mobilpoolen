@@ -1,4 +1,4 @@
-// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-13.
+// GENERERAD av scripts/bygg_data.py ur operatörernas egna webbplatser, senast kontrollerade 2026-12-14.
 // Ändra priser här eller i underlaget och kör skriptet igen. Varje rad har en källa (kalla).
 
 import type { Abonnemang, Operator } from "./typer";
@@ -48,7 +48,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.telia.se/privat/telefoni/wifi-samtal",
       "https://www.telia.se/mobilabonnemang/mobil-10-gb",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Bindningstid för abonnemang utan telefon framgår inte. Troligen 0 mån, men det är inte verifierat [KONTROLLERA]",
       "EU-surf: webbsidans tabell anger 100 GB för obegränsade abonnemang, prislistan (2026-01-07) 'som mest 50 GB/månad'",
@@ -112,7 +112,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.tele2.se/support/mobilt/wifi-samtal",
       "https://www.tele2.se/support/information/prislistor",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Pris för familjemedlem: 169 kr/mån (familjesidan) eller 149 kr/mån (erbjudandesidan)",
       "Startavgift och avgift för nytt SIM har inte verifierats. Den officiella prislistan (PDF på ctfassets.net) kunde inte hämtas",
@@ -169,7 +169,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://mediearkivet.telenor.se/Data/mw/Pdf/TY32141.pdf",
       "https://www.telenor.se/support/mobiltelefoni/abonnemang/bindningstid-uppsagningstid/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "HELA abonnemangslistan saknas: telenor.se renderas med JavaScript och WebFetch fick bara metadata. Kontrollera manuellt i webbläsare eller via prislistan Tn32141.pdf (rubriken nämner 'Obegränsat Plus Familj' och 'Obegränsat Familj')",
       "eSIM, wifi-samtal, startavgift, uppsägningstid och kundtjänstnummer har inte verifierats",
@@ -231,7 +231,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://assets.tre.se/dokument/privat/abonnemangsprislistor/prislista_master_konsument.pdf",
       "https://www.tre.se/om-tre/kontakt",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Webbpriserna (229/329/429 kr, 24 mån) stämmer inte med prislistan från 2025-07-16 (3Flexibel 249/349/449, 3Surfa 169/249/349). Prislistan kan vara inaktuell",
       "Om det finns priser utan bindning (eller 12 mån) för huvudabonnemangen framgår inte av webbsidan",
@@ -336,7 +336,7 @@ export const OPERATORER_DATA: Operator[] = [
       uppsagningstid: "Ingen, du betalar innevarande fakturaperiod",
       startavgift: null,
       ovrigt:
-        "Prislistan gäller från 2026-01-20. Upp till 20 000 min och 20 000 sms/mms/mån ingår, därefter 30 öre. Med telefon på avbetalning gäller 24 mån bindning. Startavgift och SIM/eSIM-avgift anges inte. Från 11 nov 2026 (Black Weeks): 75 % rabatt i 6 mån, 29/49/89 kr/mån för 5/20/100 GB, både utan bindningstid (startsidan) och med 12 mån bindningstid (/mobilabonnemang, då med dubbel surf i 12 mån). Ersätter 45 kr i 3 mån. Nya kunder samt byte från kontantkort. Ordinarie pris 129/229/359 kr/mån efter 6 mån. Dubbel surf gäller 12 mån. Slutdatum för Black Weeks-kampanjen framgår inte (kontrollerat 11 nov 2026). Dubbel surf-erbjudandet som gällde t.o.m. 10 november har ersatts. Black Weeks: 75 % rabatt i 6 mån även på studentabonnemangen utan bindningstid: 14 GB 29 (ord. 129), 40 GB 49 (ord. 209), 100 GB 69 (ord. 309) kr/mån 5 GB→5, 20 GB→20, 100 GB→46 GB i EU/EES; student 14→14, 40→20, 100→40 GB 'Skaffar du mobilabonnemang utan att köpa till en mobil är bindningstiden valfri'",
+        "Prislistan gäller från 2026-01-20. Upp till 20 000 min och 20 000 sms/mms/mån ingår, därefter 30 öre. Med telefon på avbetalning gäller 24 mån bindning. Startavgift och SIM/eSIM-avgift anges inte. Från 11 nov 2026 (Black Weeks): 75 % rabatt i 6 mån, 29/49/89 kr/mån för 5/20/100 GB, både utan bindningstid (startsidan) och med 12 mån bindningstid (/mobilabonnemang, då med dubbel surf i 12 mån). Ersätter 45 kr i 3 mån. Nya kunder samt byte från kontantkort. Ordinarie pris 129/229/359 kr/mån efter 6 mån. Dubbel surf gäller 12 mån. Kampanjen (75 % rabatt i 6 mån, med 12 mån bindningstid även dubbel surf i 12 mån) gäller t.o.m. 22 december 2026 enligt comviq.se (kontrollerat 14 dec 2026). 75 % rabatt i 6 mån på studentabonnemangen utan bindningstid: 14 GB 29 (ord. 129), 40 GB 49 (ord. 209), 100 GB 69 (ord. 309) kr/mån, t.o.m. 22 december 2026. Med bindningstid även dubbel surf. 5 GB→5, 20 GB→20, 100 GB→46 GB i EU/EES; student 14→14, 40→20, 100→40 GB 'Skaffar du mobilabonnemang utan att köpa till en mobil är bindningstiden valfri'",
     },
     kallor: [
       "https://www.comviq.se/mobilabonnemang",
@@ -347,8 +347,9 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.comviq.se/hjalp/avtal-och-villkor/uppsagning-av-abonnemang",
       "https://www.comviq.se/hjalp/kontakta-oss",
       "https://www.comviq.se/",
+      "https://www.comviq.se/mobilabonnemang/utan-bindning",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Startavgift och avgift för SIM/eSIM är inte verifierade",
       "Slutdatum för kampanjen med halva priset i 6 mån framgår inte",
@@ -358,7 +359,6 @@ export const OPERATORER_DATA: Operator[] = [
       "Wifi-samtal: verifierat för Tele2, inte för Comviq",
       "Student 40 GB anges med 20 GB surf i EU/EES i produktdatan – kan vara fel hos Comviq.",
       "Comviq Senior ej kontrollerad.",
-      "Slutdatum för kampanjen med halva priset i 6 mån framgår inte (1 dec 2026).",
     ],
     partner: false,
     aktiv: true,
@@ -484,7 +484,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.hallon.se/cms/media/t1ulcvyp/hallon_prislistavoice_wtags_20250628.pdf",
       "https://www.hallon.se/cms/media/qqqdg1ej/hallon_allmanna_villkor_konsument.pdf",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Startsidan visade bara 5/10/25 GB med kampanjen, medan /mobilabonnemang visade 5–100 GB. 25 GB-priset (259 kr) stämmer i båda",
       "EU-surf: 'surfmängden i ditt abonnemang gäller', men ett eventuellt fair use-tak är inte kontrollerat",
@@ -546,7 +546,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://api.fello.se/fello-product-service/v5/products",
       "https://www.fello.se/utland/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Aktuella GB-nivåer och ordinarie priser saknas. fello.se/prislista renderas dynamiskt och kunde inte läsas. Kontrollera manuellt i webbläsare.",
       "Det finns supportartiklar om eSIM, men eSIM-villkoren (kostnad m.m.) är inte lästa",
@@ -611,7 +611,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://chilimobil.se/wp-content/uploads/2026/02/Prislista-privat-hastighet-med-5G-260101.pdf",
       "https://chilimobil.se/fetch-nya.php (getPackages, Chilimobils eget orderflöde)",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Månadspris för 3 och 10 Mbit/s samt Student finns bara i bilden prislista-privat-260101.png [KONTROLLERA]",
       "Om 249 kr för 100 Mbit/s är kampanj eller ordinarie pris",
@@ -672,7 +672,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://www.lycamobile.se/sv/bundle/lyca-fast-pris-30gb-longterm/",
       "https://www.lycamobile.se/sv/bundle/surf-xl/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Nät (Telenor) är inte bekräftat på lycamobile.se",
       "Pris för 120 GB-paketet: 340 eller 99 kr",
@@ -724,7 +724,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://mybeat.se/om-oss/",
       "https://mybeat.se/erbjudanden/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Ingen datering på prissidan",
       "eSIM, uppsägningstid och startavgift ej verifierade",
@@ -778,7 +778,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://tellusmobil.se/handla/",
       "https://tellusmobil.se/allmannavillkor/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Prislistan är daterad 2025-03-24, men kampanjer kan ha tillkommit",
       "Startsidan säger 'från 49 kr/mån', prislistan börjar på 69 kr",
@@ -824,7 +824,7 @@ export const OPERATORER_DATA: Operator[] = [
       ovrigt: "Surfpotten förnyas den 1:a varje månad. Fria samtal, sms och mms i EU/EES.",
     },
     kallor: ["https://www.fibio.se/mobilabonnemang/"],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Brödtexten nämner 6/20/40 GB och obegränsat, prisfältet 2/5/20 GB och obegränsat",
       "Bindningstid, EU-surf, 5G och eSIM ej verifierade",
@@ -870,7 +870,7 @@ export const OPERATORER_DATA: Operator[] = [
         "Vinterskydd-rabatt anges i kr/år per abonnemang (t.ex. 240 kr/år för 5 GB, 600 kr/år för obegränsat).",
     },
     kallor: ["https://www.katshing.com/", "https://www.katshing.com/priser"],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Bolag och ägare",
       "eSIM, startavgift, uppsägningstid och EU-surf i GB",
@@ -929,7 +929,7 @@ export const OPERATORER_DATA: Operator[] = [
       "https://lingon.se/support-faktura/",
       "https://lingon.se/om-oss/",
     ],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: [
       "Abonnemang och priser kunde inte läsas (laddas i popup). Hela abonnemangslistan måste kontrolleras manuellt.",
       "5G och eSIM ej bekräftade",
@@ -974,7 +974,7 @@ export const OPERATORER_DATA: Operator[] = [
     ],
     villkor: {},
     kallor: ["https://telavox.se/priser"],
-    kontrollerad: "2026-12-13",
+    kontrollerad: "2026-12-14",
     osakert: ["Vilket mobilnät Telavox använder", "Bindningstid"],
     partner: false,
     aktiv: true,
@@ -1604,10 +1604,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 5,
     pris: 129,
-    kampanjpris: 59,
+    kampanjpris: 29,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 59 kr/mån utan bindningstid, därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 29 kr/mån utan bindningstid, därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 0,
     euGb: 5,
     friaSamtal: true,
@@ -1615,7 +1615,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     hastighet: null,
     notis:
       "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-    kalla: "https://www.comviq.se/",
+    kalla: "https://www.comviq.se/mobilabonnemang/utan-bindning",
   },
   {
     id: "comviq-comviq-mobilabonnemang-5-gb-12-man-bindning-dubbel-surf",
@@ -1624,10 +1624,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 5,
     pris: 129,
-    kampanjpris: 59,
+    kampanjpris: 29,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 59 kr/mån + dubbel surf (10 GB) för alltid med 12 mån bindningstid. Därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 29 kr/mån + dubbel surf (10 GB) i 12 mån med 12 mån bindningstid. Därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 12,
     euGb: 5,
     friaSamtal: true,
@@ -1644,10 +1644,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 20,
     pris: 229,
-    kampanjpris: 109,
-    kampanjManader: 6,
+    kampanjpris: null,
+    kampanjManader: null,
     kampanjText:
-      "Halva priset i 6 mån: 109 kr/mån utan bindningstid, därefter 229 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "Ingen kampanj utan bindningstid: 229 kr/mån (comviq.se/mobilabonnemang/utan-bindning, 14 dec 2026). Kampanjen 49 kr i 6 mån gäller bara med 12 mån bindningstid.",
     bindning: 0,
     euGb: 20,
     friaSamtal: true,
@@ -1655,7 +1655,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     hastighet: null,
     notis:
       "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-    kalla: "https://www.comviq.se/",
+    kalla: "https://www.comviq.se/mobilabonnemang/utan-bindning",
   },
   {
     id: "comviq-comviq-mobilabonnemang-20-gb-12-man-bindning-dubbel-surf",
@@ -1664,10 +1664,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 20,
     pris: 229,
-    kampanjpris: 109,
+    kampanjpris: 49,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 109 kr/mån + dubbel surf (40 GB) för alltid med 12 mån bindningstid. Därefter 229 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 49 kr/mån + dubbel surf (40 GB) i 12 mån med 12 mån bindningstid. Därefter 229 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 12,
     euGb: 20,
     friaSamtal: true,
@@ -1684,10 +1684,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 100,
     pris: 359,
-    kampanjpris: 179,
+    kampanjpris: 89,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 179 kr/mån utan bindningstid, därefter 359 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 89 kr/mån utan bindningstid, därefter 359 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 0,
     euGb: 45,
     friaSamtal: true,
@@ -1695,7 +1695,7 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     hastighet: null,
     notis:
       "Målgrupp: alla. Kampanjen gäller nya kunder samt dig som byter från kontantkort till abonnemang.",
-    kalla: "https://www.comviq.se/",
+    kalla: "https://www.comviq.se/mobilabonnemang/utan-bindning",
   },
   {
     id: "comviq-comviq-mobilabonnemang-100-gb-12-man-bindning-dubbel-surf",
@@ -1704,10 +1704,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 100,
     pris: 359,
-    kampanjpris: 179,
+    kampanjpris: 89,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 179 kr/mån + dubbel surf (200 GB) för alltid med 12 mån bindningstid. Därefter 359 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 89 kr/mån + dubbel surf (200 GB) i 12 mån med 12 mån bindningstid. Därefter 359 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 12,
     euGb: 45,
     friaSamtal: true,
@@ -1724,10 +1724,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 14,
     pris: 129,
-    kampanjpris: 59,
+    kampanjpris: 29,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 59 kr/mån utan bindningstid, därefter 129 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 29 kr/mån utan bindningstid, därefter 129 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 0,
     euGb: 14,
     friaSamtal: true,
@@ -1745,10 +1745,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 40,
     pris: 209,
-    kampanjpris: 99,
+    kampanjpris: 49,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 99 kr/mån utan bindningstid, därefter 209 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 49 kr/mån utan bindningstid, därefter 209 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 0,
     euGb: 27,
     friaSamtal: true,
@@ -1766,10 +1766,10 @@ export const ABONNEMANG_DATA: Abonnemang[] = [
     kundtyp: "privat",
     gb: 100,
     pris: 309,
-    kampanjpris: 149,
+    kampanjpris: 69,
     kampanjManader: 6,
     kampanjText:
-      "Halva priset i 6 mån: 149 kr/mån utan bindningstid, därefter 309 kr/mån. Slutdatum framgår inte (comviq.se, 1 dec 2026).",
+      "75 % rabatt i 6 mån: 69 kr/mån utan bindningstid, därefter 309 kr/mån. Erbjudandet gäller t.o.m. 22 december 2026 (comviq.se, 14 dec 2026).",
     bindning: 0,
     euGb: 40,
     friaSamtal: true,
