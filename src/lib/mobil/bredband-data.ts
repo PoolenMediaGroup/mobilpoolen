@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-14.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-15.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-14";
+export const BREDBAND_KONTROLLERAD = "2026-12-15";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -132,7 +132,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 499,
-    kampanjpris: 189,
+    kampanjpris: 219,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -142,7 +142,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.tele2.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 189 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-11, var 219 kr 10 dec), därefter 499 kr/mån. Slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, upp till 1000 Mbit/s. 219 kr/mån i 24 mån med 24 mån bindning enligt tele2.se (kontrollerad 2026-12-15), därefter 499 kr/mån. Slutdatum framgår inte.",
   },
   {
     id: "tele2-bb-mobilt-bredband-5g-max-utan-bindning",
@@ -1059,6 +1059,86 @@ export const BREDBAND_DATA: Bredband[] = [
     kalla: "https://www.lycamobile.se/sv/bundle/surf-xl/",
     notis:
       "Kontantkort, 30 dagar, sparad data. 27 GB EU-roaming (UK/Schweiz 13,5 GB). Finns i dag som 'Surf XL (endast data)' bland mobilabonnemangen.",
+  },
+  {
+    id: "mybeat-bb-mobilt-bredband-40-gb",
+    operator: "mybeat",
+    namn: "Mobilt bredband 40 GB",
+    typ: "surfsim",
+    kategori: "jamfor",
+    gb: 40,
+    hastighet: null,
+    pris: 249,
+    kampanjpris: 8,
+    kampanjManader: 2,
+    bindning: 0,
+    uppsagning: null,
+    startavgift: null,
+    router: null,
+    femg: true,
+    kalla: "https://mybeat.se/bredband",
+    notis:
+      "8 kr/mån de första 2 månaderna, därefter 249 kr/mån (mybeat.se, 15 dec 2026). Slutdatum framgår inte. Router ingår inte. Används i Sverige.",
+  },
+  {
+    id: "mybeat-bb-mobilt-bredband-100-gb",
+    operator: "mybeat",
+    namn: "Mobilt bredband 100 GB",
+    typ: "surfsim",
+    kategori: "jamfor",
+    gb: 100,
+    hastighet: null,
+    pris: 349,
+    kampanjpris: 8,
+    kampanjManader: 2,
+    bindning: 0,
+    uppsagning: null,
+    startavgift: null,
+    router: null,
+    femg: true,
+    kalla: "https://mybeat.se/bredband",
+    notis:
+      "8 kr/mån de första 2 månaderna, därefter 349 kr/mån (mybeat.se, 15 dec 2026). Slutdatum framgår inte. Router ingår inte. Används i Sverige.",
+  },
+  {
+    id: "mybeat-bb-mobilt-bredband-200-gb",
+    operator: "mybeat",
+    namn: "Mobilt bredband 200 GB",
+    typ: "surfsim",
+    kategori: "jamfor",
+    gb: 200,
+    hastighet: null,
+    pris: 399,
+    kampanjpris: 8,
+    kampanjManader: 2,
+    bindning: 0,
+    uppsagning: null,
+    startavgift: null,
+    router: null,
+    femg: true,
+    kalla: "https://mybeat.se/bredband",
+    notis:
+      "8 kr/mån de första 2 månaderna, därefter 399 kr/mån (mybeat.se, 15 dec 2026). Slutdatum framgår inte. Router ingår inte. Används i Sverige.",
+  },
+  {
+    id: "mybeat-bb-mobilt-bredband-500-gb",
+    operator: "mybeat",
+    namn: "Mobilt bredband 500 GB",
+    typ: "surfsim",
+    kategori: "jamfor",
+    gb: 500,
+    hastighet: null,
+    pris: 459,
+    kampanjpris: 8,
+    kampanjManader: 2,
+    bindning: 0,
+    uppsagning: null,
+    startavgift: null,
+    router: null,
+    femg: true,
+    kalla: "https://mybeat.se/bredband",
+    notis:
+      "8 kr/mån de första 2 månaderna, därefter 459 kr/mån (mybeat.se, 15 dec 2026). Slutdatum framgår inte. Router ingår inte. Används i Sverige.",
   },
 ];
 

@@ -29,6 +29,16 @@
   "namn": "Mobil Obegränsad",
   "kundtyp": "privat"
  },
+ "telia|Mobil Obegränsad (24 mån bindning)|privat": {
+  "pris": 499,
+  "kampanjpris": 449,
+  "kampanjManader": 12,
+  "startavgift": null,
+  "kalla": "https://www.telia.se/mobilabonnemang",
+  "operator": "telia",
+  "namn": "Mobil Obegränsad (24 mån bindning)",
+  "kundtyp": "privat"
+ },
  "telia|Mobil Obegränsad Plus|privat": {
   "pris": 569,
   "kampanjpris": null,
@@ -51,7 +61,7 @@
  },
  "telia|Obegränsad Plus Netflix (24 mån bindning)|privat": {
   "pris": 629,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -61,7 +71,7 @@
  },
  "telia|Obegränsad Plus HBO Max (24 mån bindning)|privat": {
   "pris": 609,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -71,7 +81,7 @@
  },
  "telia|Obegränsad Plus Disney+ (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -81,7 +91,7 @@
  },
  "telia|Obegränsad Plus Amazon Prime (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -91,7 +101,7 @@
  },
  "telia|Obegränsad Plus TV4 Play (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -101,7 +111,7 @@
  },
  "telia|Obegränsad Plus Viaplay (24 mån bindning)|privat": {
   "pris": 599,
-  "kampanjpris": 499,
+  "kampanjpris": 469,
   "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.telia.se/mobilabonnemang",
@@ -191,7 +201,7 @@
  },
  "telenor|Obegränsat Plus, 24 mån bindning|privat": {
   "pris": 629,
-  "kampanjpris": 529,
+  "kampanjpris": 429,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
@@ -211,7 +221,7 @@
  },
  "telenor|Obegränsat, 24 mån bindning|privat": {
   "pris": 499,
-  "kampanjpris": 449,
+  "kampanjpris": 379,
   "kampanjManader": 24,
   "startavgift": null,
   "kalla": "https://www.telenor.se/handla/mobilabonnemang/",
@@ -331,8 +341,8 @@
  },
  "comviq|20 GB|privat": {
   "pris": 229,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 49,
+  "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
@@ -1140,7 +1150,7 @@
   "kundtyp": "privat"
  },
  "mybeat|5 GB|privat": {
-  "pris": 225,
+  "pris": 129,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1150,7 +1160,7 @@
   "kundtyp": "privat"
  },
  "mybeat|15 GB|privat": {
-  "pris": 324,
+  "pris": 199,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1160,7 +1170,7 @@
   "kundtyp": "privat"
  },
  "mybeat|35 GB|privat": {
-  "pris": 354,
+  "pris": 249,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1170,7 +1180,7 @@
   "kundtyp": "privat"
  },
  "mybeat|Fri Surf|privat": {
-  "pris": 459,
+  "pris": 299,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,

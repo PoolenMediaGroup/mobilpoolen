@@ -219,9 +219,9 @@ export const GUIDES: GuideMeta[] = [
     category: "Surf och nät",
     readingTime: "5 min",
     published: LANSERING,
-    updated: "14 december 2026",
+    updated: "15 december 2026",
     publishedIso: LANSERING_ISO,
-    updatedIso: "2026-12-14",
+    updatedIso: "2026-12-15",
   },
   {
     slug: "nar-surfen-tar-slut",

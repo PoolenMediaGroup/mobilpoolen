@@ -48,9 +48,9 @@
           "gb": null,
           "obegransad": true,
           "pris": 629,
-          "kampanjpris": 529,
+          "kampanjpris": 429,
           "kampanjMan": 24,
-          "kampanjText": "Erbjudande med bindningsrabatt: 529 kr/mån i 24 månader, därefter 629 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
+          "kampanjText": "Julkampanj med bindningsrabatt: 429 kr/mån i 24 månader, därefter 629 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 15 dec 2026).",
           "bindning": 24,
           "euGb": 100,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
@@ -76,9 +76,9 @@
           "gb": null,
           "obegransad": true,
           "pris": 499,
-          "kampanjpris": 449,
+          "kampanjpris": 379,
           "kampanjMan": 24,
-          "kampanjText": "Erbjudande med bindningsrabatt: 449 kr/mån i 24 månader, därefter 499 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 1 dec 2026).",
+          "kampanjText": "Julkampanj med bindningsrabatt: 379 kr/mån i 24 månader, därefter 499 kr/mån. Kräver 24 månaders bindningstid. Slutdatum framgår inte (telenor.se, 15 dec 2026).",
           "bindning": 24,
           "euGb": 100,
           "hastighet": "5G, 10–1000 Mbit/s (prislistan)",
@@ -135,7 +135,7 @@
         "https://www.telenor.se/support/mobiltelefoni/abonnemang/bindningstid-uppsagningstid/",
         "https://www.telenor.se/handla/mobilabonnemang/obegransad-surf/"
       ],
-      "kontrollerad": "2026-12-14",
+      "kontrollerad": "2026-12-15",
       "osakert": [
         "Kampanjpriserna (bindningsrabatt) lästes från telenor.se renderad i webbläsare med bindning påslagen. Brytaren för obundet pris gick inte att växla automatiskt; priset utan bindning är taget ur prislistan (månadsavgift) och sidans 'Tidigare'-pris, som är samma.",
         "Att abonnemangen går att teckna helt utan bindning bygger på supportsidan ('kan välja att binda') och prislistan, inte på en visad kassa.",
@@ -609,7 +609,7 @@
         "https://lingon.se/support-faktura/",
         "https://lingon.se/om-oss/"
       ],
-      "kontrollerad": "2026-12-14",
+      "kontrollerad": "2026-12-15",
       "osakert": [
         "lingonmobil.se leder till lingon.se. Priserna laddas med JavaScript och lästes från sidan renderad i webbläsare (stämmer med cart-v2-koden på sajten).",
         "Bindningstid anges inte någonstans; därför null.",
