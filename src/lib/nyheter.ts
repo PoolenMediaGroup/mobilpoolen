@@ -87,6 +87,114 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "telenor-uppdaterar-abonnemang-nummerkoll-2026",
+    titel: "Telenor uppdaterar Obegränsat Plus: skärmförsäkringen försvinner",
+    seoTitel: "Telenor tar bort skärmförsäkring",
+    ingress:
+      "Telenor uppdaterar befintliga Obegränsat Plus. Skärmförsäkringen försvinner, medan 30 GB mobilt bredband och tjänsten Nummerkoll tillkommer.",
+    avsandare: "Telenor",
+    kategori: "Operatörer",
+    typ: "nyhet",
+    bild: "mobil-sprucken-skarm",
+    nyckeltal: {
+      varde: "30 GB",
+      text: "mobilt bredband ingår när Telenor uppdaterar Obegränsat Plus",
+    },
+    handelseIso: "2026-11-18",
+    publiceradIso: "2026-12-15",
+    uppdateradIso: "2026-12-15",
+    innehall: [
+      {
+        typ: "p",
+        text: "”Snart uppdateras ditt abonnemang” skriver Telenor på en informationssida till befintliga mobilkunder, senast uppdaterad den 18 november 2026. Två tjänster tas bort och tre tillkommer. Att det gäller Obegränsat Plus framgår av sidans adress.",
+      },
+      { typ: "h2", text: "Det här försvinner" },
+      {
+        typ: "ul",
+        punkter: [
+          "Skärmförsäkringen ingår inte längre. Den har gällt dig som tecknade Obegränsat Plus före den 26 maj 2026 tillsammans med en ny mobil på delbetalning, så länge du betalar av mobilen.",
+          "Hjälp vid nätkränkning ingår inte längre. Vill du ha kvar hjälpen hänvisar Telenor till tilläggstjänsten Surfa Säkert, som kostar 59 kr/mån den 15 december 2026.",
+        ],
+      },
+      { typ: "h2", text: "Det här tillkommer" },
+      {
+        typ: "ul",
+        punkter: [
+          "Nummerkoll, som varnar på skärmen för misstänkta bedrägerisamtal och visar när ett samtal kommer från utlandet. Tjänsten aktiveras automatiskt.",
+          "Ett mobilt bredband med 30 GB surf utan extra kostnad. Du beställer det själv, och Telenor skickar sms om hur du gör.",
+          "10 timmars samtal i månaden från Sverige till länder inom EU/EES.",
+        ],
+      },
+      { typ: "h2", text: "Det här framgår inte" },
+      {
+        typ: "p",
+        text: "Sidan anger inget datum för när abonnemangen uppdateras och nämner inget om månadspriset. Den säger inte heller vad som händer med Säkerhetspaket Plus, med bland annat en försäkring mot ID-stöld, som ingår i Obegränsat Plus tecknat före den 26 maj 2026. Rabatter du redan har blir kvar enligt avtal.",
+      },
+      {
+        typ: "p",
+        text: "På en annan informationssida, uppdaterad samma dag, skriver Telenor bara att Nummerkoll tillkommer och att hjälp vid nätkränkning försvinner. Där står inte vilka abonnemang som berörs.",
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Får du ett besked från Telenor: spara det och notera datumet. Utan bindningstid får du enligt Telenor säga upp avtalet i upp till tre månader från att du fick informationen. Har du bindningstid skriver Telenor att du kan avsluta när den har gått ut. Har du delbetalning kvar får du en slutfaktura för mobilen. Lagen om elektronisk kommunikation ger rätt att säga upp utan ytterligare kostnad inom tre månader från beskedet när en operatör ändrar avtalet, men inte om ändringen enbart är till din fördel. Fråga Telenor vad som gäller för just ditt avtal om du är bunden och inte vill ha de nya villkoren. Reglerna går vi igenom i [guiden om ändrade villkor och prishöjningar](/guider/prishojning-mobilabonnemang).",
+      },
+      {
+        typ: "p",
+        text: "Har du skärmförsäkringen i dag: kontrollera också om din hemförsäkring täcker en trasig skärm. Vill du byta visar [jämförelsen](/) vad andra abonnemang med obegränsad surf kostar.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Telenor",
+        titel: "Uppdaterat abonnemang",
+        url: "https://www.telenor.se/cvm/2026/uppdaterat-abonnemang-obeg-plus/",
+        datum: "uppdaterad 18 november 2026, läst 15 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Uppdaterat abonnemang (sidan utan skärmförsäkring)",
+        url: "https://www.telenor.se/cvm/2026/uppdaterat-abonnemang/",
+        datum: "uppdaterad 18 november 2026, läst 15 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Skärmförsäkring",
+        url: "https://www.telenor.se/sakerhet/skarmforsakring/",
+        datum: "läst 15 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Hjälp vid nätkränkning och Säkerhetspaket Plus",
+        url: "https://www.telenor.se/support/mobiltelefoni/abonnemang/sakerhetstjanster/hjalp-vid-natkrankning/",
+        datum: "läst 15 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Surfa Säkert",
+        url: "https://www.telenor.se/sakerhet/surfasakert/",
+        datum: "läst 15 december 2026",
+      },
+      {
+        utgivare: "Telenor",
+        titel: "Nummerkoll",
+        url: "https://www.telenor.se/sakerhet/nummerkoll/",
+        datum: "läst 15 december 2026",
+      },
+      {
+        utgivare: "Riksdagen",
+        titel: "Lagen (2022:482) om elektronisk kommunikation, 12 kap. 12 §",
+        url: "https://data.riksdagen.se/dokument/sfs-2022-482.html",
+        datum: "läst 15 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/guider/prishojning-mobilabonnemang", label: "Prishöjning och ändrade villkor" },
+      { href: "/operatorer/telenor", label: "Telenor: priser och villkor" },
+      { href: "/saga-upp/telenor", label: "Säga upp Telenor" },
+    ],
+  },
+  {
     slug: "minsta-totalkostnad-bindningstid-2027",
     titel: "Från 1 februari 2027 ska alla abonnemang med bindningstid visa minsta totalkostnad",
     seoTitel: "Minsta totalkostnad vid bindningstid 2027",
