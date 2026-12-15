@@ -314,6 +314,13 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "mobil-sprucken-skarm": {
+    alt: "Mobiltelefon med sprucken skärm mot vit bakgrund",
+    kategori: "ovrigt",
+    taggar: ["mobil", "skärm", "försäkring", "villkor"],
+    fotograf: "asifibhuiya",
+    kalla: "Pixabay 2222010",
+  },
   "avtal-penna-miniraknare": {
     alt: "Reservoarpenna på ett undertecknat avtal bredvid en miniräknare",
     kategori: "ovrigt",
