@@ -157,7 +157,7 @@
   },
   {
     "manad": "2026-12",
-    "kontrollerad": "2026-12-14",
+    "kontrollerad": "2026-12-15",
     "perNiva": [
       {
         "niva": "1 GB",
@@ -173,7 +173,7 @@
         "regel": "5–15 GB",
         "antal": 23,
         "min": 76,
-        "med": 165,
+        "med": 145,
         "max": 299,
         "kampanjAndel": 60.9
       },
@@ -182,18 +182,18 @@
         "regel": "10–30 GB",
         "antal": 28,
         "min": 99,
-        "med": 208.5,
+        "med": 199,
         "max": 399,
-        "kampanjAndel": 50
+        "kampanjAndel": 53.6
       },
       {
         "niva": "20 GB",
         "regel": "20–60 GB",
         "antal": 23,
         "min": 139,
-        "med": 238,
+        "med": 223,
         "max": 399,
-        "kampanjAndel": 43.5
+        "kampanjAndel": 47.8
       },
       {
         "niva": "50 GB",
@@ -216,21 +216,21 @@
       {
         "niva": "Obegränsad",
         "regel": "Obegränsad surf",
-        "antal": 28,
+        "antal": 29,
         "min": 174,
-        "med": 449,
+        "med": 429,
         "max": 629,
-        "kampanjAndel": 64.3
+        "kampanjAndel": 65.5
       }
     ],
     "nyckeltal": {
-      "antal": 88,
+      "antal": 89,
       "operatorer": 15,
-      "kampanjAndel": 58,
-      "snittHojning": 7.8,
-      "medianHojningKr": 130,
-      "utanBindningAndel": 65.9,
-      "medianPerGb": 14
+      "kampanjAndel": 59.6,
+      "snittHojning": 6.5,
+      "medianHojningKr": 140,
+      "utanBindningAndel": 65.2,
+      "medianPerGb": 13.8
     }
   }
 ]
