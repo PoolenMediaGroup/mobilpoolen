@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-15.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-16.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-15";
+export const BREDBAND_KONTROLLERAD = "2026-12-16";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -23,7 +23,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.telia.se/bredband/bredband-via-5g/hemma",
     notis:
-      "Obegränsad surf i Sverige, adressbunden fast router. 30 dagars nöjdhetsgaranti. Pappersfaktura 59 kr.",
+      "Obegränsad surf i Sverige, adressbunden fast router. 30 dagars nöjdhetsgaranti. Telia höjer priset med 50 kr/mån från den 1 februari 2027 (telia.se, 16 dec 2026). Pappersfaktura 59 kr.",
   },
   {
     id: "telia-bb-mobilt-bredband-for-sommarstugan",
@@ -214,7 +214,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 449,
-    kampanjpris: 209,
+    kampanjpris: 229,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -224,7 +224,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 209 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-1000-utan-bindning",
@@ -255,7 +255,7 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 100 Mbit/s",
     pris: 399,
-    kampanjpris: 189,
+    kampanjpris: 229,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
@@ -265,7 +265,7 @@ export const BREDBAND_DATA: Bredband[] = [
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. 189 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-100-utan-bindning",
