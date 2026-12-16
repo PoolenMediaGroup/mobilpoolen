@@ -15,7 +15,7 @@ const TRAIL = [
 /**
  * Priser för extra familjemedlemmar. De står inte som egna abonnemang i datan
  * utan i operatörernas villkor och i notis-fälten (operatorer-data.ts),
- * kontrollerade 2026-10-29 (Telia, Tre och Telenor 2026-12-15). Huvudabonnemangens priser hämtas ur ABONNEMANG.
+ * kontrollerade 2026-10-29 (Telia, Tre och Telenor 2026-12-16). Huvudabonnemangens priser hämtas ur ABONNEMANG.
  */
 const MEDLEM = {
   comviq: 149, // Comviq Familj: 149 kr/mån per medlem, 20 GB var, ingen bindning
@@ -190,7 +190,7 @@ function Sida() {
       ]}
       ctaRubrik="Räkna på familjens mobilräkning"
       ctaBild="familj-hostpromenad"
-      uppdaterad="2026-12-15"
+      uppdaterad="2026-12-16"
     >
       <h2>Hur fungerar ett familjeabonnemang?</h2>
       <p>
@@ -213,8 +213,9 @@ function Sida() {
         {TRE && (
           <li>
             <strong>Tre:</strong> upp till 9 extra användare för {MEDLEM.treBunden} kr i månaden med
-            24 månaders bindning eller {MEDLEM.treObunden} kr utan. På {TRE.namn} ({kr(TRE.pris)})
-            får alla obegränsad surf.
+            24 månaders bindning eller {MEDLEM.treObunden} kr utan. Till och med 30 december kostar
+            en extra användare 129 kr i månaden med 24 månaders bindning (kontrollerat 16 december
+            2026). På {TRE.namn} ({kr(TRE.pris)}) får alla obegränsad surf.
             {TRE25 && ` På ${TRE25.namn} delar ni på ${gbText(TRE25.gb)}.`}
           </li>
         )}
@@ -222,7 +223,7 @@ function Sida() {
           <li>
             <strong>Telia:</strong> upp till 9 extra användare för {MEDLEM.telia} kr i månaden på{" "}
             {TELIA.namn} ({kr(TELIA.pris)}). Telias julerbjudande ger 199 kr i månaden de första 12
-            månaderna med 24 månaders bindning (kontrollerat 15 december 2026). Extra användare går
+            månaderna med 24 månaders bindning (kontrollerat 16 december 2026). Extra användare går
             inte att lägga till på vanliga Obegränsad, 20 GB eller 10 GB.
           </li>
         )}
@@ -245,7 +246,7 @@ function Sida() {
       </ul>
       <p>
         Telenor Familj samlar upp till 8 personer. En extra användare kostar 249 kr i månaden, eller
-        169 kr i 24 månader med 24 månaders bindning (kontrollerat 15 december 2026). Vi räknar inte
+        169 kr i 24 månader med 24 månaders bindning (kontrollerat 16 december 2026). Vi räknar inte
         med Telenor i exemplet nedan.
       </p>
 

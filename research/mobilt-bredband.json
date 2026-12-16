@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-12-15",
+  "kontrollerad": "2026-12-16",
   "erbjudanden": [
     {
       "operator": "telia",
@@ -17,7 +17,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.telia.se/bredband/bredband-via-5g/hemma",
-      "notis": "Obegränsad surf i Sverige, adressbunden fast router. Routern köps till separat, pris framgår inte på sidan [KONTROLLERA]. 30 dagars nöjdhetsgaranti. Pappersfaktura 59 kr."
+      "notis": "Obegränsad surf i Sverige, adressbunden fast router. Routern köps till separat, pris framgår inte på sidan [KONTROLLERA]. 30 dagars nöjdhetsgaranti. Telia höjer priset med 50 kr/mån från den 1 februari 2027 (telia.se, 16 dec 2026). Pappersfaktura 59 kr."
     },
     {
       "operator": "telia",
@@ -188,7 +188,7 @@
       "gb": null,
       "hastighet": "upp till 1000 Mbit/s",
       "pris": 449,
-      "kampanjpris": 209,
+      "kampanjpris": 229,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
@@ -197,7 +197,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 209 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte."
     },
     {
       "operator": "comviq",
@@ -224,7 +224,7 @@
       "gb": null,
       "hastighet": "upp till 100 Mbit/s",
       "pris": 399,
-      "kampanjpris": 189,
+      "kampanjpris": 229,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
@@ -233,7 +233,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, Tele2:s nät. 189 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, Tele2:s nät. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte."
     },
     {
       "operator": "comviq",
