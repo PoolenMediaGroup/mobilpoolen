@@ -87,6 +87,86 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "pts-blir-digitaliseringsmyndigheten-2027",
+    titel: "PTS går upp i ny myndighet vid årsskiftet och Bredbandskartan stängs tillfälligt",
+    seoTitel: "PTS blir Digitaliseringsmyndigheten 2027",
+    ingress:
+      "Den 1 januari 2027 går PTS och Digg ihop till Digitaliseringsmyndigheten. Bredbandskartan stängs den 29 december och väntas öppna igen 12 januari.",
+    avsandare: "PTS",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "sandartorn-vinter",
+    nyckeltal: {
+      varde: "29 dec",
+      text: "stängs Bredbandskartan, som beräknas öppna igen den 12 januari",
+    },
+    handelseIso: "2026-12-02",
+    publiceradIso: "2026-12-16",
+    uppdateradIso: "2026-12-16",
+    innehall: [
+      {
+        typ: "p",
+        text: "Post- och telestyrelsen, PTS, har tillsyn över att mobiloperatörerna följer lagen om elektronisk kommunikation. Vid årsskiftet slås PTS ihop med Digg, Myndigheten för digital förvaltning. Den nya myndigheten heter Digitaliseringsmyndigheten och får ett samlat ansvar för post och elektronisk kommunikation. Under bytet stänger PTS flera e-tjänster, bland annat Bredbandskartan.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Bredbandskartan och flera andra e-tjänster stängs den 29 december 2026 för planerat underhåll. De beräknas vara öppna igen den 12 januari 2027.",
+          "Den nya webbplatsen digitaliseringsmyndigheten.se öppnar den 1 januari 2027. Sidorna på pts.se finns kvar under en övergångsperiod.",
+          "E-postadressen blir dmy@dmy.se från den 1 januari. Till och med den 31 december gäller pts@pts.se.",
+          "Telefonnumret till växeln är detsamma som i dag, 08-678 55 00.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "PTS kartlägger mobiltäckning och bredband varje år och hänvisar till Bredbandskartan för att se uppgifterna på karta. Ska du flytta och vill se vad som finns i området gör du det före den 29 december. Kartläggningen visar inte mobiltäckningen per operatör. Inför ett operatörsbyte är det i stället operatörernas egna täckningskartor du ska titta på, och det är också PTS råd. I guiden om [bästa täckningen](/guider/basta-tackning-sverige) ser du hur näten skiljer sig åt.",
+      },
+      {
+        typ: "p",
+        text: "Är du missnöjd med din operatör vänder du dig först till operatören, precis som i dag. PTS löser inte tvister mellan operatörer och enskilda kunder, utan hänvisar vidare till Telekområdgivarna, Konsumentverket och kommunens konsumentvägledare. Misstänker du att en operatör bryter mot lagen om elektronisk kommunikation kan du höra av dig till PTS, och från årsskiftet till Digitaliseringsmyndigheten. Så går du till väga steg för steg: [klaga på operatören](/guider/klaga-pa-operatoren).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "PTS",
+        titel: "Från PTS till Digitaliseringsmyndigheten, praktisk information",
+        url: "https://pts.se/om-oss/fran-pts-till-digitaliseringsmyndigheten--praktisk-information/",
+        datum: "uppdaterad 30 oktober 2026, läst 16 december 2026",
+      },
+      {
+        utgivare: "Digg",
+        titel: "Snart blir vi Digitaliseringsmyndigheten, så kontaktar du oss efter årsskiftet",
+        url: "https://www.digg.se/om-oss/nyheter/ovriga-nyheter-fran-digg/nyheter/2026-12-02-snart-blir-vi-digitaliseringsmyndigheten---sa-kontaktar-du-oss-efter-arsskiftet",
+        datum: "2 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Bredband och telefoni, kontakt",
+        url: "https://pts.se/kontakt/bredband-och-telefoni/",
+        datum: "läst 16 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Mobiltäckning",
+        url: "https://pts.se/internet-och-telefoni/mobiltackning/",
+        datum: "uppdaterad 9 januari 2025, läst 16 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "PTS Mobiltäcknings- och bredbandskartläggning",
+        url: "https://pts.se/internet-och-telefoni/bredband/pts-mobiltacknings--och-bredbandskartlaggning/",
+        datum: "läst 16 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/guider/basta-tackning-sverige", label: "Bästa täckningen i Sverige" },
+      { href: "/guider/klaga-pa-operatoren", label: "Klaga på operatören" },
+      { href: "/nat", label: "Mobilnäten i Sverige" },
+    ],
+  },
+  {
     slug: "minsta-totalkostnad-bindningstid-2027",
     titel: "Från 1 februari 2027 ska alla abonnemang med bindningstid visa minsta totalkostnad",
     seoTitel: "Minsta totalkostnad vid bindningstid 2027",

@@ -377,6 +377,13 @@ export const BILDER = {
     fotograf: "MamaClown",
     kalla: "Pixabay 2862708",
   },
+  "sandartorn-vinter": {
+    alt: "Vitt sändartorn bakom snötäckta granar på ett fjäll under blå himmel",
+    kategori: "ovrigt",
+    taggar: ["mast", "vinter", "täckning", "myndighet"],
+    fotograf: "katerinavulcova",
+    kalla: "Pixabay 7015372",
+  },
   "varningssiren-mast": {
     alt: "Varningssiren med tre högtalare på en hög mast bland kala träd mot blå himmel",
     kategori: "ovrigt",
