@@ -87,6 +87,75 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "telia-hojer-bredband-via-5g-februari-2027",
+    titel: "Telia höjer priset på Bredband via 5G med 50 kronor i månaden",
+    seoTitel: "Telia höjer Bredband via 5G 1 februari",
+    ingress:
+      "Den 1 februari 2027 höjer Telia priset på Bredband via 5G med 50 kr/mån. Ordinarie pris är nu 399 kr/mån. Telias mobila bredband med SIM-kort nämns inte.",
+    avsandare: "Telia",
+    kategori: "Priser och villkor",
+    typ: "nyhet",
+    bild: "roda-hus-sno",
+    nyckeltal: { varde: "+50 kr/mån", text: "på Telias Bredband via 5G från den 1 februari 2027" },
+    handelseIso: "2026-12-16",
+    publiceradIso: "2026-12-17",
+    uppdateradIso: "2026-12-17",
+    innehall: [
+      {
+        typ: "p",
+        text: "Bredband via 5G är Telias bredband för hemmet som går över mobilnätet, med en fast router i bostaden. Tjänsten hette tidigare Mobilt bredband Hemma. Höjningen står i en mening på Telias sidor för Bredband via 5G och mobilt bredband. Vi såg den första gången i vår priskontroll den 16 december 2026, och den står kvar den 17 december.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Priset på Bredband via 5G höjs med 50 kr/mån från och med den 1 februari 2027.",
+          "Ordinarie pris är i dag 399 kr/mån. Med 50 kronor till blir det 449 kr/mån.",
+          "Just nu har Telia ett julerbjudande från 249 kr/mån i 24 månader, med 24 månaders bindningstid.",
+        ],
+      },
+      { typ: "h2", text: "Det här framgår inte" },
+      {
+        typ: "p",
+        text: "Telia skriver inte om höjningen även gäller dig som har tjänsten i dag, om julpriset 249 kr/mån påverkas eller om paketen med tv blir dyrare. På Telias sida för mobilt bredband står höjningen bara vid Bredband via 5G. Vid abonnemangen med SIM-kort, till exempel 40 GB för 239 kr/mån, finns ingen uppgift om höjt pris.",
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Har du redan Bredband via 5G ska Telia ge dig besked minst en månad innan ett högre pris börjar gälla för ditt avtal. Beskedet ska komma på ett sätt som går att spara, till exempel i ett mejl. Från beskedet har du tre månader på dig att säga upp avtalet utan extra kostnad, även om du har bindningstid kvar. Det följer av lagen om elektronisk kommunikation, och [guiden om prishöjning](/guider/prishojning-mobilabonnemang) visar hur du gör.",
+      },
+      {
+        typ: "p",
+        text: "Tänker du teckna julerbjudandet: fråga Telia om 249 kr/mån gäller alla 24 månader, även efter den 1 februari, och be om svaret skriftligt. På sidan om [mobilt bredband](/mobilt-bredband) kan du jämföra med vad andra operatörer tar för bredband över mobilnätet.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Telia",
+        titel: "Bredband via 5G",
+        url: "https://www.telia.se/bredband/bredband-via-5g",
+        datum: "läst 17 december 2026",
+      },
+      {
+        utgivare: "Telia",
+        titel: "Mobilt bredband",
+        url: "https://www.telia.se/bredband/mobilt-bredband",
+        datum: "läst 16 december 2026",
+      },
+      {
+        utgivare: "Riksdagen",
+        titel: "Lagen (2022:482) om elektronisk kommunikation, 7 kap. 12 §",
+        url: "https://data.riksdagen.se/dokument/sfs-2022-482.html",
+        datum: "läst 17 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/mobilt-bredband", label: "Mobilt bredband: priser och villkor" },
+      { href: "/guider/prishojning-mobilabonnemang", label: "Prishöjning och ändrade villkor" },
+      { href: "/operatorer/telia", label: "Telia: priser och villkor" },
+    ],
+  },
+  {
     slug: "pts-blir-digitaliseringsmyndigheten-2027",
     titel: "PTS går upp i ny myndighet vid årsskiftet och Bredbandskartan stängs tillfälligt",
     seoTitel: "PTS blir Digitaliseringsmyndigheten 2027",

@@ -314,6 +314,13 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "roda-hus-sno": {
+    alt: "Rött trähus i ett snötäckt landskap med skog i bakgrunden",
+    kategori: "bostad",
+    taggar: ["hus", "vinter", "bredband hemma", "landsbygd"],
+    fotograf: "MattiasStyrman",
+    kalla: "Pixabay 3886351",
+  },
   "avtal-penna-miniraknare": {
     alt: "Reservoarpenna på ett undertecknat avtal bredvid en miniräknare",
     kategori: "ovrigt",
