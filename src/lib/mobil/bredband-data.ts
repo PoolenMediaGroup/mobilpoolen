@@ -1,8 +1,8 @@
-// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-16.
+// GENERERAD av scripts/bygg_data.py ur research/mobilt-bredband.json, kontrollerad 2026-12-17.
 
 import type { Bredband } from "./typer";
 
-export const BREDBAND_KONTROLLERAD = "2026-12-16";
+export const BREDBAND_KONTROLLERAD = "2026-12-17";
 
 export const BREDBAND_DATA: Bredband[] = [
   {
@@ -214,17 +214,16 @@ export const BREDBAND_DATA: Bredband[] = [
     gb: null,
     hastighet: "upp till 1000 Mbit/s",
     pris: 449,
-    kampanjpris: 229,
+    kampanjpris: 249,
     kampanjManader: 24,
     bindning: 24,
     uppsagning: null,
     startavgift: null,
-    router:
-      "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+    router: "lånas utan kostnad med 24 mån bindning, Huawei 5G CPE C7",
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. 249 kr/mån i 24 mån med 24 mån bindning (comviq.se, 17 dec 2026), slutdatum framgår inte. Lån av 5G-router ingår i priset.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-1000-utan-bindning",
@@ -240,8 +239,7 @@ export const BREDBAND_DATA: Bredband[] = [
     bindning: 0,
     uppsagning: null,
     startavgift: null,
-    router:
-      "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+    router: "1 440 kr (ord. 4 290 kr), Huawei 5G CPE C7",
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis: "Obegränsad surf i Sverige.",
@@ -260,12 +258,11 @@ export const BREDBAND_DATA: Bredband[] = [
     bindning: 24,
     uppsagning: null,
     startavgift: null,
-    router:
-      "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+    router: "lånas utan kostnad med 24 mån bindning, Huawei 5G CPE C7",
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis:
-      "Obegränsad surf i Sverige, Tele2:s nät. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 16 dec 2026), slutdatum framgår inte.",
+      "Obegränsad surf i Sverige, Tele2:s nät. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 17 dec 2026), slutdatum framgår inte. Lån av 5G-router ingår i priset.",
   },
   {
     id: "comviq-bb-mobilt-bredband-5g-100-utan-bindning",
@@ -281,8 +278,7 @@ export const BREDBAND_DATA: Bredband[] = [
     bindning: 0,
     uppsagning: null,
     startavgift: null,
-    router:
-      "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+    router: "1 440 kr (ord. 4 290 kr), Huawei 5G CPE C7",
     femg: true,
     kalla: "https://www.comviq.se/bredband/mobilt-bredband",
     notis: "Obegränsad surf i Sverige.",

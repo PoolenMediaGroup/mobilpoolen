@@ -298,7 +298,7 @@ function Sida() {
       ]}
       ctaRubrik="Hitta rätt bredband för hemmet"
       ctaBild="stuga-natt-sno"
-      uppdaterad="2026-10-29"
+      uppdaterad="2026-12-17"
     >
       <h2>Mobilt bredband eller fiber?</h2>
       <p>
@@ -341,11 +341,11 @@ function Sida() {
 
       <h2>Vad kostar routern?</h2>
       <p>
-        Routern är den kostnad som oftast glöms bort. Hos Tele2 och Comviq kostar 5G-routern{" "}
+        Routern är den kostnad som oftast glöms bort. Hos Tele2 kostar 5G-routern{" "}
         {BREDBAND.find((b) => b.operator === "tele2")?.router?.split(" (")[0] ?? "extra"} med
-        bindningstid, eller går att delbetala. Telenor lånar ut routern när du binder dig, och hos
-        Hallon ingår den inte. Räkna in routern i totalen om du jämför ett erbjudande med router mot
-        ett utan.
+        bindningstid, eller går att delbetala. Comviq och Telenor lånar ut routern när du binder
+        dig, och hos Hallon ingår den inte. Räkna in routern i totalen om du jämför ett erbjudande
+        med router mot ett utan.
       </p>
 
       {BB_STUGA.length > 0 && (
