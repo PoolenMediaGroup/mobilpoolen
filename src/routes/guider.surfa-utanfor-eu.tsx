@@ -205,7 +205,7 @@ function Page() {
       <H2 id="fragor">Vanliga frågor</H2>
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
-        Källor: {KALLOR.roaming.namn}; lagen (2022:482) om elektronisk kommunikation, 12 kap. 15 §;
+        Källor: {KALLOR.roaming.namn}; lagen (2022:482) om elektronisk kommunikation, 7 kap. 15 §;
         operatörernas webbplatser.
       </p>
     </GuidePage>

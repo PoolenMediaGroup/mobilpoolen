@@ -202,7 +202,7 @@ function Page() {
       <Callout>
         En telefon som är låst till en operatör kan inte använda eSIM från en annan. Har du köpt
         telefonen med abonnemang och bindningstiden har gått ut ska operatören ta bort låset
-        kostnadsfritt om du ber om det, enligt 12 kap. 15 § lagen om elektronisk kommunikation.
+        kostnadsfritt om du ber om det, enligt 7 kap. 15 § lagen om elektronisk kommunikation.
       </Callout>
 
       <H2 id="aktivera">Så aktiverar du eSIM</H2>

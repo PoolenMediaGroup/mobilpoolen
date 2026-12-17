@@ -46,7 +46,7 @@ const FAQ = [
   },
   {
     q: "Kan Telia höja priset när jag flyttas över?",
-    a: "Ändras villkoren till din nackdel ska du få besked minst en månad innan. Du har då rätt att säga upp avtalet utan extra kostnad inom tre månader från beskedet. Det följer av 12 kap. 12 § lagen om elektronisk kommunikation.",
+    a: "Ändras villkoren till din nackdel ska du få besked minst en månad innan. Du har då rätt att säga upp avtalet utan extra kostnad inom tre månader från beskedet. Det följer av 7 kap. 12 § lagen om elektronisk kommunikation.",
   },
   {
     q: "Byter jag mobilnät om jag stannar hos Telia?",
@@ -156,11 +156,11 @@ function Page() {
           <strong>Rätt att säga upp utan kostnad.</strong> Är ändringen inte enbart till din fördel
           kan du säga upp avtalet utan extra kostnad inom tre månader från beskedet. Det gäller även
           om du har bindningstid kvar. Undantag finns för rent administrativa ändringar utan
-          negativa följder och för ändringar som krävs enligt lag (12 kap. 12 § LEK).
+          negativa följder och för ändringar som krävs enligt lag (7 kap. 12 § LEK).
         </li>
         <li>
           <strong>Högst en månads uppsägningstid.</strong> Som konsument får du aldrig ha längre
-          uppsägningstid än en månad (12 kap. 13 § LEK).
+          uppsägningstid än en månad (7 kap. 13 § LEK).
         </li>
       </UL>
       <Callout>
@@ -247,7 +247,7 @@ function Page() {
       <H2 id="fragor">Vanliga frågor</H2>
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
-        Källor: M3 (juni 2026); lagen (2022:482) om elektronisk kommunikation, 12 kap. 12–13 och
+        Källor: M3 (juni 2026); lagen (2022:482) om elektronisk kommunikation, 7 kap. 12–13 och
         19–20 §§; PTSFS 2022:4 om nummerportabilitet.
       </p>
     </GuidePage>

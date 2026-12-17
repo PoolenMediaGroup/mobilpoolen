@@ -57,12 +57,12 @@ const TERMS: Term[] = [
   {
     term: "Avtalssammanfattning",
     definition:
-      "En kort och lättläst sammanfattning av avtalet som operatören avgiftsfritt ska ge dig innan du tecknar. Avtalet gäller först när du har fått sammanfattningen och bekräftat att du vill ingå det (12 kap. 1 § lagen om elektronisk kommunikation).",
+      "En kort och lättläst sammanfattning av avtalet som operatören avgiftsfritt ska ge dig innan du tecknar. Avtalet gäller först när du har fått sammanfattningen och bekräftat att du vill ingå det (7 kap. 1 § lagen om elektronisk kommunikation).",
   },
   {
     term: "Bindningstid",
     definition:
-      "Den tid du har lovat att behålla abonnemanget. För konsumenter får den vara högst 24 månader (12 kap. 8 § lagen om elektronisk kommunikation). Samma tak gäller mikroföretag, småföretag och ideella organisationer om de inte uttryckligen avstått. Byter du i förtid ska återstående bindningstid normalt betalas.",
+      "Den tid du har lovat att behålla abonnemanget. För konsumenter får den vara högst 24 månader (7 kap. 8 § lagen om elektronisk kommunikation). Samma tak gäller mikroföretag, småföretag och ideella organisationer om de inte uttryckligen avstått. Byter du i förtid ska återstående bindningstid normalt betalas.",
     href: "/guider/bindningstid-uppsagningstid",
   },
   {
@@ -162,7 +162,7 @@ const TERMS: Term[] = [
   {
     term: "Operatörslås",
     definition:
-      "En spärr som gör att telefonen bara fungerar med en viss operatörs SIM-kort. När bindningstiden för ett abonnemang med subventionerad telefon har gått ut ska operatören på begäran ta bort låset kostnadsfritt (12 kap. 15 § lagen om elektronisk kommunikation).",
+      "En spärr som gör att telefonen bara fungerar med en viss operatörs SIM-kort. När bindningstiden för ett abonnemang med subventionerad telefon har gått ut ska operatören på begäran ta bort låset kostnadsfritt (7 kap. 15 § lagen om elektronisk kommunikation).",
   },
   {
     term: "Ordinarie pris",
@@ -244,13 +244,13 @@ const TERMS: Term[] = [
   {
     term: "Uppsägningstid",
     definition:
-      "Hur länge avtalet fortsätter efter att du sagt upp det. För konsumenter högst en månad (12 kap. 13 § lagen om elektronisk kommunikation). Har du bindningstid behöver du inte säga upp tidigare än en månad före bindningstidens slut.",
+      "Hur länge avtalet fortsätter efter att du sagt upp det. För konsumenter högst en månad (7 kap. 13 § lagen om elektronisk kommunikation). Har du bindningstid behöver du inte säga upp tidigare än en månad före bindningstidens slut.",
     href: "/guider/bindningstid-uppsagningstid",
   },
   {
     term: "Villkorsändring",
     definition:
-      "När operatören höjer priset eller ändrar villkoren. Du ska få besked minst en månad innan, och om ändringen inte enbart är till din fördel kan du säga upp avtalet utan extra kostnad inom tre månader från beskedet (12 kap. 12 § lagen om elektronisk kommunikation).",
+      "När operatören höjer priset eller ändrar villkoren. Du ska få besked minst en månad innan, och om ändringen inte enbart är till din fördel kan du säga upp avtalet utan extra kostnad inom tre månader från beskedet (7 kap. 12 § lagen om elektronisk kommunikation).",
     href: "/guider/prishojning-mobilabonnemang",
   },
   {
