@@ -38,12 +38,12 @@ const FAQ = [
   {
     q: "När ska jag säga upp abonnemanget om jag har bindningstid?",
     a: "Uppsägningstiden får vara högst en månad för en konsument, och du ska inte behöva säga upp tidigare än en månad före bindningstidens slut för att avtalet ska upphöra då. Säg upp senast en månad innan bindningen går ut, så slipper du betala längre än nödvändigt.",
-    kalla: "Lagen (2022:482) om elektronisk kommunikation, 12 kap. 13 §",
+    kalla: "Lagen (2022:482) om elektronisk kommunikation, 7 kap. 13 §",
   },
   {
     q: "Kostar det något att ta med mig numret?",
     a: "Den gamla operatören får inte ta betalt för att lämna ifrån sig numret. Den nya operatören kan ta betalt för att ta emot det. Avbrottet under flytten får vara högst en arbetsdag.",
-    kalla: "PTSFS 2022:4 och lagen om elektronisk kommunikation, 12 kap. 19–20 §§",
+    kalla: "PTSFS 2022:4 och lagen om elektronisk kommunikation, 7 kap. 19–20 §§",
   },
   {
     q: "Varför räknar ni med snittpris i stället för pris första månaden?",
@@ -427,7 +427,7 @@ function Sida() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 13 §, och PTSFS 2022:4 om nummerportabilitet.
+        , 7 kap. 13 §, och PTSFS 2022:4 om nummerportabilitet.
       </p>
 
       <h2>Vad mer ska jag kolla innan jag byter?</h2>

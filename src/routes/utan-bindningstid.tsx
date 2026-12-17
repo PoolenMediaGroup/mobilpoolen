@@ -57,12 +57,12 @@ const FAQ = [
   },
   {
     q: "Hur lång uppsägningstid har ett abonnemang utan bindningstid?",
-    a: "Högst en månad för en konsument enligt 12 kap. 13 § lagen om elektronisk kommunikation. Vissa operatörer har kortare, och några har ingen uppsägningstid alls utan avslutar vid månadsskiftet.",
+    a: "Högst en månad för en konsument enligt 7 kap. 13 § lagen om elektronisk kommunikation. Vissa operatörer har kortare, och några har ingen uppsägningstid alls utan avslutar vid månadsskiftet.",
     kalla: "Lag (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Hur lång bindningstid får ett mobilabonnemang ha?",
-    a: "Högst 24 månader för konsumenter enligt 12 kap. 8 § lagen om elektronisk kommunikation. Samma gräns gäller mikroföretag, småföretag och ideella organisationer om de inte uttryckligen avstått.",
+    a: "Högst 24 månader för konsumenter enligt 7 kap. 8 § lagen om elektronisk kommunikation. Samma gräns gäller mikroföretag, småföretag och ideella organisationer om de inte uttryckligen avstått.",
     kalla: "Lag (2022:482) om elektronisk kommunikation",
   },
   {
@@ -147,12 +147,12 @@ function Sida() {
       <h2>Vad betyder ingen bindningstid?</h2>
       <p>
         Ett abonnemang utan bindningstid kan du säga upp när du vill. Det upphör när
-        uppsägningstiden har gått, som för en konsument är högst en månad enligt 12 kap. 13 § lagen
+        uppsägningstiden har gått, som för en konsument är högst en månad enligt 7 kap. 13 § lagen
         om elektronisk kommunikation. Med bindningstid har du lovat att betala ett visst antal
         månader, oftast 12 eller 24, och säger du upp tidigare får du betala resten.
       </p>
       <p>
-        Bindningstiden får vara högst 24 månader för en konsument (12 kap. 8 §). När den har gått ut
+        Bindningstiden får vara högst 24 månader för en konsument (7 kap. 8 §). När den har gått ut
         och avtalet förlängs automatiskt kan du säga upp med högst en månads uppsägningstid.
       </p>
 

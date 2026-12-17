@@ -69,7 +69,7 @@ const FAQ = [
   },
   {
     q: "Kan jag säga upp avtalet om operatören höjer priset?",
-    a: "Ja, om ändringen inte enbart är till din fördel. Operatören ska ge besked minst en månad innan, och du kan säga upp avtalet utan extra kostnad inom tre månader från beskedet (12 kap. 12 § LEK).",
+    a: "Ja, om ändringen inte enbart är till din fördel. Operatören ska ge besked minst en månad innan, och du kan säga upp avtalet utan extra kostnad inom tre månader från beskedet (7 kap. 12 § LEK).",
   },
 ];
 
@@ -224,8 +224,8 @@ function Page() {
       <H2 id="fragor">Vanliga frågor</H2>
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
-        Källor: {KALLOR.lek.namn}, 12 kap. 12–13 och 19–20 §§; {KALLOR.distansavtal.namn}, 2 kap. 3
-        a §; {KALLOR.telekomradgivarna.namn}.
+        Källor: {KALLOR.lek.namn}, 7 kap. 12–13 och 19–20 §§; {KALLOR.distansavtal.namn}, 2 kap. 3 a
+        §; {KALLOR.telekomradgivarna.namn}.
       </p>
     </GuidePage>
   );

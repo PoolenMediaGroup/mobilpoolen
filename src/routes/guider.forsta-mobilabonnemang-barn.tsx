@@ -212,7 +212,7 @@ function Page() {
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
         Källor: PTS, Svensk telekommarknad 2025; lagen (2022:482) om elektronisk kommunikation, 9
-        kap. 24–26 §§ och 12 kap. 1 och 8 §§; operatörernas webbplatser.
+        kap. 24–26 §§ och 7 kap. 1 och 8 §§; operatörernas webbplatser.
       </p>
     </GuidePage>
   );
