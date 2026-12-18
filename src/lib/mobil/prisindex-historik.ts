@@ -161,7 +161,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
   },
   {
     manad: "2026-12",
-    kontrollerad: "2026-12-17",
+    kontrollerad: "2026-12-18",
     perNiva: [
       {
         niva: "1 GB",
@@ -231,7 +231,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
       antal: 89,
       operatorer: 15,
       kampanjAndel: 59.6,
-      snittHojning: 6.5,
+      snittHojning: 6.6,
       medianHojningKr: 140,
       utanBindningAndel: 65.2,
       medianPerGb: 13.8,

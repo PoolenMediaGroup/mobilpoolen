@@ -1150,7 +1150,7 @@
   "kundtyp": "privat"
  },
  "mybeat|5 GB|privat": {
-  "pris": 129,
+  "pris": 125,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1160,7 +1160,7 @@
   "kundtyp": "privat"
  },
  "mybeat|15 GB|privat": {
-  "pris": 199,
+  "pris": 204,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1170,7 +1170,7 @@
   "kundtyp": "privat"
  },
  "mybeat|35 GB|privat": {
-  "pris": 249,
+  "pris": 254,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
@@ -1180,7 +1180,7 @@
   "kundtyp": "privat"
  },
  "mybeat|Fri Surf|privat": {
-  "pris": 299,
+  "pris": 309,
   "kampanjpris": 8,
   "kampanjManader": 2,
   "startavgift": null,
