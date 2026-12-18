@@ -1,5 +1,49 @@
 [
  {
+  "datum": "2026-12-18",
+  "operator": "mybeat",
+  "namn": "Fri Surf",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "pris",
+  "fran": 299,
+  "till": 309
+ },
+ {
+  "datum": "2026-12-18",
+  "operator": "mybeat",
+  "namn": "5 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "pris",
+  "fran": 129,
+  "till": 125
+ },
+ {
+  "datum": "2026-12-18",
+  "operator": "mybeat",
+  "namn": "35 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "pris",
+  "fran": 249,
+  "till": 254
+ },
+ {
+  "datum": "2026-12-18",
+  "operator": "mybeat",
+  "namn": "15 GB",
+  "kundtyp": "privat",
+  "kalla": "https://mybeat.se/abonnemang",
+  "typ": "andrat",
+  "falt": "pris",
+  "fran": 199,
+  "till": 204
+ },
+ {
   "datum": "2026-12-15",
   "operator": "telia",
   "namn": "Obegränsad Plus Viaplay (24 mån bindning)",
