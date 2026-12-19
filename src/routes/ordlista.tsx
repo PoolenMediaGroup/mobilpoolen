@@ -96,7 +96,7 @@ const TERMS: Term[] = [
   {
     term: "Fair use",
     definition:
-      "Regeln som låter operatören begränsa EU-surfen för stora eller obegränsade abonnemang. Gränsen ska vara minst 2 × (månadspriset exklusive moms ÷ grossisttaket per GB). Grossisttaket var 1,30 euro per GB 2025 och blir 1,00 euro per GB från 2027.",
+      "Regeln som låter operatören begränsa EU-surfen för stora eller obegränsade abonnemang. Gränsen ska vara minst 2 × (månadspriset exklusive moms ÷ grossisttaket per GB). Grossisttaket är 1,10 euro per GB under 2026 och 1,00 euro per GB från den 1 januari 2027.",
     href: "/guider/surfa-i-eu",
   },
   {
