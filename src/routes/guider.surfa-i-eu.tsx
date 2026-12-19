@@ -33,6 +33,13 @@ const TOC = [
   { id: "fragor", label: "Vanliga frågor" },
 ];
 
+/** Grossisttaket för roamingdata, förordning (EU) 2022/612 artikel 11. */
+const GROSSISTTAK = [
+  { ar: "2025", euro: 1.3 },
+  { ar: "2026", euro: 1.1 },
+  { ar: "Från 1 januari 2027", euro: 1.0 },
+];
+
 const FAQ = [
   {
     q: "Kostar det extra att surfa i EU?",
@@ -48,7 +55,11 @@ const FAQ = [
   },
   {
     q: "Varför får jag mindre surf i EU än hemma med obegränsat?",
-    a: "EU-reglerna tillåter ett tak för obegränsade och mycket stora paket. Taket ska vara minst två gånger månadspriset exklusive moms delat med grossistpriset per GB. Ju dyrare abonnemang, desto högre lägsta tak.",
+    a: "EU-reglerna tillåter ett tak för obegränsad surf och paket med lågt pris per GB. Taket ska vara minst två gånger månadspriset exklusive moms delat med grossistpriset per GB. Ju dyrare abonnemang, desto högre lägsta tak.",
+  },
+  {
+    q: "Vad ändras för EU-surfen den 1 januari 2027?",
+    a: "Grossisttaket sänks från 1,10 till 1,00 euro per GB. Den lägsta EU-surf operatören måste ge på obegränsade abonnemang blir då 10 procent högre för samma månadspris, och det högsta tillägget när EU-surfen är slut sänks till 1,00 euro per GB plus moms. Har du redan mer EU-surf än formeln kräver behöver operatören inte ändra något.",
   },
 ];
 
@@ -86,7 +97,7 @@ function Page() {
   const maxEu = Math.max(...euVarden);
   // Fasta surfmängder där EU-surfen är lägre än surfen hemma.
   const lagreIEu = aktiva
-    .filter((a) => a.gb != null && a.euGb != null && a.euGb < a.gb && !a.kampanjpris)
+    .filter((a) => a.gb != null && a.euGb != null && a.euGb < a.gb && !a.malgrupp)
     .sort((a, b) => (b.gb ?? 0) - (a.gb ?? 0));
 
   return (
@@ -113,9 +124,9 @@ function Page() {
         information om tjänster som kan kosta extra, till exempel betalnummer.
       </P>
       <P>
-        Reglerna gäller när du reser, inte om du bor stadigvarande i ett annat land. Visar
-        operatörens kontroll att du använder abonnemanget mer utomlands än hemma, får den ta ut
-        tillägg.
+        Reglerna gäller när du reser, inte om du bor stadigvarande i ett annat land. Har du under
+        minst fyra månader både varit och surfat mest utomlands får operatören ta ut tillägg. Den
+        måste först varna dig och ge dig minst två veckor att ändra ditt användande.
       </P>
 
       <H2 id="lander">Vilka länder ingår?</H2>
@@ -132,6 +143,11 @@ function Page() {
         </li>
       </UL>
       <P>
+        Albanien, Bosnien och Hercegovina, Kosovo, Montenegro, Nordmakedonien och Serbien ingår inte
+        än. EU-kommissionen meddelade den 6 november 2026 att förhandlingar om att ta med länderna
+        har börjat. Något startdatum finns inte.
+      </P>
+      <P>
         Schweiz och Storbritannien omfattas inte av EU:s regler. Vissa operatörer tar ändå med dem.
         Hallon skriver till exempel att hela surfmängden gäller i EU/EES och Storbritannien, och
         Lyca Mobile har ett lägre tak för Storbritannien och Schweiz. Läs om övriga länder i guiden{" "}
@@ -140,18 +156,35 @@ function Page() {
 
       <H2 id="obegransad">Så räknas EU-surfen på obegränsat</H2>
       <P>
-        För obegränsade och mycket stora paket får operatören sätta en gräns för EU-surfen. Gränsen
-        får inte vara hur låg som helst. Den bestäms av en formel i EU-reglerna:
+        För obegränsad surf och paket med lågt pris per GB får operatören sätta en gräns för
+        EU-surfen. Gränsen får inte vara hur låg som helst. Den bestäms av en formel i EU-reglerna:
       </P>
       <Callout>
-        Lägsta EU-surf = 2 × (månadspris exkl. moms ÷ grossisttaket per GB). Exempel från Your
-        Europe med 2025 års tak på 1,30 euro per GB: ett abonnemang för 13 euro i månaden ger minst
-        20 GB i EU.
+        Lägsta EU-surf = 2 × (månadspris exkl. moms ÷ grossisttaket per GB). Den 1 januari 2027
+        sänks grossisttaket från 1,10 till 1,00 euro per GB. Den lägsta tillåtna gränsen höjs då med
+        10 procent för samma månadspris.
       </Callout>
       <P>
-        Grossisttaket är det högsta pris operatörerna får ta av varandra för roamingdata. Det sänks
-        stegvis och är 1,00 euro per GB från 2027. Ett lägre tak ger mer EU-surf för samma
-        månadspris. Operatören får alltid ge mer än formeln kräver, och många gör det.
+        Grossisttaket är det högsta pris operatörerna får ta av varandra för roamingdata. Det har
+        sänkts varje år sedan 2022. Tabellen visar vad det betyder för ett abonnemang som kostar 13
+        euro i månaden utan moms.
+      </P>
+      <GuideTable
+        head={["År", "Grossisttak per GB", "Lägsta EU-surf vid 13 euro/mån"]}
+        rows={GROSSISTTAK.map((t) => [
+          t.ar,
+          `${t.euro.toFixed(2).replace(".", ",")} euro`,
+          `${((2 * 13) / t.euro).toFixed(1).replace(".0", "").replace(".", ",")} GB`,
+        ])}
+      />
+      <p className={KALLRAD}>
+        Källa: EU:s roamingförordning (EU) 2022/612, artikel 11. Taket på 1,00 euro gäller till och
+        med den 30 juni 2032. EU-surfen är uträknad med formeln ovan.
+      </p>
+      <P>
+        Formeln anger den lägsta gräns operatören får sätta. Operatören får alltid ge mer, så en
+        högre lägsta gräns betyder inte att din EU-surf ökar vid årsskiftet. Se efter i operatörens
+        prislista vad som gäller för ditt abonnemang.
       </P>
 
       <H2 id="per-abonnemang">EU-surf per abonnemang</H2>
@@ -170,8 +203,8 @@ function Page() {
       />
       <p className={KALLRAD}>
         Källa: operatörernas webbplatser och prislistor, kontrollerade{" "}
-        {datumText(SENAST_KONTROLLERAD)}. Telias webbsida anger 100 GB, prislistan högst 50 GB. Vi
-        visar prislistans siffra.
+        {datumText(SENAST_KONTROLLERAD)}. Telia saknas i tabellen eftersom EU-surfen inte är
+        bekräftad i vår data.
       </p>
       {lagreIEu.length > 0 && (
         <>
@@ -197,7 +230,8 @@ function Page() {
       <H2 id="slut">När EU-surfen tar slut</H2>
       <P>
         När EU-surfen är slut får operatören ta betalt per GB. Tillägget får högst vara
-        grossisttaket per GB, och priset står i operatörens prislista. Så här undviker du en
+        grossisttaket plus moms: 1,10 euro per GB under 2026 och 1,00 euro per GB från den 1 januari
+        2027, båda utan moms. Priset i kronor står i operatörens prislista. Så här undviker du en
         överraskning:
       </P>
       <UL>
@@ -218,7 +252,8 @@ function Page() {
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
         Källor: {KALLOR.roaming.namn}; EU-kommissionen, New roaming rules (1 juli 2022);
-        operatörernas prislistor.
+        EU-kommissionen om förhandlingarna med västra Balkan (6 november 2026); förordning (EU)
+        2022/612; operatörernas prislistor.
       </p>
     </GuidePage>
   );

@@ -303,9 +303,9 @@ export const GUIDES: GuideMeta[] = [
     category: "Utland",
     readingTime: "7 min",
     published: LANSERING,
-    updated: LANSERING,
+    updated: "19 december 2026",
     publishedIso: LANSERING_ISO,
-    updatedIso: LANSERING_ISO,
+    updatedIso: "2026-12-19",
   },
   {
     slug: "surfa-utanfor-eu",
