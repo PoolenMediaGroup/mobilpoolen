@@ -144,7 +144,11 @@ function Page() {
       <GuideTable
         head={["Samtal från utlandet som visar", "Ska stoppas från", "Bra att veta"]}
         rows={[
-          ["Ett svenskt fast nummer", "4 november 2024", "I vissa fall döljs numret i stället"],
+          [
+            "Ett svenskt fast nummer",
+            "4 november 2024",
+            "Gäller samtal från utlandet till Sverige",
+          ],
           [
             "Ett svenskt mobilnummer",
             "3 mars 2025",
@@ -152,6 +156,7 @@ function Page() {
           ],
         ]}
       />
+      <P>I vissa fall ska operatören dölja numret i stället för att stoppa samtalet.</P>
       <p className={KALLRAD}>Källa: PTS, Telephone scams / spoofing, PTSFS 2024:2.</p>
       <P>
         Operatörerna stoppar mycket. Telia uppger att de stoppade 54 miljoner bedrägerisamtal 2024,
@@ -161,7 +166,7 @@ function Page() {
       </P>
       <p className={KALLRAD}>Källa: Telias pressmeddelanden 19 december 2024 och 10 juli 2025.</p>
       <P>
-        Är du privatkund hos Telia kan du sedan den 2 december 2026 själv{" "}
+        Har du mobilabonnemang som privatkund hos Telia kan du sedan den 2 december 2026 själv{" "}
         <A href="/nyheter/telia-utlandssparr-inkommande-samtal">
           spärra alla samtal från utländska nummer
         </A>
