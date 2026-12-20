@@ -38,7 +38,11 @@ const FAQ = [
   },
   {
     q: "Kan bedragare ringa från ett svenskt nummer?",
-    a: "De kan försöka. Sedan PTS föreskrifter PTSFS 2024:2 ska operatörerna stoppa samtal från utlandet som visar ett svenskt fast nummer (från 4 november 2024) eller ett svenskt mobilnummer (från 3 mars 2025). Ett svenskt nummer på displayen är ändå ingen garanti för att samtalet är äkta.",
+    a: "De kan försöka. Sedan PTS föreskrifter PTSFS 2024:2 ska operatörerna stoppa samtal från utlandet som visar ett svenskt fast nummer (från 4 november 2024) eller ett svenskt mobilnummer (från 3 mars 2025, efter kontroll att numret inte används utomlands). Ett svenskt nummer på displayen är ändå ingen garanti för att samtalet är äkta.",
+  },
+  {
+    q: "Måste operatören stoppa bluff-sms?",
+    a: "Ja, om trafikuppgifter ger anledning att anta att sms:et är ett led i ett bedrägeri. Det står i lagen om elektronisk kommunikation sedan den 1 augusti 2026 och gäller även samtal. Alla bluff-sms fastnar ändå inte, så klicka aldrig på länkar du är osäker på.",
   },
   {
     q: "Vad är SIM-kapning?",
@@ -46,7 +50,7 @@ const FAQ = [
   },
   {
     q: "Vad gör jag om jag har legitimerat mig med BankID åt en bedragare?",
-    a: "Kontakta din bank direkt, så att de kan spärra och stoppa transaktioner. Polisanmäl också. Det rådet ger Telekområdgivarna.",
+    a: "Kontakta din bank direkt, så att de kan spärra och stoppa transaktioner. Polisanmäl också. PTS ger samma råd: kontakta banken och polisen.",
   },
 ];
 
@@ -85,9 +89,9 @@ function Page() {
     >
       <P>
         Lägg på om någon ringer och ber dig legitimera dig med BankID. Vidarebefordra bluff-sms till
-        7726. Operatörerna ska enligt PTS regler stoppa samtal från utlandet som visar ett falskt
-        svenskt nummer, men alla stoppas inte. Tappar mobilen plötsligt täckningen utan förklaring,
-        kontakta operatören och banken direkt. Numret kan ha kapats.
+        7726. Sedan den 1 augusti 2026 ska operatörerna enligt lag stoppa samtal och sms som kan
+        antas vara bedrägerier, men allt fastnar inte. Tappar mobilen plötsligt täckningen utan
+        förklaring, kontakta operatören och banken direkt. Numret kan ha kapats.
       </P>
 
       <H2 id="bluffsamtal">Bluffsamtal och falska nummer</H2>
@@ -98,16 +102,47 @@ function Page() {
       </P>
       <P>
         En annan metod är wangiri. Du får ett missat samtal från ett utländskt nummer, och om du
-        ringer tillbaka hamnar du på ett betalnummer. Ring aldrig tillbaka till okända utländska
+        ringer tillbaka kan samtalet bli mycket dyrt. Ring aldrig tillbaka till okända utländska
         nummer.
       </P>
 
       <H2 id="blockerar">Vad operatörerna blockerar</H2>
       <P>
-        PTS föreskrifter PTSFS 2024:2 kräver att operatörerna stoppar vissa samtal från utlandet:
+        Sedan den 1 augusti 2026 står det i lagen om elektronisk kommunikation att operatören inte
+        får förmedla ett samtal eller sms om trafikuppgifter ger anledning att anta att det är ett
+        led i ett bedrägeri. Det gäller också försök att vilseleda många mottagare på annat sätt.
+      </P>
+      <UL>
+        <li>
+          Samtal, sms, mms och RCS omfattas. Mejl och appar som inte använder telefonnummer omfattas
+          inte.
+        </li>
+        <li>
+          Enligt PTS ska bedömningen bygga på till exempel avvikande trafikmönster och andra
+          tekniska tecken, inte på innehållet i samtalet eller sms:et.
+        </li>
+        <li>
+          PTS ska ta fram föreskrifter om hur lagen ska användas, bland annat för sms. Målet är att
+          de ska börja användas i början av 2027.
+        </li>
+      </UL>
+      <p className={KALLRAD}>
+        Källor:{" "}
+        <A href="https://data.riksdagen.se/dokument/sfs-2022-482.html">
+          lagen (2022:482) om elektronisk kommunikation
+        </A>
+        , 4 kap. 12 §, prop. 2025/26:233 och{" "}
+        <A href="https://pts.se/nyheter-och-pressmeddelanden/nya-regler-ska-stoppa-sms--och-telefonbedragerier/">
+          PTS nyhet 12 juni 2026
+        </A>
+        .
+      </p>
+      <P>
+        Sedan tidigare kräver PTS föreskrifter PTSFS 2024:2 att operatörerna stoppar vissa samtal
+        från utlandet:
       </P>
       <GuideTable
-        head={["Samtal från utlandet som visar", "Ska stoppas från", "Undantag"]}
+        head={["Samtal från utlandet som visar", "Ska stoppas från", "Bra att veta"]}
         rows={[
           ["Ett svenskt fast nummer", "4 november 2024", "I vissa fall döljs numret i stället"],
           [
@@ -125,6 +160,13 @@ function Page() {
         gemensam branschlösning mot falska nummer mellan operatörernas nät.
       </P>
       <p className={KALLRAD}>Källa: Telias pressmeddelanden 19 december 2024 och 10 juli 2025.</p>
+      <P>
+        Är du privatkund hos Telia kan du sedan den 2 december 2026 själv{" "}
+        <A href="/nyheter/telia-utlandssparr-inkommande-samtal">
+          spärra alla samtal från utländska nummer
+        </A>
+        . Spärren stoppar inte sms och inte samtal från svenska nummer.
+      </P>
       <Callout>
         Blockeringen tar inte bort risken. Ett samtal kan komma från ett svenskt nummer som
         bedragarna faktiskt använder. Lita aldrig på numret på displayen.
@@ -133,7 +175,7 @@ function Page() {
       <H2 id="bluff-sms">Bluff-sms och 7726</H2>
       <P>
         Bluff-sms handlar ofta om ett paket som inte kunnat levereras, en obetald avgift, en vinst
-        eller ett konto som ska spärras. Det finns alltid en länk eller ett nummer att ringa.
+        eller ett konto som ska spärras. Det finns oftast en länk eller ett nummer att ringa.
       </P>
       <OL>
         <li>Klicka inte på länken och svara inte.</li>
@@ -149,12 +191,12 @@ function Page() {
 
       <H2 id="bankid">BankID och falska rådgivare</H2>
       <P>
-        Den vanligaste vägen till dina pengar är att få dig att legitimera dig eller signera med
-        BankID. Telekområdgivarna ger rådet: logga aldrig in med BankID på någon annans uppmaning om
-        du inte är helt säker på vem motparten är.
+        Bedragare försöker ofta få dig att legitimera dig eller signera med BankID.
+        Telekområdgivarna ger rådet: logga aldrig in med BankID på någon annans uppmaning om du inte
+        är helt säker på vem motparten är.
       </P>
       <UL>
-        <li>Ingen bank, myndighet eller operatör ringer och ber dig legitimera dig med BankID.</li>
+        <li>Lägg på om någon ringer upp dig och ber dig legitimera dig med BankID.</li>
         <li>Har du lämnat ut uppgifter eller godkänt något, kontakta banken och polisanmäl.</li>
         <li>
           Telekområdgivarna varnar för bedragare som utger sig för att vara just dem och påstår att
@@ -162,10 +204,10 @@ function Page() {
         </li>
       </UL>
       <P>
-        Säljer någon ett abonnemang per telefon gäller avtalet bara om du efter samtalet godkänner
-        erbjudandet skriftligt. Det följer av distansavtalslagen. Läs mer om{" "}
-        <A href="/guider/angerratt-mobilabonnemang">ångerrätt på mobilabonnemang</A>. Vill du klaga
-        på något operatören har gjort, se{" "}
+        Ringer en säljare upp dig som privatperson och säljer ett abonnemang gäller avtalet bara om
+        du efter samtalet godkänner erbjudandet skriftligt. Det följer av distansavtalslagen. Läs
+        mer om <A href="/guider/angerratt-mobilabonnemang">ångerrätt på mobilabonnemang</A>. Vill du
+        klaga på något operatören har gjort, se{" "}
         <A href="/guider/klaga-pa-operatoren">så klagar du på operatören</A>.
       </P>
 
@@ -197,9 +239,10 @@ function Page() {
       <H2 id="fragor">Vanliga frågor</H2>
       <FaqAccordion items={FAQ} />
       <p className={KALLRAD}>
-        Källor: PTS om spoofing och PTSFS 2024:2; Telekområdgivarna, bedrägerivarning (uppdaterad 23
-        oktober 2025); Tre om 7726 (27 november 2023); Telias pressmeddelanden 2024 och 2025;
-        distansavtalslagen (2005:59), 2 kap. 3 a §.
+        Källor: lagen (2022:482) om elektronisk kommunikation, 4 kap. 12 §, läst 20 december 2026;
+        PTS om spoofing, PTSFS 2024:2 och nya regler (12 juni 2026); Telekområdgivarna,
+        bedrägerivarning (uppdaterad 23 oktober 2025); Tre om 7726 (27 november 2023); Telias
+        pressmeddelanden 2024, 2025 och 2 december 2026; distansavtalslagen (2005:59), 2 kap. 3 a §.
       </p>
     </GuidePage>
   );

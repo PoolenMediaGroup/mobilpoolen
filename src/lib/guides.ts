@@ -359,13 +359,13 @@ export const GUIDES: GuideMeta[] = [
     slug: "bedrageri-sim-swap-och-bluffsamtal",
     title: "Bluffsamtal, bluff-sms och SIM-kapning: så skyddar du dig",
     excerpt:
-      "Hur bedragare använder mobilen, vad operatörerna blockerar enligt PTS regler och vad du gör om du misstänker att numret har kapats.",
+      "Hur bedragare använder mobilen, vad operatörerna måste stoppa enligt lag och vad du gör om du misstänker att numret har kapats.",
     category: "Säkerhet och rättigheter",
     readingTime: "7 min",
     published: LANSERING,
-    updated: LANSERING,
+    updated: "20 december 2026",
     publishedIso: LANSERING_ISO,
-    updatedIso: LANSERING_ISO,
+    updatedIso: "2026-12-20",
   },
   {
     slug: "klaga-pa-operatoren",
