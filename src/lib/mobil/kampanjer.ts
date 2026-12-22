@@ -4,7 +4,7 @@ import { arVillkorat, snittForstaAret, totalKostnad } from "./berakna";
 
 /**
  * Slutdatum som operatören själv anger. Bara kampanjer där datumet står på
- * operatörens sida, kontrollerat 21 december 2026. Efter datumet visas
+ * operatörens sida, kontrollerat 22 december 2026. Efter datumet visas
  * kampanjen som "kontrollera hos operatören" tills datan är uppdaterad.
  */
 export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
