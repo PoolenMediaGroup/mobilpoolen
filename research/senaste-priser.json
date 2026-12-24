@@ -332,7 +332,7 @@
  "comviq|5 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 129,
   "kampanjpris": 59,
-  "kampanjManader": 6,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
   "operator": "comviq",
@@ -352,7 +352,7 @@
  "comviq|20 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 229,
   "kampanjpris": 109,
-  "kampanjManader": 6,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
   "operator": "comviq",
@@ -361,8 +361,8 @@
  },
  "comviq|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": 179,
-  "kampanjManader": 6,
+  "kampanjpris": null,
+  "kampanjManader": null,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
@@ -372,7 +372,7 @@
  "comviq|100 GB (12 mån bindning, dubbel surf)|privat": {
   "pris": 359,
   "kampanjpris": 179,
-  "kampanjManader": 6,
+  "kampanjManader": 12,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang",
   "operator": "comviq",
