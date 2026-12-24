@@ -10,7 +10,7 @@ import { arVillkorat, snittForstaAret, totalKostnad } from "./berakna";
 export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
   comviq: {
     datum: "2027-01-18",
-    text: "Comviqs kampanj med 50 % rabatt i 6 månader (med 12 månaders bindning även dubbel surf för alltid) gäller till och med 18 januari 2027.",
+    text: "Comviqs kampanj med 50 % rabatt (i 6 månader utan bindningstid, i 12 månader med 12 månaders bindningstid och då även dubbel surf för alltid) gäller till och med 18 januari 2027.",
   },
 };
 
