@@ -87,6 +87,68 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "tele2-sanktionsavgift-skyddade-personuppgifter",
+    titel: "Domstol: Tele2 ska betala 8,1 miljoner för röjda skyddade personuppgifter",
+    seoTitel: "Tele2 ska betala 8,1 miljoner, säger domstol",
+    ingress:
+      "Förvaltningsrätten fastställer PTS avgift på 8,1 miljoner kr. Tele2 lämnade ut uppgifter om 1 348 kunder med skyddad folkbokföring, de flesta hos Comviq.",
+    avsandare: "Förvaltningsrätten",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "hanglas-tangentbord",
+    nyckeltal: {
+      varde: "8,1 mkr",
+      text: "i sanktionsavgift för Tele2, fastställd av förvaltningsrätten",
+    },
+    handelseIso: "2026-12-22",
+    publiceradIso: "2026-12-26",
+    uppdateradIso: "2026-12-26",
+    innehall: [
+      {
+        typ: "p",
+        text: "Förvaltningsrätten i Stockholm har den 22 december 2026 fastställt den sanktionsavgift på 8,1 miljoner kronor som PTS beslutade om i december 2025, enligt Dagens Juridik. Tele2 Sverige AB hade överklagat. Domstolen anser att avgiften är proportionerlig med hänsyn till hur allvarlig incidenten var.",
+      },
+      { typ: "h2", text: "Det här hände enligt PTS" },
+      {
+        typ: "ul",
+        punkter: [
+          "Tele2 lämnade ut namn, mobilnummer och en postadress för 1 348 kunder med skyddad folkbokföring till tre företag som driver nummerupplysning. För 38 av dem var det den tidigare folkbokföringsadressen. En del av uppgifterna gick att söka fram på företagens webbplatser.",
+          "1 229 av kunderna hade Comviq och 119 hade Tele2. Beslutet gäller Tele2 Sverige AB, som också säljer Comviq.",
+          "Orsaken var ett fel i programvaran när kunduppgifterna flyttades till ett nytt kundsystem. Utlämningen började som tidigast i maj 2024 och pågick tills Tele2 upptäckte felet i februari 2025.",
+          "Tele2 skickade sms till de berörda kunderna den 8 februari 2025. Enligt PTS saknade beskedet uppgift om när incidenten skett och vilka följder den troligen fick.",
+          "PTS beslutade den 2 december 2025 att Tele2 brustit mot PTS säkerhetsföreskrifter och EU:s regler om hur kunderna ska underrättas, bland annat genom brister i riskanalysen och i skyddet av uppgifterna.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Domen ändrar inte priser eller villkor hos [Comviq](/operatorer/comviq) eller [Tele2](/operatorer/tele2). De 1 348 kunder som berördes fick ett sms från Tele2 i februari 2025. Från den 1 januari 2027 ligger PTS tillsyn över operatörerna hos [Digitaliseringsmyndigheten](/nyheter/pts-blir-digitaliseringsmyndigheten-2027), som PTS och Digg slås ihop till.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Dagens Juridik",
+        titel: "Mångmiljonsanktion för teleoperatören, delade skyddade personuppgifter",
+        url: "https://www.dagensjuridik.se/nyheter/miljonsanktion-for-teleoperatoren-delade-skyddade-personuppgifter/",
+        datum: "22 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Beslut om sanktionsavgift, Tele2 Sverige AB (dnr 25-5000)",
+        url: "https://pts.se/contentassets/40503d5045344412ae1469fa88e36420/beslut-om-sanktionsavgift-dnr-25-5000_.pdf",
+        datum: "2 december 2025",
+      },
+    ],
+    relaterat: [
+      { href: "/operatorer/comviq", label: "Comviq: priser och villkor" },
+      { href: "/operatorer/tele2", label: "Tele2: priser och villkor" },
+      {
+        href: "/nyheter/pts-blir-digitaliseringsmyndigheten-2027",
+        label: "PTS blir Digitaliseringsmyndigheten",
+      },
+    ],
+  },
+  {
     slug: "telia-hojer-bredband-via-5g-februari-2027",
     titel: "Telia höjer priset på Bredband via 5G med 50 kronor i månaden",
     seoTitel: "Telia höjer Bredband via 5G 1 februari",

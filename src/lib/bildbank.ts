@@ -314,6 +314,13 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "hanglas-tangentbord": {
+    alt: "Ett tecknat hänglås framför ett suddigt datortangentbord i blått ljus",
+    kategori: "ovrigt",
+    taggar: ["säkerhet", "personuppgifter", "integritet", "dataskydd"],
+    fotograf: "geralt",
+    kalla: "Pixabay 2688920",
+  },
   "roda-hus-sno": {
     alt: "Rött trähus i ett snötäckt landskap med skog i bakgrunden",
     kategori: "bostad",
