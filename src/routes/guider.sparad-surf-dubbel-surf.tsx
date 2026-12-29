@@ -235,9 +235,9 @@ function Page() {
       <H3>Andra kampanjer med extra surf</H3>
       <P>
         Vimla anger dubbel surf i 24 månader för nya kunder. Fello ger 100 GB extra surf i 12
-        månader till nya kunder. Hallon ger under sin Jul-deal en extra surfpott på 100 GB i stället
-        för dubbel surf. Läs alltid kampanjvillkoren hos operatören. Vad som händer med priset
-        efteråt beskrivs i guiden om{" "}
+        månader till nya kunder. Hallon ger nya kunder en extra surfpott på 100 GB i stället för
+        dubbel surf. Läs alltid kampanjvillkoren hos operatören. Vad som händer med priset efteråt
+        beskrivs i guiden om{" "}
         <A href="/guider/kampanjpris-efter-kampanjen">kampanjpris efter kampanjen</A>.
       </P>
 

@@ -361,8 +361,8 @@
  },
  "comviq|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": null,
-  "kampanjManader": null,
+  "kampanjpris": 179,
+  "kampanjManader": 6,
   "startavgift": null,
   "kalla": "https://www.comviq.se/mobilabonnemang/utan-bindning",
   "operator": "comviq",
@@ -641,7 +641,7 @@
  },
  "hallon|50 GB|privat": {
   "pris": 309,
-  "kampanjpris": 49,
+  "kampanjpris": 39,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang",
@@ -651,7 +651,7 @@
  },
  "hallon|100 GB|privat": {
   "pris": 359,
-  "kampanjpris": 59,
+  "kampanjpris": 49,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang",
@@ -691,7 +691,7 @@
  },
  "hallon|Student 100 GB|privat": {
   "pris": 309,
-  "kampanjpris": 49,
+  "kampanjpris": 39,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
@@ -701,7 +701,7 @@
  },
  "hallon|Student 200 GB|privat": {
   "pris": 359,
-  "kampanjpris": 59,
+  "kampanjpris": 49,
   "kampanjManader": 4,
   "startavgift": null,
   "kalla": "https://www.hallon.se/mobilabonnemang/studentabonnemang",
