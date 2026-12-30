@@ -49,7 +49,7 @@ const FAQ = [
   {
     q: "Hur länge får mobilen vara utan täckning vid en nummerflytt?",
     a: "Högst en arbetsdag. Den nya operatören ska också koppla in tjänsten senast inom en arbetsdag från den dag ni kommit överens om.",
-    kalla: "12 kap. 19–20 §§ lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 19–20 §§ lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Kan jag flytta numret om jag har bindningstid eller obetalda fakturor?",
@@ -59,7 +59,7 @@ const FAQ = [
   {
     q: "Kan jag ta med numret efter att abonnemanget har sagts upp?",
     a: "Ja, under en begränsad tid. Rätten att behålla numret gäller minst en månad efter att avtalet upphört. Vänta inte längre än så.",
-    kalla: "12 kap. 19 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 19 § lagen (2022:482) om elektronisk kommunikation",
   },
 ];
 
@@ -163,18 +163,18 @@ function Page() {
           [
             "Rätt att behålla numret",
             "Du har rätt att behålla numret när du byter operatör",
-            "12 kap. 19 § LEK",
+            "7 kap. 19 § LEK",
           ],
           [
             "Efter uppsägning",
             "Rätten gäller minst en månad efter att avtalet upphört",
-            "12 kap. 19 § LEK",
+            "7 kap. 19 § LEK",
           ],
-          ["Avbrott", "Högst en arbetsdag under överflyttningen", "12 kap. 20 § LEK"],
+          ["Avbrott", "Högst en arbetsdag under överflyttningen", "7 kap. 20 § LEK"],
           [
             "Inkoppling",
             "Så snart som möjligt och senast inom en arbetsdag från avtalad dag",
-            "12 kap. 20 § LEK",
+            "7 kap. 20 § LEK",
           ],
           ["Bindningstid och skulder", "Får inte hindra nummerflytten", "PTSFS 2022:4, 4 §"],
           ["Kostnad hos gamla operatören", "Numret lämnas ifrån sig kostnadsfritt", "PTSFS 2022:4"],
@@ -191,7 +191,7 @@ function Page() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 19–20 §§, och{" "}
+        , 7 kap. 19–20 §§, och{" "}
         <a href={PTSFS_PORTERING} target="_blank" rel="noopener nofollow">
           PTSFS 2022:4 om nummerportabilitet
         </a>

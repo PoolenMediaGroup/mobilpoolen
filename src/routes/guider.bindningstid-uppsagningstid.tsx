@@ -37,17 +37,17 @@ const FAQ = [
   {
     q: "Hur lång bindningstid får ett mobilabonnemang ha?",
     a: "Högst 24 månader. Det gäller konsumenter, och även mikroföretag, småföretag och ideella organisationer om de inte uttryckligen har avstått från regeln.",
-    kalla: "12 kap. 8 och 10 §§ lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 8 och 10 §§ lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Hur lång uppsägningstid får ett mobilabonnemang ha?",
     a: "Som konsument får du ha högst en månads uppsägningstid. Har du bindningstid ska det räcka att du säger upp en månad före bindningstidens slut för att avtalet ska upphöra då.",
-    kalla: "12 kap. 13 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 13 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Vad händer när bindningstiden går ut?",
     a: "Abonnemanget fortsätter oftast att löpa tills vidare. Förlängs ett avtal med bindningstid automatiskt har du rätt att säga upp det när som helst efter förlängningen, med högst en månads uppsägningstid.",
-    kalla: "12 kap. 14 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 14 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Kan jag byta operatör fast jag har bindningstid kvar?",
@@ -139,33 +139,33 @@ function Page() {
 
       <H2 id="lagen">Vad säger lagen om bindningstid och uppsägningstid?</H2>
       <P>
-        Reglerna står i 12 kapitlet i lagen om elektronisk kommunikation (LEK). De gäller alla
+        Reglerna står i 7 kapitlet i lagen om elektronisk kommunikation (LEK). De gäller alla
         operatörer, oavsett vad som står i deras egna villkor.
       </P>
       <GuideTable
         head={["Regel", "Vad som gäller", "Lagrum"]}
         rows={[
-          ["Längsta bindningstid", "24 månader", "12 kap. 8 §"],
+          ["Längsta bindningstid", "24 månader", "7 kap. 8 §"],
           [
             "Företag och föreningar",
             "Samma tak för mikro- och småföretag och ideella organisationer, om de inte avstått",
-            "12 kap. 10 §",
+            "7 kap. 10 §",
           ],
-          ["Längsta uppsägningstid", "1 månad för konsumenter", "12 kap. 13 §"],
+          ["Längsta uppsägningstid", "1 månad för konsumenter", "7 kap. 13 §"],
           [
             "Uppsägning vid bindningstid",
             "Räcker att säga upp en månad före bindningstidens slut",
-            "12 kap. 13 §",
+            "7 kap. 13 §",
           ],
           [
             "Automatisk förlängning",
             "Efter förlängningen får du säga upp när som helst med högst en månads uppsägningstid",
-            "12 kap. 14 §",
+            "7 kap. 14 §",
           ],
           [
             "Avtalssammanfattning",
             "Avtalet gäller först när du fått en kort sammanfattning och bekräftat",
-            "12 kap. 1 §",
+            "7 kap. 1 §",
           ],
         ]}
       />
@@ -174,7 +174,7 @@ function Page() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 1, 8, 10, 13 och 14 §§.
+        , 7 kap. 1, 8, 10, 13 och 14 §§.
       </p>
       <P>
         Bindningstiden och uppsägningstiden är två olika saker. Bindningstiden är den period du
@@ -217,7 +217,7 @@ function Page() {
           <strong>Du har en subventionerad telefon.</strong> Har du rätt att säga upp avtalet i
           förtid får operatören bara begära kompensation för utrustning du behåller. Den får högst
           vara det lägsta av telefonens tidsproportionella restvärde och summan av de avgifter som
-          återstår (12 kap. 16 § LEK).
+          återstår (7 kap. 16 § LEK).
         </li>
       </UL>
       <P>

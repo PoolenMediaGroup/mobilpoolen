@@ -314,6 +314,20 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "hanglas-tangentbord": {
+    alt: "Ett tecknat hänglås framför ett suddigt datortangentbord i blått ljus",
+    kategori: "ovrigt",
+    taggar: ["säkerhet", "personuppgifter", "integritet", "dataskydd"],
+    fotograf: "geralt",
+    kalla: "Pixabay 2688920",
+  },
+  "roda-hus-sno": {
+    alt: "Rött trähus i ett snötäckt landskap med skog i bakgrunden",
+    kategori: "bostad",
+    taggar: ["hus", "vinter", "bredband hemma", "landsbygd"],
+    fotograf: "MattiasStyrman",
+    kalla: "Pixabay 3886351",
+  },
   "mobil-sprucken-skarm": {
     alt: "Mobiltelefon med sprucken skärm mot vit bakgrund",
     kategori: "ovrigt",
@@ -383,6 +397,13 @@ export const BILDER = {
     taggar: ["priser", "jämförelse", "prisindex", "mynt"],
     fotograf: "MamaClown",
     kalla: "Pixabay 2862708",
+  },
+  "sandartorn-vinter": {
+    alt: "Vitt sändartorn bakom snötäckta granar på ett fjäll under blå himmel",
+    kategori: "ovrigt",
+    taggar: ["mast", "vinter", "täckning", "myndighet"],
+    fotograf: "katerinavulcova",
+    kalla: "Pixabay 7015372",
   },
   "varningssiren-mast": {
     alt: "Varningssiren med tre högtalare på en hög mast bland kala träd mot blå himmel",

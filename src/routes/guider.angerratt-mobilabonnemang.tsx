@@ -130,7 +130,7 @@ function Page() {
       <P>
         Innan avtalet ingås ska operatören också ge dig en kort och lättläst sammanfattning av
         avtalet. Avtalet gäller först när du har fått sammanfattningen och bekräftat att du vill
-        ingå det (12 kap. 1 § lagen om elektronisk kommunikation). Läs den. Där står bindningstid,
+        ingå det (7 kap. 1 § lagen om elektronisk kommunikation). Läs den. Där står bindningstid,
         pris efter kampanjen och uppsägningstid.
       </P>
 

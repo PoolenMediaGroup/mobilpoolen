@@ -50,7 +50,7 @@ const FAQ = [
   {
     q: "Ska jag acceptera ett nytt erbjudande med bindningstid?",
     a: "Bara om du har räknat på hela bindningstiden och jämfört med abonnemang utan bindning. En ny bindningstid gör att du inte kan byta utan att betala resten, om inte operatören ändrar villkoren till din nackdel.",
-    kalla: "12 kap. 8 och 12 §§ lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 8 och 12 §§ lagen (2022:482) om elektronisk kommunikation",
   },
 ];
 

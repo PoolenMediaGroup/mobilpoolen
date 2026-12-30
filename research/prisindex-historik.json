@@ -157,7 +157,7 @@
   },
   {
     "manad": "2026-12",
-    "kontrollerad": "2026-12-15",
+    "kontrollerad": "2026-12-29",
     "perNiva": [
       {
         "niva": "1 GB",
@@ -172,7 +172,7 @@
         "niva": "5 GB",
         "regel": "5–15 GB",
         "antal": 23,
-        "min": 76,
+        "min": 59,
         "med": 145,
         "max": 299,
         "kampanjAndel": 60.9
@@ -190,7 +190,7 @@
         "niva": "20 GB",
         "regel": "20–60 GB",
         "antal": 23,
-        "min": 139,
+        "min": 109,
         "med": 223,
         "max": 399,
         "kampanjAndel": 47.8
@@ -199,7 +199,7 @@
         "niva": "50 GB",
         "regel": "50–150 GB",
         "antal": 11,
-        "min": 222,
+        "min": 179,
         "med": 290,
         "max": 399,
         "kampanjAndel": 63.6
@@ -208,7 +208,7 @@
         "niva": "100 GB",
         "regel": "100–300 GB",
         "antal": 9,
-        "min": 224,
+        "min": 179,
         "med": 290,
         "max": 398,
         "kampanjAndel": 66.7
@@ -227,8 +227,8 @@
       "antal": 89,
       "operatorer": 15,
       "kampanjAndel": 59.6,
-      "snittHojning": 6.5,
-      "medianHojningKr": 140,
+      "snittHojning": 6.4,
+      "medianHojningKr": 130,
       "utanBindningAndel": 65.2,
       "medianPerGb": 13.8
     }

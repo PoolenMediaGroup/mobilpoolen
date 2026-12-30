@@ -263,7 +263,7 @@ function Sida() {
           : OBUNDEN_VINNER === 0
             ? "På alla tre nivåerna är ett bundet abonnemang billigast över två år. Räkna ändå på vad det kostar om du vill byta innan bindningstiden gått ut."
             : `På ${OBUNDEN_VINNER} av ${BINDNINGSRADER.length} nivåer är det billigaste abonnemanget utan bindningstid också billigast över två år. Där bindning lönar sig gäller det bara om du stannar hela perioden.`}{" "}
-        Bindningstiden får vara högst 24 månader för en konsument enligt 12 kap. 8 § lagen om
+        Bindningstiden får vara högst 24 månader för en konsument enligt 7 kap. 8 § lagen om
         elektronisk kommunikation.
       </p>
 

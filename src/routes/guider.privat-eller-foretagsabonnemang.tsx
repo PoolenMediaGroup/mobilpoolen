@@ -42,7 +42,7 @@ const FAQ = [
   {
     q: "Gäller konsumentskyddet för företag?",
     a: "Delvis. Gränsen på 24 månaders bindningstid och rätten till en avtalssammanfattning gäller även mikroföretag och små företag, om de inte uttryckligen avstår. Regeln om högst en månads uppsägningstid gäller däremot bara konsumenter.",
-    kalla: "Lagen (2022:482) om elektronisk kommunikation, 12 kap.",
+    kalla: "Lagen (2022:482) om elektronisk kommunikation, 7 kap.",
   },
   {
     q: "Är företagsabonnemang billigare än privata?",
@@ -127,8 +127,7 @@ function Page() {
         ]}
       />
       <p className={KALLRAD}>
-        Källa: lagen (2022:482) om elektronisk kommunikation, 12 kap., och operatörernas
-        webbplatser.
+        Källa: lagen (2022:482) om elektronisk kommunikation, 7 kap., och operatörernas webbplatser.
       </p>
 
       <H2 id="moms">Moms och pris: jämför samma sak</H2>
@@ -184,7 +183,7 @@ function Page() {
         </li>
       </UL>
       <p className={KALLRAD}>
-        Källa: lagen (2022:482) om elektronisk kommunikation, 12 kap. 8–16 §§.
+        Källa: lagen (2022:482) om elektronisk kommunikation, 7 kap. 8–16 §§.
       </p>
 
       <H2 id="tjanster">Tjänster som bara finns för företag</H2>

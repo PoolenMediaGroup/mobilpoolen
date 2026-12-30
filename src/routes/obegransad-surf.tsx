@@ -67,7 +67,7 @@ const FAQ = [
   },
   {
     q: "Hur mycket kan jag surfa i EU med obegränsad surf?",
-    a: "Det beror på operatören. EU-reglerna tillåter en gräns som är minst två gånger månadspriset exklusive moms delat med grossisttaket per GB. Taket var 1,30 euro per GB 2025 och blir 1,00 euro från 2027. Operatörens EU-surf står vid varje abonnemang i jämförelsen.",
+    a: "Det beror på operatören. EU-reglerna tillåter en gräns som är minst två gånger månadspriset exklusive moms delat med grossisttaket per GB. Taket är 1,10 euro per GB under 2026 och 1,00 euro från den 1 januari 2027. Operatörens EU-surf står vid varje abonnemang i jämförelsen.",
     kalla: "Your Europe, roaming i EU",
   },
   {
@@ -217,8 +217,8 @@ function Sida() {
         Inom EU, Island, Liechtenstein och Norge gäller Roam like at home till 2032. Du surfar till
         samma pris som hemma, men på obegränsade och stora abonnemang får operatören sätta en gräns
         för rimlig användning. Gränsen ska vara minst två gånger månadspriset exklusive moms delat
-        med grossisttaket per GB. Taket var 1,30 euro per GB 2025 och sjunker till 1,00 euro från
-        2027.
+        med grossisttaket per GB. Taket är 1,10 euro per GB under 2026 och sjunker till 1,00 euro
+        den 1 januari 2027.
       </p>
       <p>
         Därför har obegränsade abonnemang oftast en fast mängd EU-surf. Hur mycket står vid varje

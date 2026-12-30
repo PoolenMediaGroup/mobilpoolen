@@ -48,7 +48,7 @@ const FAQ = [
   {
     q: "Lönar det sig att byta operatör varje år?",
     a: "Ofta, om du har abonnemang utan bindningstid. Många kampanjer gäller bara nya kunder i några månader. Numret följer med, den nya operatören sköter flytten och avbrottet får vara högst en arbetsdag.",
-    kalla: "12 kap. 20 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 20 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Kostar det extra att använda mobilen i EU?",

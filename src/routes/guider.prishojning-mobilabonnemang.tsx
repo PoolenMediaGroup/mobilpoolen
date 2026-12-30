@@ -39,12 +39,12 @@ const FAQ = [
   {
     q: "Får operatören höja priset under bindningstiden?",
     a: "Operatören kan ändra villkoren, men måste ge dig besked minst en månad innan. Är ändringen inte enbart till din fördel får du säga upp avtalet utan extra kostnad inom tre månader från beskedet, även om du har bindningstid kvar.",
-    kalla: "12 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Hur lång tid har jag på mig att säga upp efter en prishöjning?",
     a: "Tre månader från det att du fick beskedet. Säger du upp inom den tiden ska det ske utan extra kostnad.",
-    kalla: "12 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Räknas det som prishöjning när kampanjpriset tar slut?",
@@ -61,7 +61,7 @@ const MALL = `Hej,
 
 Jag har fått ert besked om ändrade villkor för mitt abonnemang med nummer [ditt nummer], daterat [datum].
 
-Ändringen är inte enbart till min fördel. Jag säger därför upp avtalet med stöd av 12 kap. 12 § lagen om elektronisk kommunikation, utan extra kostnad för återstående bindningstid.
+Ändringen är inte enbart till min fördel. Jag säger därför upp avtalet med stöd av 7 kap. 12 § lagen om elektronisk kommunikation, utan extra kostnad för återstående bindningstid.
 
 Bekräfta uppsägningen och vilket datum avtalet upphör.
 
@@ -110,7 +110,7 @@ function Page() {
         Operatören får höja priset på ditt mobilabonnemang, men måste ge dig besked minst en månad
         innan. Är ändringen inte enbart till din fördel får du säga upp avtalet utan extra kostnad
         inom tre månader från beskedet. Det gäller även om du har bindningstid kvar. Reglerna står i
-        12 kap. 12 § lagen om elektronisk kommunikation.
+        7 kap. 12 § lagen om elektronisk kommunikation.
       </P>
 
       <H2 id="far-de">Får operatören höja priset?</H2>
@@ -148,7 +148,7 @@ function Page() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 12 §.
+        , 7 kap. 12 §.
       </p>
       <P>Spara beskedet. Datumet på det avgör när dina tre månader börjar räknas.</P>
 
@@ -174,7 +174,7 @@ function Page() {
       <P>
         Har du köpt en telefon med subvention i abonnemanget får operatören begära kompensation för
         telefonen om du behåller den. Den får högst vara det lägsta av telefonens tidsproportionella
-        restvärde och summan av återstående avgifter (12 kap. 16 § LEK). Läs mer om{" "}
+        restvärde och summan av återstående avgifter (7 kap. 16 § LEK). Läs mer om{" "}
         <A href="/guider/mobil-med-eller-utan-abonnemang">mobil med eller utan abonnemang</A>.
       </P>
 

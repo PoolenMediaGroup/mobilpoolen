@@ -104,13 +104,13 @@ export const FAQ_GROUPS = [
       {
         q: "Hur lång bindningstid får ett mobilabonnemang ha?",
         a: "Högst 24 månader för privatpersoner, och samma gräns gäller mikroföretag, småföretag och ideella organisationer om de inte avstår. Uppsägningstiden får vara högst en månad för konsumenter.",
-        kalla: "12 kap. 8 och 13 §§ lagen (2022:482) om elektronisk kommunikation",
+        kalla: "7 kap. 8 och 13 §§ lagen (2022:482) om elektronisk kommunikation",
         href: "/guider/bindningstid-uppsagningstid",
       },
       {
         q: "Får operatören höja priset under avtalstiden?",
         a: "Ja, om avtalet tillåter det, men du ska få besked minst en månad innan ändringen gäller. Du har då rätt att säga upp avtalet utan extra kostnad, även om du har bindningstid kvar, om ändringen inte enbart är till din fördel.",
-        kalla: "12 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
+        kalla: "7 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
         href: "/guider/prishojning-mobilabonnemang",
       },
       {
@@ -142,7 +142,7 @@ export const FAQ_GROUPS = [
       {
         q: "Hur lång tid tar det att flytta numret?",
         a: "Själva bytet får ge högst en arbetsdags avbrott. Hela processen tar oftast några dagar, eftersom du väljer ett datum och väntar på SIM-kortet eller aktiverar ett eSIM.",
-        kalla: "12 kap. 32 § lagen (2022:482) om elektronisk kommunikation",
+        kalla: "7 kap. 32 § lagen (2022:482) om elektronisk kommunikation",
       },
       {
         q: "Kostar det något att flytta numret?",

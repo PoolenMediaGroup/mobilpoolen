@@ -48,10 +48,10 @@ const DUBBEL_HOS = (() => {
 
 const namn = (a: Abonnemang) => `${operator(a.operator)?.namn ?? a.operator} ${a.namn}`;
 
-/** Hallon: dubbel surf så länge man inte byter prisplan. Comviq: i 12 månader enligt Comviq (14 december 2026). */
+/** Hallon: dubbel surf så länge man inte byter prisplan. Comviq: för alltid enligt Comviq (23 december 2026). */
 function hurLange(a: Abonnemang): string {
   if (a.operator === "hallon") return "Tills du byter prisplan";
-  if (a.operator === "comviq") return "12 månader enligt Comviq";
+  if (a.operator === "comviq") return "Utan tidsgräns enligt Comviq";
   return "Framgår inte";
 }
 
@@ -195,8 +195,8 @@ function Page() {
       </P>
       <UL>
         <li>
-          <strong>Hur länge kampanjen gäller.</strong> Hos Comviq gäller dubbel surf i 12 månader.
-          När Hallon har dubbel surf gäller den så länge du inte byter prisplan.
+          <strong>Hur länge kampanjen gäller.</strong> Hos Comviq gäller dubbel surf för alltid
+          enligt Comviq. När Hallon har dubbel surf gäller den så länge du inte byter prisplan.
         </li>
         <li>
           <strong>Om den kräver bindningstid.</strong> Comviqs kampanj kräver 12 månaders
@@ -235,9 +235,9 @@ function Page() {
       <H3>Andra kampanjer med extra surf</H3>
       <P>
         Vimla anger dubbel surf i 24 månader för nya kunder. Fello ger 100 GB extra surf i 12
-        månader till nya kunder. Hallon ger under sin Jul-deal en extra surfpott på 100 GB i stället
-        för dubbel surf. Läs alltid kampanjvillkoren hos operatören. Vad som händer med priset
-        efteråt beskrivs i guiden om{" "}
+        månader till nya kunder. Hallon ger nya kunder en extra surfpott på 100 GB i stället för
+        dubbel surf. Läs alltid kampanjvillkoren hos operatören. Vad som händer med priset efteråt
+        beskrivs i guiden om{" "}
         <A href="/guider/kampanjpris-efter-kampanjen">kampanjpris efter kampanjen</A>.
       </P>
 

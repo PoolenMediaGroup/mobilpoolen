@@ -54,7 +54,7 @@ const FAQ = [
   {
     q: "Gäller 24 månaders maxgräns för bindningstid även företag?",
     a: "Ja, för mikroföretag och andra små företag, om de inte uttryckligen har gått med på något annat. Ett större företag, eller ett litet som uttryckligen avstår, kan alltså få längre bindningstid, till exempel 36 månader.",
-    kalla: "12 kap. 8 och 10 §§ lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 8 och 10 §§ lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Måste de anställda förmånsbeskattas för jobbmobilen?",
@@ -241,7 +241,7 @@ function Sida() {
 
       <h2>Bindningstid för företag</h2>
       <p>
-        Högst 24 månaders bindningstid gäller inte bara konsumenter. Enligt 12 kap. 8 och 10 §§ i
+        Högst 24 månaders bindningstid gäller inte bara konsumenter. Enligt 7 kap. 8 och 10 §§ i
         lagen om elektronisk kommunikation gäller samma gräns för mikroföretag, andra små företag
         och ideella organisationer, om de inte uttryckligen har gått med på avsteg. Ett mikroföretag
         har färre än 10 sysselsatta och högst 2 miljoner euro i omsättning eller balansomslutning.

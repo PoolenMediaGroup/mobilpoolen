@@ -46,13 +46,12 @@ const FAQ = [
   {
     q: "Måste jag ha bindningstid om jag köper telefon på delbetalning hos operatören?",
     a: "Hos flera operatörer, ja. Comviq skriver att 24 månaders bindningstid gäller med telefon på avbetalning, och hos Telia köps telefonen med ett abonnemang på 24 månader. Bindningstiden får aldrig vara längre än 24 månader.",
-    kalla:
-      "operatörernas webbplatser och 12 kap. 8 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "operatörernas webbplatser och 7 kap. 8 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Får operatören låsa telefonen till sitt nät?",
     a: "När bindningstiden för ett abonnemang med subventionerad telefon har gått ut ska operatören på begäran ta bort operatörslåset, kostnadsfritt och utan dröjsmål.",
-    kalla: "12 kap. 15 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 15 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "Kan jag flytta numret om jag har en telefon på avbetalning?",
@@ -226,13 +225,13 @@ function Page() {
       <UL>
         <li>
           <strong>Operatörslås.</strong> När bindningstiden har gått ut ska operatören på begäran ta
-          bort operatörslåset kostnadsfritt och utan dröjsmål (12 kap. 15 §).
+          bort operatörslåset kostnadsfritt och utan dröjsmål (7 kap. 15 §).
         </li>
         <li>
           <strong>Kompensation vid förtida uppsägning.</strong> Har du rätt att säga upp i förtid,
           till exempel efter en villkorsändring, får operatören bara begära kompensation för
           subventionerad utrustning du behåller. Den får högst vara det lägsta av telefonens
-          tidsproportionella restvärde och summan av återstående avgifter (12 kap. 16 §).
+          tidsproportionella restvärde och summan av återstående avgifter (7 kap. 16 §).
         </li>
       </UL>
       <p className={KALLRAD}>
@@ -240,7 +239,7 @@ function Page() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 15–16 §§.
+        , 7 kap. 15–16 §§.
       </p>
       <P>
         Vill du byta operatör mitt i perioden kan du flytta numret ändå, men återstående

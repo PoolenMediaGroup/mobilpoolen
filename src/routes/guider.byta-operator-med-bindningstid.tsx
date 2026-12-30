@@ -52,12 +52,12 @@ const FAQ = [
   {
     q: "När slipper jag betala resten av bindningstiden?",
     a: "Om operatören ändrar villkoren, till exempel höjer priset, och ändringen inte enbart är till din fördel. Då får du säga upp utan extra kostnad inom tre månader från beskedet.",
-    kalla: "12 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 12 § lagen (2022:482) om elektronisk kommunikation",
   },
   {
     q: "När ska jag säga upp för att byta när bindningstiden går ut?",
     a: "Du får inte behöva säga upp tidigare än en månad före bindningstidens slut. Beställ hos den nya operatören ungefär en månad innan och välj ett flyttdatum när bindningstiden är slut.",
-    kalla: "12 kap. 13 § lagen (2022:482) om elektronisk kommunikation",
+    kalla: "7 kap. 13 § lagen (2022:482) om elektronisk kommunikation",
   },
 ];
 
@@ -163,7 +163,7 @@ function Page() {
         <li>
           <strong>Resten av telefonen</strong>, om du har köpt en telefon på delbetalning med
           abonnemanget. Har du rätt att säga upp i förtid får operatören högst ta ut det lägsta av
-          telefonens tidsproportionella restvärde och summan av återstående avgifter (12 kap. 16 §
+          telefonens tidsproportionella restvärde och summan av återstående avgifter (7 kap. 16 §
           LEK).
         </li>
       </UL>
@@ -241,7 +241,7 @@ function Page() {
         <a href={KALLOR.lek.url} target="_blank" rel="noopener nofollow">
           {KALLOR.lek.namn}
         </a>
-        , 12 kap. 12 §.
+        , 7 kap. 12 §.
       </p>
       <P>
         Mer om hur det fungerar i guiden om{" "}
@@ -257,7 +257,7 @@ function Page() {
         </li>
         <li>
           <strong>Sätt en påminnelse en månad innan.</strong> Du får inte behöva säga upp tidigare
-          än en månad före bindningstidens slut (12 kap. 13 § LEK).
+          än en månad före bindningstidens slut (7 kap. 13 § LEK).
         </li>
         <li>
           <strong>Välj nytt abonnemang</strong> och jämför på snittpris första året.
@@ -271,7 +271,7 @@ function Page() {
       <P>
         Gör du ingenting fortsätter abonnemanget oftast efter bindningstiden. Förlängs ett avtal med
         bindningstid automatiskt får du säga upp det när som helst efter förlängningen, med högst en
-        månads uppsägningstid (12 kap. 14 § LEK). Vill du slippa frågan nästa gång, välj ett
+        månads uppsägningstid (7 kap. 14 § LEK). Vill du slippa frågan nästa gång, välj ett
         abonnemang <A href="/utan-bindningstid">utan bindningstid</A>. Reglerna i sin helhet står i{" "}
         <A href="/guider/bindningstid-uppsagningstid">bindningstid och uppsägningstid</A>.
       </P>

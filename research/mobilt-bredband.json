@@ -1,5 +1,5 @@
 {
-  "kontrollerad": "2026-12-15",
+  "kontrollerad": "2026-12-29",
   "erbjudanden": [
     {
       "operator": "telia",
@@ -17,7 +17,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.telia.se/bredband/bredband-via-5g/hemma",
-      "notis": "Obegränsad surf i Sverige, adressbunden fast router. Routern köps till separat, pris framgår inte på sidan [KONTROLLERA]. 30 dagars nöjdhetsgaranti. Pappersfaktura 59 kr."
+      "notis": "Obegränsad surf i Sverige, adressbunden fast router. Routern köps till separat, pris framgår inte på sidan [KONTROLLERA]. 30 dagars nöjdhetsgaranti. Telia höjer priset med 50 kr/mån från den 1 februari 2027 (telia.se, 16 dec 2026). Pappersfaktura 59 kr."
     },
     {
       "operator": "telia",
@@ -188,16 +188,16 @@
       "gb": null,
       "hastighet": "upp till 1000 Mbit/s",
       "pris": 449,
-      "kampanjpris": 209,
+      "kampanjpris": 249,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
       "startavgift": null,
-      "routerkostnad": "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+      "routerkostnad": "lånas utan kostnad med 24 mån bindning, Huawei 5G CPE C7",
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, Tele2:s nät. Routern till nedsatt pris vid 24 mån bindning. 209 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, Tele2:s nät. 249 kr/mån i 24 mån med 24 mån bindning (comviq.se, 17 dec 2026), slutdatum framgår inte. Lån av 5G-router ingår i priset."
     },
     {
       "operator": "comviq",
@@ -211,11 +211,11 @@
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
-      "routerkostnad": "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+      "routerkostnad": "1 440 kr (ord. 4 290 kr), Huawei 5G CPE C7",
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige. Routerpris utan bindning framgår av sidans data men inte av texten [KONTROLLERA]."
+      "notis": "Obegränsad surf i Sverige."
     },
     {
       "operator": "comviq",
@@ -224,16 +224,16 @@
       "gb": null,
       "hastighet": "upp till 100 Mbit/s",
       "pris": 399,
-      "kampanjpris": 189,
+      "kampanjpris": 229,
       "kampanjManader": 24,
       "bindning": 24,
       "uppsagning": null,
       "startavgift": null,
-      "routerkostnad": "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+      "routerkostnad": "lånas utan kostnad med 24 mån bindning, Huawei 5G CPE C7",
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
-      "notis": "Obegränsad surf i Sverige, Tele2:s nät. 189 kr/mån i 24 mån med 24 mån bindning (comviq.se, 1 dec 2026), slutdatum framgår inte."
+      "notis": "Obegränsad surf i Sverige, Tele2:s nät. 229 kr/mån i 24 mån med 24 mån bindning (comviq.se, 17 dec 2026), slutdatum framgår inte. Lån av 5G-router ingår i priset."
     },
     {
       "operator": "comviq",
@@ -247,7 +247,7 @@
       "bindning": 0,
       "uppsagning": null,
       "startavgift": null,
-      "routerkostnad": "1 440 kr (ord. 4 290 kr) eller 60 kr/mån i 24 mån (40 kr/mån i 36 mån), Huawei 5G CPE C7",
+      "routerkostnad": "1 440 kr (ord. 4 290 kr), Huawei 5G CPE C7",
       "femg": true,
       "krav": false,
       "kalla": "https://www.comviq.se/bredband/mobilt-bredband",
@@ -413,7 +413,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Jul-deal: 149 kr/mån i 4 mån, därefter 399 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Gäller nyteckning. Router ingår inte. Sidan säger ingen uppsägningstid, sidans strukturerade data säger 30 dagar [KONTROLLERA]. Endast Sverige, Tres nät."
+      "notis": "Kampanj: 149 kr/mån i 4 mån, därefter 399 kr/mån, slutdatum framgår inte (hallon.se, 29 dec 2026). Gäller nyteckning. Router ingår inte. Sidan säger ingen uppsägningstid, sidans strukturerade data säger 30 dagar [KONTROLLERA]. Endast Sverige, Tres nät."
     },
     {
       "operator": "hallon",
@@ -431,7 +431,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Jul-deal: 119 kr/mån i 4 mån, därefter 299 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas."
+      "notis": "Kampanj: 119 kr/mån i 4 mån, därefter 299 kr/mån, slutdatum framgår inte (hallon.se, 29 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut, extra surf kan köpas."
     },
     {
       "operator": "hallon",
@@ -449,7 +449,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Jul-deal: 99 kr/mån i 4 mån, därefter 249 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut."
+      "notis": "Kampanj: 99 kr/mån i 4 mån, därefter 249 kr/mån, slutdatum framgår inte (hallon.se, 29 dec 2026). Oanvänd surf sparas upp till 200 GB. Surfen spärras när den är slut."
     },
     {
       "operator": "hallon",
@@ -467,7 +467,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Jul-deal: 59 kr/mån i 4 mån, därefter 149 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
+      "notis": "Kampanj: 59 kr/mån i 4 mån, därefter 149 kr/mån, slutdatum framgår inte (hallon.se, 29 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
     },
     {
       "operator": "hallon",
@@ -485,7 +485,7 @@
       "femg": true,
       "krav": false,
       "kalla": "https://www.hallon.se/bredband",
-      "notis": "Jul-deal: 39 kr/mån i 4 mån, därefter 89 kr/mån, slutdatum framgår inte (hallon.se, 4 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
+      "notis": "Kampanj: 39 kr/mån i 4 mån, därefter 89 kr/mån, slutdatum framgår inte (hallon.se, 29 dec 2026). Oanvänd surf sparas. Surfen spärras när den är slut."
     },
     {
       "operator": "fello",

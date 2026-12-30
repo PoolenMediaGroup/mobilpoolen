@@ -195,6 +195,217 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     ],
   },
   {
+    slug: "tele2-sanktionsavgift-skyddade-personuppgifter",
+    titel: "Domstol: Tele2 ska betala 8,1 miljoner för röjda skyddade personuppgifter",
+    seoTitel: "Tele2 ska betala 8,1 miljoner, säger domstol",
+    ingress:
+      "Förvaltningsrätten fastställer PTS avgift på 8,1 miljoner kr. Tele2 lämnade ut uppgifter om 1 348 kunder med skyddad folkbokföring, de flesta hos Comviq.",
+    avsandare: "Förvaltningsrätten",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "hanglas-tangentbord",
+    nyckeltal: {
+      varde: "8,1 mkr",
+      text: "i sanktionsavgift för Tele2, fastställd av förvaltningsrätten",
+    },
+    handelseIso: "2026-12-22",
+    publiceradIso: "2026-12-26",
+    uppdateradIso: "2026-12-26",
+    innehall: [
+      {
+        typ: "p",
+        text: "Förvaltningsrätten i Stockholm har den 22 december 2026 fastställt den sanktionsavgift på 8,1 miljoner kronor som PTS beslutade om i december 2025, enligt Dagens Juridik. Tele2 Sverige AB hade överklagat. Domstolen anser att avgiften är proportionerlig med hänsyn till hur allvarlig incidenten var.",
+      },
+      { typ: "h2", text: "Det här hände enligt PTS" },
+      {
+        typ: "ul",
+        punkter: [
+          "Tele2 lämnade ut namn, mobilnummer och en postadress för 1 348 kunder med skyddad folkbokföring till tre företag som driver nummerupplysning. För 38 av dem var det den tidigare folkbokföringsadressen. En del av uppgifterna gick att söka fram på företagens webbplatser.",
+          "1 229 av kunderna hade Comviq och 119 hade Tele2. Beslutet gäller Tele2 Sverige AB, som också säljer Comviq.",
+          "Orsaken var ett fel i programvaran när kunduppgifterna flyttades till ett nytt kundsystem. Utlämningen började som tidigast i maj 2024 och pågick tills Tele2 upptäckte felet i februari 2025.",
+          "Tele2 skickade sms till de berörda kunderna den 8 februari 2025. Enligt PTS saknade beskedet uppgift om när incidenten skett och vilka följder den troligen fick.",
+          "PTS beslutade den 2 december 2025 att Tele2 brustit mot PTS säkerhetsföreskrifter och EU:s regler om hur kunderna ska underrättas, bland annat genom brister i riskanalysen och i skyddet av uppgifterna.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Domen ändrar inte priser eller villkor hos [Comviq](/operatorer/comviq) eller [Tele2](/operatorer/tele2). De 1 348 kunder som berördes fick ett sms från Tele2 i februari 2025. Från den 1 januari 2027 ligger PTS tillsyn över operatörerna hos [Digitaliseringsmyndigheten](/nyheter/pts-blir-digitaliseringsmyndigheten-2027), som PTS och Digg slås ihop till.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Dagens Juridik",
+        titel: "Mångmiljonsanktion för teleoperatören, delade skyddade personuppgifter",
+        url: "https://www.dagensjuridik.se/nyheter/miljonsanktion-for-teleoperatoren-delade-skyddade-personuppgifter/",
+        datum: "22 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Beslut om sanktionsavgift, Tele2 Sverige AB (dnr 25-5000)",
+        url: "https://pts.se/contentassets/40503d5045344412ae1469fa88e36420/beslut-om-sanktionsavgift-dnr-25-5000_.pdf",
+        datum: "2 december 2025",
+      },
+    ],
+    relaterat: [
+      { href: "/operatorer/comviq", label: "Comviq: priser och villkor" },
+      { href: "/operatorer/tele2", label: "Tele2: priser och villkor" },
+      {
+        href: "/nyheter/pts-blir-digitaliseringsmyndigheten-2027",
+        label: "PTS blir Digitaliseringsmyndigheten",
+      },
+    ],
+  },
+  {
+    slug: "telia-hojer-bredband-via-5g-februari-2027",
+    titel: "Telia höjer priset på Bredband via 5G med 50 kronor i månaden",
+    seoTitel: "Telia höjer Bredband via 5G 1 februari",
+    ingress:
+      "Den 1 februari 2027 höjer Telia priset på Bredband via 5G med 50 kr/mån. Ordinarie pris är nu 399 kr/mån. Telias mobila bredband med SIM-kort nämns inte.",
+    avsandare: "Telia",
+    kategori: "Priser och villkor",
+    typ: "nyhet",
+    bild: "roda-hus-sno",
+    nyckeltal: { varde: "+50 kr/mån", text: "på Telias Bredband via 5G från den 1 februari 2027" },
+    handelseIso: "2026-12-16",
+    publiceradIso: "2026-12-17",
+    uppdateradIso: "2026-12-17",
+    innehall: [
+      {
+        typ: "p",
+        text: "Bredband via 5G är Telias bredband för hemmet som går över mobilnätet, med en fast router i bostaden. Tjänsten hette tidigare Mobilt bredband Hemma. Höjningen står i en mening på Telias sidor för Bredband via 5G och mobilt bredband. Vi såg den första gången i vår priskontroll den 16 december 2026, och den står kvar den 17 december.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Priset på Bredband via 5G höjs med 50 kr/mån från och med den 1 februari 2027.",
+          "Ordinarie pris är i dag 399 kr/mån. Med 50 kronor till blir det 449 kr/mån.",
+          "Just nu har Telia ett julerbjudande från 249 kr/mån i 24 månader, med 24 månaders bindningstid.",
+        ],
+      },
+      { typ: "h2", text: "Det här framgår inte" },
+      {
+        typ: "p",
+        text: "Telia skriver inte om höjningen även gäller dig som har tjänsten i dag, om julpriset 249 kr/mån påverkas eller om paketen med tv blir dyrare. På Telias sida för mobilt bredband står höjningen bara vid Bredband via 5G. Vid abonnemangen med SIM-kort, till exempel 40 GB för 239 kr/mån, finns ingen uppgift om höjt pris.",
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Har du redan Bredband via 5G ska Telia ge dig besked minst en månad innan ett högre pris börjar gälla för ditt avtal. Beskedet ska komma på ett sätt som går att spara, till exempel i ett mejl. Från beskedet har du tre månader på dig att säga upp avtalet utan extra kostnad, även om du har bindningstid kvar. Det följer av lagen om elektronisk kommunikation, och [guiden om prishöjning](/guider/prishojning-mobilabonnemang) visar hur du gör.",
+      },
+      {
+        typ: "p",
+        text: "Tänker du teckna julerbjudandet: fråga Telia om 249 kr/mån gäller alla 24 månader, även efter den 1 februari, och be om svaret skriftligt. På sidan om [mobilt bredband](/mobilt-bredband) kan du jämföra med vad andra operatörer tar för bredband över mobilnätet.",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Telia",
+        titel: "Bredband via 5G",
+        url: "https://www.telia.se/bredband/bredband-via-5g",
+        datum: "läst 17 december 2026",
+      },
+      {
+        utgivare: "Telia",
+        titel: "Mobilt bredband",
+        url: "https://www.telia.se/bredband/mobilt-bredband",
+        datum: "läst 16 december 2026",
+      },
+      {
+        utgivare: "Riksdagen",
+        titel: "Lagen (2022:482) om elektronisk kommunikation, 7 kap. 12 §",
+        url: "https://data.riksdagen.se/dokument/sfs-2022-482.html",
+        datum: "läst 17 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/mobilt-bredband", label: "Mobilt bredband: priser och villkor" },
+      { href: "/guider/prishojning-mobilabonnemang", label: "Prishöjning och ändrade villkor" },
+      { href: "/operatorer/telia", label: "Telia: priser och villkor" },
+    ],
+  },
+  {
+    slug: "pts-blir-digitaliseringsmyndigheten-2027",
+    titel: "PTS går upp i ny myndighet vid årsskiftet och Bredbandskartan stängs tillfälligt",
+    seoTitel: "PTS blir Digitaliseringsmyndigheten 2027",
+    ingress:
+      "Den 1 januari 2027 går PTS och Digg ihop till Digitaliseringsmyndigheten. Bredbandskartan stängs den 29 december och väntas öppna igen 12 januari.",
+    avsandare: "PTS",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "sandartorn-vinter",
+    nyckeltal: {
+      varde: "29 dec",
+      text: "stängs Bredbandskartan, som beräknas öppna igen den 12 januari",
+    },
+    handelseIso: "2026-12-02",
+    publiceradIso: "2026-12-16",
+    uppdateradIso: "2026-12-16",
+    innehall: [
+      {
+        typ: "p",
+        text: "Post- och telestyrelsen, PTS, har tillsyn över att mobiloperatörerna följer lagen om elektronisk kommunikation. Vid årsskiftet slås PTS ihop med Digg, Myndigheten för digital förvaltning. Den nya myndigheten heter Digitaliseringsmyndigheten och får ett samlat ansvar för post och elektronisk kommunikation. Under bytet stänger PTS flera e-tjänster, bland annat Bredbandskartan.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "Bredbandskartan och flera andra e-tjänster stängs den 29 december 2026 för planerat underhåll. De beräknas vara öppna igen den 12 januari 2027.",
+          "Den nya webbplatsen digitaliseringsmyndigheten.se öppnar den 1 januari 2027. Sidorna på pts.se finns kvar under en övergångsperiod.",
+          "E-postadressen blir dmy@dmy.se från den 1 januari. Till och med den 31 december gäller pts@pts.se.",
+          "Telefonnumret till växeln är detsamma som i dag, 08-678 55 00.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "PTS kartlägger mobiltäckning och bredband varje år och hänvisar till Bredbandskartan för att se uppgifterna på karta. Ska du flytta och vill se vad som finns i området gör du det före den 29 december. Kartläggningen visar inte mobiltäckningen per operatör. Inför ett operatörsbyte är det i stället operatörernas egna täckningskartor du ska titta på, och det är också PTS råd. I guiden om [bästa täckningen](/guider/basta-tackning-sverige) ser du hur näten skiljer sig åt.",
+      },
+      {
+        typ: "p",
+        text: "Är du missnöjd med din operatör vänder du dig först till operatören, precis som i dag. PTS löser inte tvister mellan operatörer och enskilda kunder, utan hänvisar vidare till Telekområdgivarna, Konsumentverket och kommunens konsumentvägledare. Misstänker du att en operatör bryter mot lagen om elektronisk kommunikation kan du höra av dig till PTS, och från årsskiftet till Digitaliseringsmyndigheten. Så går du till väga steg för steg: [klaga på operatören](/guider/klaga-pa-operatoren).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "PTS",
+        titel: "Från PTS till Digitaliseringsmyndigheten, praktisk information",
+        url: "https://pts.se/om-oss/fran-pts-till-digitaliseringsmyndigheten--praktisk-information/",
+        datum: "uppdaterad 30 oktober 2026, läst 16 december 2026",
+      },
+      {
+        utgivare: "Digg",
+        titel: "Snart blir vi Digitaliseringsmyndigheten, så kontaktar du oss efter årsskiftet",
+        url: "https://www.digg.se/om-oss/nyheter/ovriga-nyheter-fran-digg/nyheter/2026-12-02-snart-blir-vi-digitaliseringsmyndigheten---sa-kontaktar-du-oss-efter-arsskiftet",
+        datum: "2 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Bredband och telefoni, kontakt",
+        url: "https://pts.se/kontakt/bredband-och-telefoni/",
+        datum: "läst 16 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "Mobiltäckning",
+        url: "https://pts.se/internet-och-telefoni/mobiltackning/",
+        datum: "uppdaterad 9 januari 2025, läst 16 december 2026",
+      },
+      {
+        utgivare: "PTS",
+        titel: "PTS Mobiltäcknings- och bredbandskartläggning",
+        url: "https://pts.se/internet-och-telefoni/bredband/pts-mobiltacknings--och-bredbandskartlaggning/",
+        datum: "läst 16 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/guider/basta-tackning-sverige", label: "Bästa täckningen i Sverige" },
+      { href: "/guider/klaga-pa-operatoren", label: "Klaga på operatören" },
+      { href: "/nat", label: "Mobilnäten i Sverige" },
+    ],
+  },
+  {
     slug: "minsta-totalkostnad-bindningstid-2027",
     titel: "Från 1 februari 2027 ska alla abonnemang med bindningstid visa minsta totalkostnad",
     seoTitel: "Minsta totalkostnad vid bindningstid 2027",
