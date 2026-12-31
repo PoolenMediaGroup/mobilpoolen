@@ -15,7 +15,7 @@ const TRAIL = [
 /**
  * Priser för extra familjemedlemmar. De står inte som egna abonnemang i datan
  * utan i operatörernas villkor och i notis-fälten (operatorer-data.ts),
- * kontrollerade 2026-10-29 (Telia, Tre och Telenor 2026-12-23). Huvudabonnemangens priser hämtas ur ABONNEMANG.
+ * kontrollerade 2026-10-29 (Telia och Telenor 2026-12-23, Tre 2026-12-31). Huvudabonnemangens priser hämtas ur ABONNEMANG.
  */
 const MEDLEM = {
   comviq: 149, // Comviq Familj: 149 kr/mån per medlem, 20 GB var, ingen bindning
@@ -190,7 +190,7 @@ function Sida() {
       ]}
       ctaRubrik="Räkna på familjens mobilräkning"
       ctaBild="familj-hostpromenad"
-      uppdaterad="2026-12-23"
+      uppdaterad="2026-12-31"
     >
       <h2>Hur fungerar ett familjeabonnemang?</h2>
       <p>
@@ -213,9 +213,10 @@ function Sida() {
         {TRE && (
           <li>
             <strong>Tre:</strong> upp till 9 extra användare för {MEDLEM.treBunden} kr i månaden med
-            24 månaders bindning eller {MEDLEM.treObunden} kr utan. Till och med 30 december kostar
-            en extra användare 129 kr i månaden med 24 månaders bindning (kontrollerat 23 december
-            2026). På {TRE.namn} ({kr(TRE.pris)}) får alla obegränsad surf.
+            24 månaders bindning eller {MEDLEM.treObunden} kr utan. Just nu kostar en extra
+            användare 129 kr i månaden med 24 månaders bindning. Hur länge erbjudandet gäller
+            framgår inte (kontrollerat 31 december 2026). På {TRE.namn} ({kr(TRE.pris)}) får alla
+            obegränsad surf.
             {TRE25 && ` På ${TRE25.namn} delar ni på ${gbText(TRE25.gb)}.`}
           </li>
         )}

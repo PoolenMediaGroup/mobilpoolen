@@ -195,6 +195,66 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     ],
   },
   {
+    slug: "hallon-slipper-visa-kundtjanstens-telefonnummer",
+    titel:
+      "Hallon slipper visa kundtjänstens telefonnummer, men chattboten får inte säga att det inte går att ringa",
+    seoTitel: "Hallon slipper visa kundtjänstens nummer",
+    ingress:
+      "Domstolen gav Hallon rätt mot KO: numret räcker i förköpsinformationen. Men chattboten får inte säga att det inte går att ringa, vid vite 500 000 kr.",
+    avsandare: "Konsumentverket",
+    kategori: "Regler och konsument",
+    typ: "nyhet",
+    bild: "svart-telefon-fingerskiva",
+    nyckeltal: {
+      varde: "500 000 kr",
+      text: "i vite om Hallons chattbot säger att kundtjänsten inte går att ringa",
+    },
+    handelseIso: "2026-12-29",
+    publiceradIso: "2026-12-31",
+    uppdateradIso: "2026-12-31",
+    innehall: [
+      {
+        typ: "p",
+        text: "Hallon behöver inte visa telefonnumret till kundtjänst under sina kontaktuppgifter. Det har Patent- och marknadsöverdomstolen kommit fram till i målet mellan Konsumentombudsmannen (KO) och HI3G Access AB, som säljer Hallon. Konsumentverket berättade om domen den 29 december 2026.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "KO ansåg att Hallon vilseledde kunderna genom att inte visa telefonnumret till kundtjänst. Både Patent- och marknadsdomstolen och Patent- och marknadsöverdomstolen gav Hallon rätt i den delen.",
+          "Enligt Patent- och marknadsöverdomstolen räcker det att numret finns i informationen kunden får före köpet, och att kunderna kan nå Hallon via chatt och e-post.",
+          "Hallons chattbot får inte svara att det inte går att ringa kundtjänsten. Förbudet gäller vid ett vite på 500 000 kronor, trots att Hallon redan hade slutat med det.",
+          "Domstolen var inte enig. En av domarna ansåg, som KO, att numret borde synas under kontaktuppgifterna.",
+          "Diarienumret hos Konsumentverket är 2023/1148.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Domen ändrar inte Hallons priser eller villkor. Vill du ringa Hallons kundtjänst ska numret enligt domstolen finnas i avtalsvillkoren eller informationen du fick när du tecknade abonnemanget. Om en chattbot säger att det inte går att ringa, gäller förbudet. Vill du klaga på din operatör finns stegen i [guiden om att klaga på operatören](/guider/klaga-pa-operatoren). Hur du når kundtjänsten kan vara värt att jämföra innan du väljer abonnemang i [jämförelsen](/).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Konsumentverket",
+        titel: "Hallon slipper visa telefonnummer till kundtjänst",
+        url: "https://www.konsumentverket.se/nyhet/hallon-slipper-visa-telefonnummer-till-kundtjanst/",
+        datum: "29 december 2026",
+      },
+      {
+        utgivare: "Konsumentverket",
+        titel: "Dom i målet KO - Hallon (HI3G Access AB) i PMÖD",
+        url: "https://www.konsumentverket.se/dom/dom-i-malet-ko-hallon-hi3g-access-ab-i-pmod/",
+        datum: "29 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/operatorer/hallon", label: "Hallon: priser och villkor" },
+      { href: "/guider/klaga-pa-operatoren", label: "Så klagar du på operatören" },
+      { href: "/saga-upp/hallon", label: "Säga upp Hallon" },
+    ],
+  },
+  {
     slug: "tele2-sanktionsavgift-skyddade-personuppgifter",
     titel: "Domstol: Tele2 ska betala 8,1 miljoner för röjda skyddade personuppgifter",
     seoTitel: "Tele2 ska betala 8,1 miljoner, säger domstol",

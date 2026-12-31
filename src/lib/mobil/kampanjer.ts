@@ -4,13 +4,17 @@ import { arVillkorat, snittForstaAret, totalKostnad } from "./berakna";
 
 /**
  * Slutdatum som operatören själv anger. Bara kampanjer där datumet står på
- * operatörens sida, kontrollerat 23 december 2026. Efter datumet visas
+ * operatörens sida, kontrollerat 30 december 2026. Efter datumet visas
  * kampanjen som "kontrollera hos operatören" tills datan är uppdaterad.
  */
 export const KAMPANJ_SLUT: Record<string, { datum: string; text: string }> = {
   comviq: {
     datum: "2027-01-18",
     text: "Comviqs kampanj med 50 % rabatt (i 6 månader utan bindningstid, i 12 månader med 12 månaders bindningstid och då även dubbel surf för alltid) gäller till och med 18 januari 2027.",
+  },
+  fello: {
+    datum: "2027-01-03",
+    text: "Fellos mellandagsrea med 20 kr/mån i 4 månader och 100 GB extra surf i 12 månader gäller till och med 3 januari 2027.",
   },
 };
 

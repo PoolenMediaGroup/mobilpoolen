@@ -314,6 +314,13 @@ export const BILDER = {
     fotograf: "6689062",
     kalla: "Pixabay 2860753",
   },
+  "svart-telefon-fingerskiva": {
+    alt: "En gammal svart telefon med fingerskiva och luren på klykan",
+    kategori: "ovrigt",
+    taggar: ["telefon", "kundtjänst", "ringa", "kontakt"],
+    fotograf: "Alexas_Fotos",
+    kalla: "Pixabay 4397880",
+  },
   "hanglas-tangentbord": {
     alt: "Ett tecknat hänglås framför ett suddigt datortangentbord i blått ljus",
     kategori: "ovrigt",

@@ -157,7 +157,7 @@
   },
   {
     "manad": "2026-12",
-    "kontrollerad": "2026-12-29",
+    "kontrollerad": "2026-12-31",
     "perNiva": [
       {
         "niva": "1 GB",
@@ -191,7 +191,7 @@
         "regel": "20–60 GB",
         "antal": 23,
         "min": 109,
-        "med": 223,
+        "med": 219,
         "max": 399,
         "kampanjAndel": 47.8
       },
