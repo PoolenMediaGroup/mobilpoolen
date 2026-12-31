@@ -14,6 +14,17 @@ export type Prisandring = {
 
 export const PRISANDRINGAR: Prisandring[] = [
   {
+    datum: "2026-12-31",
+    operator: "tele2",
+    namn: "Seniorabonnemang 5 GB (65+)",
+    kundtyp: "privat",
+    kalla: "https://www.tele2.se/mobilabonnemang/senior",
+    typ: "borttaget",
+    falt: null,
+    fran: 249,
+    till: null,
+  },
+  {
     datum: "2026-12-30",
     operator: "fello",
     namn: "Under 18 50 GB",
