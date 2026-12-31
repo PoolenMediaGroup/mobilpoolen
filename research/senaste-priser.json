@@ -159,16 +159,6 @@
   "namn": "Mobil Obegränsad Max",
   "kundtyp": "privat"
  },
- "tele2|Seniorabonnemang 5 GB (65+)|privat": {
-  "pris": 249,
-  "kampanjpris": 199,
-  "kampanjManader": 24,
-  "startavgift": null,
-  "kalla": "https://www.tele2.se/mobilabonnemang/senior",
-  "operator": "tele2",
-  "namn": "Seniorabonnemang 5 GB (65+)",
-  "kundtyp": "privat"
- },
  "tele2|Seniorabonnemang 15 GB (65+)|privat": {
   "pris": 279,
   "kampanjpris": 199,
