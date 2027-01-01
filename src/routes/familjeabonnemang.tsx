@@ -213,10 +213,8 @@ function Sida() {
         {TRE && (
           <li>
             <strong>Tre:</strong> upp till 9 extra användare för {MEDLEM.treBunden} kr i månaden med
-            24 månaders bindning eller {MEDLEM.treObunden} kr utan. Just nu kostar en extra
-            användare 129 kr i månaden med 24 månaders bindning. Hur länge erbjudandet gäller
-            framgår inte (kontrollerat 31 december 2026). På {TRE.namn} ({kr(TRE.pris)}) får alla
-            obegränsad surf.
+            24 månaders bindning eller {MEDLEM.treObunden} kr utan. På {TRE.namn} ({kr(TRE.pris)})
+            får alla obegränsad surf.
             {TRE25 && ` På ${TRE25.namn} delar ni på ${gbText(TRE25.gb)}.`}
           </li>
         )}
