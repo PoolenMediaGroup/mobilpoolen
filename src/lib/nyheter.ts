@@ -195,6 +195,88 @@ const NYHETER_OSORTERADE: Nyhet[] = [
     ],
   },
   {
+    slug: "mobilpriserna-december-2026",
+    titel: "Mobilpriserna i december 2026: 20 till 60 GB 19 kr billigare i median",
+    seoTitel: "Mobilpriserna i december 2026",
+    ingress:
+      "Medianpriset för 20 till 60 GB sjönk från 238 till 219 kr/mån första året i december. My Beat har lägre priser i 24 månader, upp till 150 kr mindre.",
+    avsandare: "Mobilpoolen",
+    kategori: "Priser och villkor",
+    typ: "fast",
+    bild: "prislapp-kraftpapper",
+    nyckeltal: {
+      varde: "219 kr",
+      text: "median per månad första året för 20 till 60 GB i december",
+    },
+    handelseIso: "2026-12-31",
+    publiceradIso: "2027-01-01",
+    uppdateradIso: "2027-01-01",
+    innehall: [
+      {
+        typ: "p",
+        text: "Black Week tog slut, men julkampanjerna höll priserna nere i december. Mobilpoolens [prisindex](/prisindex) räknar snittpriset per månad första året, med kampanjpris och startavgift, för 89 abonnemang från 15 operatörer som alla privatpersoner kan teckna. Decembers siffror är kontrollerade 31 december, novembers 30 november.",
+      },
+      { typ: "h2", text: "Det här ändrades i december" },
+      {
+        typ: "ul",
+        punkter: [
+          "20 till 60 GB: 219 kr/mån i median, 19 kr lägre än i november (238 kr). Det billigaste abonnemanget på den nivån kostade 109 kr/mån första året, mot 139 kr.",
+          "5 till 15 GB: 145 kr/mån, 2 kr lägre. Det billigaste kostade 59 kr/mån första året, mot 76 kr.",
+          "50 till 150 GB och 100 till 300 GB: 290 kr/mån, 5 kr högre än i november (285 kr). Obegränsad surf: 429 kr, 2 kr högre.",
+          "1 till 3 GB (109,50 kr) och 10 till 30 GB (199 kr) var oförändrade.",
+          "Andelen abonnemang med kampanjpris steg från 58,4 till 59,6 procent. När kampanjen tar slut höjs priset med 130 kr/mån i median, mot 180 kr i november.",
+        ],
+      },
+      { typ: "h2", text: "Prisändringar i december" },
+      {
+        typ: "ul",
+        punkter: [
+          "My Beats decembererbjudande: 8 kr/mån de två första månaderna och sedan lägre priser i 24 månader. Efter en justering 18 december är de 125 kr för 5 GB (var 225), 204 kr för 15 GB (var 324), 254 kr för 35 GB (var 354) och 309 kr för Fri Surf (var 459). Vad priset blir efter 24 månader framgår inte.",
+          "Vår logg visar också 114 ändrade kampanjpriser och 62 ändrade kampanjlängder på privatabonnemang hos tio operatörer.",
+          "Telia Mobil Obegränsad med 24 månaders bindningstid kom tillbaka 15 december (449 kr/mån i 12 månader, sedan 499 kr). Telenor 10 GB med 24 månaders bindningstid lades till 1 december och togs bort 4 december. Tele2:s Seniorabonnemang 5 GB (65+) togs bort 31 december.",
+          "Företag: ordinarie pris för Tre Företag Obegränsad är 349 kr/mån exkl. moms (var 249 i datan, 3 december). Med 24 månaders bindningstid kostar det 299 kr i 24 månader.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Flera kampanjer har ett slutdatum i januari. Comviqs rabatt på 50 procent gäller till och med 18 januari 2027 och Fellos mellandagsrea till och med 3 januari. Har du tecknat ett kampanjpris: se efter vad du betalar när kampanjen är slut. Jämför snittpriset första året i [jämförelsen](/) och se [kampanjerna just nu](/kampanjer).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Mobilpoolen",
+        titel: "Prisindex för mobilabonnemang",
+        url: "https://mobilpoolen.se/prisindex",
+        datum: "kontrollerad 30 november och 31 december 2026",
+      },
+      {
+        utgivare: "My Beat",
+        titel: "Abonnemang",
+        url: "https://mybeat.se/abonnemang",
+        datum: "kontrollerad 15 och 18 december 2026",
+      },
+      {
+        utgivare: "Comviq",
+        titel: "Mobilabonnemang",
+        url: "https://www.comviq.se/mobilabonnemang",
+        datum: "kontrollerad 31 december 2026",
+      },
+      {
+        utgivare: "Fello",
+        titel: "Mobilabonnemang",
+        url: "https://www.fello.se/mobilabonnemang/",
+        datum: "kontrollerad 31 december 2026",
+      },
+    ],
+    relaterat: [
+      { href: "/prisindex", label: "Prisindex för mobilabonnemang" },
+      { href: "/kampanjer", label: "Kampanjer just nu" },
+      { href: "/operatorer/mybeat", label: "My Beat: priser och villkor" },
+      { href: "/guider/kampanjpris-efter-kampanjen", label: "När kampanjpriset tar slut" },
+    ],
+  },
+  {
     slug: "hallon-slipper-visa-kundtjanstens-telefonnummer",
     titel:
       "Hallon slipper visa kundtjänstens telefonnummer, men chattboten får inte säga att det inte går att ringa",
