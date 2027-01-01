@@ -391,6 +391,13 @@ export const BILDER = {
     fotograf: "VeConsultaHoy",
     kalla: "Pixabay 3255267",
   },
+  "prislapp-kraftpapper": {
+    alt: "En tom prislapp i brunt kraftpapper med vitt snöre mot ljus bakgrund",
+    kategori: "ovrigt",
+    taggar: ["priser", "prisindex", "kampanj", "prislapp"],
+    fotograf: "BRRT",
+    kalla: "Pixabay 3150731",
+  },
   "vag-mynt": {
     alt: "Gammal balansvåg i mässing med mynt i den ena vågskålen",
     kategori: "ovrigt",
