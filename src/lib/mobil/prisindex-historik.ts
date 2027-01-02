@@ -239,7 +239,7 @@ export const PRISINDEX_HISTORIK: IndexManad[] = [
   },
   {
     manad: "2027-01",
-    kontrollerad: "2027-01-01",
+    kontrollerad: "2027-01-02",
     perNiva: [
       {
         niva: "1 GB",
