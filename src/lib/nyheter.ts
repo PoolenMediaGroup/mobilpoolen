@@ -87,6 +87,85 @@ export type Nyhet = {
 
 const NYHETER_OSORTERADE: Nyhet[] = [
   {
+    slug: "telia-stoppade-bedragerisamtal-2026",
+    titel: "Telia stoppade 34 miljoner misstänkta bedrägerisamtal 2026, 63 procent färre än 2025",
+    seoTitel: "Telia stoppade 34 miljoner bluffsamtal 2026",
+    ingress:
+      "Telia stoppade 34,3 miljoner misstänkta bedrägerisamtal 2026, närmare 63 procent färre än året före. Omkring 60 procent kom från utländska nummer.",
+    avsandare: "Telia",
+    kategori: "Operatörer",
+    typ: "nyhet",
+    bild: "mobil-varldskarta",
+    nyckeltal: {
+      varde: "34,3 milj.",
+      text: "misstänkta bedrägerisamtal stoppade Telia under 2026",
+    },
+    handelseIso: "2026-12-31",
+    publiceradIso: "2027-01-02",
+    uppdateradIso: "2027-01-02",
+    innehall: [
+      {
+        typ: "p",
+        text: "Bedrägerisamtalen i Telias nät minskade kraftigt under 2026. Det skriver Telia i ett pressmeddelande den 31 december 2026. Även de bedrägerier som lyckas blev färre under hösten, enligt uppgifter från polisen som Telia hänvisar till.",
+      },
+      { typ: "h2", text: "Det här är klart" },
+      {
+        typ: "ul",
+        punkter: [
+          "13,1 miljoner av de stoppade samtalen hade ett förfalskat nummer på displayen, så kallad spoofing.",
+          "21,2 miljoner använde andra metoder. Dit hör wangiri, där bedragaren ringer och lägger på för att du ska ringa tillbaka till ett dyrt nummer, och robotsamtal med inspelade röster.",
+          "Antalet fullbordade telefonbedrägerier minskade under hösten från drygt 160 till omkring 80 i veckan, skrev polisen den 11 december 2026. Försöken är dock fortfarande många.",
+          "Mer än 2 000 telefonnummer blockerades under oktober och november, i samarbete mellan polisen och operatörerna.",
+          "Telia skriver att minskningen inte betyder att bedragarna har gett upp. Under 2027 följer bolaget hur AI och automatisering används för att göra försöken svårare att upptäcka.",
+        ],
+      },
+      { typ: "h2", text: "Vad det betyder för dig" },
+      {
+        typ: "p",
+        text: "Siffrorna gäller bara samtal som Telia har stoppat. De visar inte hur många bluffsamtal som kom fram, och inte hur det ser ut hos andra operatörer. Sedan den 1 augusti 2026 ska alla operatörer enligt lag stoppa samtal och sms som kan antas vara bedrägerier, så kravet gäller även om du har en annan operatör än Telia.",
+      },
+      {
+        typ: "p",
+        text: "Använd aldrig BankID eller bankdosa för att någon som ringer ber dig. Är du osäker, lägg på och ring tillbaka på ett nummer du själv har letat upp. Lita inte på den som ringer bara för att personen känner till uppgifter om dig. Det är tre av Telias egna råd. Har du Telia privat kan du också [spärra alla samtal från utländska nummer](/nyheter/telia-utlandssparr-inkommande-samtal). Vad du gör om du redan har blivit lurad står i [guiden om bluffsamtal, bluff-sms och SIM-kapning](/guider/bedrageri-sim-swap-och-bluffsamtal).",
+      },
+    ],
+    kallor: [
+      {
+        utgivare: "Telia",
+        titel:
+          "Bedrägerisamtalen minskade kraftigt 2026: strax över 34 miljoner misstänkta samtal stoppade av Telia",
+        url: "https://press.telia.se/pressreleases/bedraegerisamtalen-minskade-kraftigt-2026-strax-oever-34-miljoner-misstaenkta-samtal-stoppade-av-telia-3491457",
+        datum: "31 december 2026",
+      },
+      {
+        utgivare: "Polisen",
+        titel: "30 gripna och 2000 blockerade nummer i nationell operation mot bedrägerier",
+        url: "https://polisen.se/aktuellt/nyheter/nationell/2026/december/30-gripna-och-2000-blockerade-nummer-i-nationell-operation-mot-bedragerier/",
+        datum: "11 december 2026",
+      },
+      {
+        utgivare: "Riksdagen",
+        titel: "Lagen (2022:482) om elektronisk kommunikation, 4 kap. 12 §",
+        url: "https://data.riksdagen.se/dokument/sfs-2022-482.html",
+        datum: "läst 2 januari 2027",
+      },
+      {
+        utgivare: "Riksdagen",
+        titel: "Betänkande 2025/26:TU17, beslutat 11 juni 2026",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_hd01tu17/",
+        datum: "läst 2 januari 2027",
+      },
+    ],
+    relaterat: [
+      {
+        href: "/guider/bedrageri-sim-swap-och-bluffsamtal",
+        label: "Bluffsamtal, bluff-sms och SIM-kapning",
+      },
+      { href: "/operatorer/telia", label: "Telia: priser och villkor" },
+      { href: "/guider/ringa-utomlands-billigt", label: "Ringa utomlands billigt" },
+    ],
+  },
+  {
     slug: "telenor-uppdaterar-abonnemang-nummerkoll-2026",
     titel: "Telenor uppdaterar Obegränsat Plus: skärmförsäkringen försvinner",
     seoTitel: "Telenor tar bort skärmförsäkring",
