@@ -162,9 +162,13 @@ function Page() {
         Operatörerna stoppar mycket. Telia uppger att de stoppade 54 miljoner bedrägerisamtal 2024,
         varav 17 miljoner med falska nummer och 37 miljoner wangiri-samtal. Under första halvåret
         2025 stoppade Telia över 31 miljoner bluffsamtal. Våren 2025 anslöt Telia också till en
-        gemensam branschlösning mot falska nummer mellan operatörernas nät.
+        gemensam branschlösning mot falska nummer mellan operatörernas nät. Under hela 2026 stoppade
+        Telia 34,3 miljoner misstänkta bedrägerisamtal,{" "}
+        <A href="/nyheter/telia-stoppade-bedragerisamtal-2026">närmare 63 procent färre än 2025</A>.
       </P>
-      <p className={KALLRAD}>Källa: Telias pressmeddelanden 19 december 2024 och 10 juli 2025.</p>
+      <p className={KALLRAD}>
+        Källa: Telias pressmeddelanden 19 december 2024, 10 juli 2025 och 31 december 2026.
+      </p>
       <P>
         Har du mobilabonnemang som privatkund hos Telia kan du sedan den 2 december 2026 själv{" "}
         <A href="/nyheter/telia-utlandssparr-inkommande-samtal">

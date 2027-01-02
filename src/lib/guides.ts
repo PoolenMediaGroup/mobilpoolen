@@ -363,9 +363,9 @@ export const GUIDES: GuideMeta[] = [
     category: "Säkerhet och rättigheter",
     readingTime: "7 min",
     published: LANSERING,
-    updated: "20 december 2026",
+    updated: "2 januari 2027",
     publishedIso: LANSERING_ISO,
-    updatedIso: "2026-12-20",
+    updatedIso: "2027-01-02",
   },
   {
     slug: "klaga-pa-operatoren",
